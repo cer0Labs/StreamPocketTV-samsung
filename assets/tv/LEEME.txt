@@ -1,0 +1,2 @@
+Aquí va StreamPocketTV.wgt, la app de la tele. No está en el repositorio porque su código es cerrado.
+La copia «dart run tool/bring_app.dart».

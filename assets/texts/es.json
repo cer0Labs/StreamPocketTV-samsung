@@ -1,0 +1,555 @@
+{
+  "voice": "es-ES",
+  "samsung": "es_ES",
+  "fixed": {
+    "listen": "Escuchar",
+    "stop": "Parar",
+    "help": "Ayuda",
+    "back": "Atrás",
+    "more": "Ver lo que sigue",
+    "lookAtTv": "Mira la tele",
+    "wait": "Espera un momento",
+    "phase1": "Paso 1 de 4: Encontrar la tele",
+    "phase2": "Paso 2 de 4: Preparar la tele",
+    "phase3": "Paso 3 de 4: Apagar y encender",
+    "phase4": "Paso 4 de 4: Instalar",
+    "countdown": "Quedan {time}",
+    "helpTitle": "¿Qué necesitas?",
+    "helpMore": "Explícamelo mejor",
+    "helpShare": "Avisar a alguien",
+    "helpRestart": "Empezar de nuevo",
+    "helpData": "Datos para quien te ayuda",
+    "helpAbout": "Sobre esta aplicación",
+    "close": "Cerrar",
+    "share": "Hola. Estoy poniendo {app} en mi tele Samsung y me he quedado en «{title}». ¿Me ayudas?",
+    "leaveTitle": "¿Lo dejamos para otro día?",
+    "leaveBody": "Recuerdo por dónde vas. Otro día seguimos desde ahí.",
+    "leaveStay": "Seguir ahora",
+    "leaveGo": "Dejarlo para otro día",
+    "samsungNote": "Esta página es de Samsung. Yo no veo ni guardo tu contraseña.",
+    "samsungReturning": "¡Listo! Un momento…",
+    "samsungOffline": "No se abre la página de Samsung. Mira si el móvil tiene internet.",
+    "samsungDown": "La página de Samsung no responde ahora mismo.",
+    "samsungBusy": "Otra aplicación del móvil no me deja seguir. Apaga el móvil, enciéndelo y vuelve aquí.",
+    "samsungOdd": "Samsung no ha terminado bien. Vamos a probar otra vez.",
+    "googleTitle": "Con Google, de otra manera",
+    "googleBody": "Toca el enlace de abajo, el que habla de Google. Escribe tu correo de Google, y Samsung te manda un código a ese correo.",
+    "understood": "Entendido",
+    "tryAgain": "Probar otra vez",
+    "aboutBody": "Esta aplicación del móvil pone {app} en tu tele Samsung. Es gratis y de código abierto. No está hecha ni aprobada por Samsung.",
+    "ordinal1": "primera",
+    "ordinal2": "segunda",
+    "ordinal3": "tercera",
+    "ordinal4": "última",
+    "helpLeave": "Seguir otro día",
+    "helpDataBody": "Esto es para quien te ayude, si te lo pide.",
+    "copyData": "Enviar estos datos",
+    "unknownTv": "Tele Samsung",
+    "whichWords": "Unas palabras en el medio",
+    "whichIcons": "Una fila de dibujos arriba",
+    "whichTile": "Un cuadro que pone «APPS»",
+    "inTheTv": "En la tele",
+    "mustBe": "Tiene que poner",
+    "drawing": "Dibujo",
+    "samsungTyping": "¿No ves el botón azul? Sube la página con el dedo.",
+    "aboutPrivacy": "Qué hace con tus datos",
+    "inches": "{inches} pulgadas",
+    "anyApp": "la que no uses",
+    "permissionIphone": "Red local",
+    "permissionAndroid": "Dispositivos cercanos"
+  },
+  "screens": {
+    "account": {
+      "title": "Entra con tu cuenta de Samsung",
+      "body": "Samsung lo pide para instalar en tu tele. Ten a mano tu correo y tu contraseña de Samsung. Quizá te mande un código al móvil.",
+      "buttons": ["Abrir la página de Samsung", "No tengo cuenta"],
+      "aloud": "Samsung pide tu cuenta para instalar en tu tele. Vas a ver su página aquí mismo. Escribe tu correo y tu contraseña de Samsung. Quizá te mande un código por mensaje: escríbelo también. Yo no veo tu contraseña.",
+      "more": "Es la cuenta de los móviles Samsung y de la tele. Si no recuerdas la contraseña, en la página de Samsung puedes poner una nueva. Si siempre entras con Google, toca en esa página donde pone Google. También vale la cuenta de un familiar."
+    },
+    "accountRefused": {
+      "title": "Samsung no ha aceptado esa cuenta",
+      "body": "Pasa con algunas. Prueba con otra, como la de un familiar.",
+      "buttons": ["Entrar con otra cuenta"],
+      "aloud": "Samsung no ha aceptado esa cuenta. Pasa con algunas, y no has hecho nada mal. Prueba con otra, como la de un familiar."
+    },
+    "allow": {
+      "title": "Mira la tele y elige «{tvAllow}»",
+      "body": "En unos segundos sale un aviso arriba a la derecha. Cuando «{tvAllow}» esté blanco, pulsa en el centro del aro del mando.",
+      "buttons": ["", "No veo el aviso"],
+      "aloud": "Mira la tele. En unos segundos sale un aviso arriba a la derecha, que pregunta si dejas pasar a tu móvil. Mira que esté blanca la palabra {tvAllow}. Entonces pulsa en el centro del aro del mando: es el botón redondo grande.",
+      "more": "Si está blanca otra palabra, muévete con el aro hasta «{tvAllow}» y pulsa en el centro. El aviso se va solo a los treinta segundos."
+    },
+    "allowAgain": {
+      "title": "¿Te mando el aviso otra vez?",
+      "body": "Ten el mando en la mano y mira la tele. El aviso se va solo al poco rato.",
+      "buttons": ["Mandar el aviso", "Hacerlo yo con el mando"],
+      "aloud": "¿Te mando el aviso otra vez? Ten el mando en la mano y mira la tele. El aviso se va solo al poco rato. Cuando estés, toca: Mandar el aviso."
+    },
+    "allowAgain.several": {
+      "title": "¿Te mando el aviso otra vez?",
+      "body": "Ten el mando en la mano y mira la tele. ¿Ha salido en otra tele de casa? Entonces, elige esa.",
+      "buttons": ["Mandar el aviso", "Elegir otra tele"],
+      "aloud": "¿Te mando el aviso otra vez? Ten el mando en la mano y mira la tele. Si el aviso ha salido en otra tele de casa, toca: Elegir otra tele."
+    },
+    "allowDenied": {
+      "title": "La tele no ha dejado pasar al móvil",
+      "body": "No pasa nada. Lo hacemos con el mando.",
+      "buttons": ["Seguir con el mando", "Probar otra vez"],
+      "aloud": "La tele no ha dejado pasar al móvil. No pasa nada. Lo hacemos con el mando."
+    },
+    "anotherDay": {
+      "title": "Así se abre en la tele",
+      "body": "Pulsa en el mando el botón con una casa y ve a «{tvApps}». Suele estar al final: busca este dibujo.",
+      "buttons": ["Entendido"],
+      "aloud": "Así se abre en la tele. Pulsa en el mando el botón con una casa, y ve a {tvApps}. Suele estar al final. Busca un dibujo como este. Debajo pone {app}."
+    },
+    "appGone": {
+      "title": "La aplicación ya no está en la tele",
+      "body": "A veces la tele la borra al ponerse al día. Enciéndela y la ponemos otra vez.",
+      "buttons": ["Ponerla otra vez"],
+      "aloud": "La aplicación ya no está en la tele. A veces la tele la borra al ponerse al día. Enciende la tele y toca: Ponerla otra vez."
+    },
+    "askNetwork": {
+      "title": "Tu móvil te va a preguntar una cosa",
+      "body": "Cuando salga la pregunta, toca «Permitir». Es para poder encontrar tu tele.",
+      "buttons": ["Vale"],
+      "aloud": "Tu móvil te va a preguntar si puedo ver los aparatos de tu casa. Cuando salga la pregunta, toca: Permitir. Es para poder encontrar tu tele. Ahora toca: Vale."
+    },
+    "boxByHand.first": {
+      "title": "Escribe {part} en la primera casilla",
+      "body": "Baja y ve a la izquierda, hasta que la primera se ponga blanca en la tele. Con «123» salen los números. Al terminar, sube y elige «{tvDone}».",
+      "buttons": ["Ya está"],
+      "aloud": "Debajo de On hay cuatro casillas. Pulsa hacia abajo en el aro del mando, y luego a la izquierda, hasta que la primera se ponga blanca en la tele. Pulsa el botón uno, dos, tres del mando hasta que salgan los números. Escribe: {partSpoken}. Al terminar, pulsa hacia arriba y elige {tvDone}. Luego toca: Ya está.",
+      "more": "Con «123» sale primero un menú: pulsa otra vez, con toques cortos, hasta ver los números. Si lo iluminado es el dibujo redondo de debajo, pulsa antes una vez hacia arriba. Si tu mando tiene números, escribe con ellos."
+    },
+    "boxByHand.next": {
+      "title": "Escribe {part} en la {ordinal} casilla",
+      "body": "Ve a ella con el aro. Con «123» salen los números. Al terminar, sube y elige «{tvDone}».",
+      "buttons": ["Ya está", "Volver a la anterior"],
+      "aloud": "Con el aro, ve a la {ordinal} casilla, hasta que se ponga blanca en la tele. Pulsa el botón uno, dos, tres del mando hasta que salgan los números. Escribe: {partSpoken}. Al terminar, pulsa hacia arriba y elige {tvDone}. Luego toca: Ya está.",
+      "more": "Con «123» sale primero un menú: pulsa otra vez, con toques cortos, hasta ver los números. Si lo iluminado es el dibujo redondo de debajo, pulsa antes una vez hacia arriba. Si tu mando tiene números, escribe con ellos."
+    },
+    "boxWithPhone.first": {
+      "title": "Ve a la primera casilla",
+      "body": "Pulsa hacia abajo y luego a la izquierda, hasta que en la tele se ponga blanca. Entonces toca «Escribir {part}».",
+      "buttons": ["Escribir {part}"],
+      "aloud": "Debajo de On hay cuatro casillas. Pulsa hacia abajo en el aro del mando, y luego a la izquierda, hasta que en la tele la primera se ponga blanca. Entonces toca en el móvil: Escribir. El número lo escribo yo."
+    },
+    "boxWithPhone.next": {
+      "title": "Ahora, la {ordinal} casilla",
+      "body": "Ve a ella con el aro, hasta que en la tele se ponga blanca. Entonces toca «Escribir {part}».",
+      "buttons": ["Escribir {part}", "No ha salido {previous}"],
+      "aloud": "Ahora, la {ordinal} casilla. Ve a ella con el aro, hasta que en la tele se ponga blanca. Entonces toca en el móvil: Escribir. Si no ha salido el número de antes, toca el otro botón."
+    },
+    "busy": {
+      "title": "La tele está ocupada",
+      "body": "Espera un momento. En cuanto pueda, sigo yo.",
+      "aloud": "La tele está ocupada. Espera un momento. En cuanto pueda, sigo yo."
+    },
+    "checking": {
+      "title": "Un momento, lo estoy mirando",
+      "body": "No tienes que hacer nada.",
+      "aloud": "Un momento, lo estoy mirando. No tienes que hacer nada."
+    },
+    "chooseApps.icons": {
+      "title": "Ve al último dibujo de arriba",
+      "body": "Pulsa a la derecha en el aro hasta que se ilumine. Debajo pone «{tvApps}».",
+      "buttons": ["Ya está iluminado"],
+      "aloud": "Arriba en la tele hay unos dibujos en fila. Pulsa a la derecha en el aro del mando hasta el último. Debajo pone {tvApps}. Cuando se ilumine, toca: Ya está iluminado."
+    },
+    "chooseApps.tile": {
+      "title": "Ponte en «APPS» y pulsa en el centro",
+      "body": "Es el primer cuadro de la fila de las aplicaciones, a la izquierda.",
+      "buttons": ["Ya he entrado"],
+      "aloud": "Con el aro del mando, ponte en el cuadro que pone Apps. Es el primero de la fila de las aplicaciones, a la izquierda. Pulsa en el centro. Luego toca: Ya he entrado."
+    },
+    "chooseApps.words": {
+      "title": "Ve a la última palabra: «{tvApps}»",
+      "body": "Pulsa a la derecha en el aro hasta que se ilumine.",
+      "buttons": ["Ya está iluminada"],
+      "aloud": "En la tele hay unas palabras en fila. Pulsa a la derecha en el aro del mando hasta la última, que pone {tvApps}. Cuando se ilumine, toca: Ya está iluminada."
+    },
+    "chooseOn": {
+      "title": "En esa ventana, elige «On»",
+      "body": "Es el de la izquierda, y suele estar ya en blanco. Pulsa en el centro del aro.",
+      "buttons": ["Ya está", "No veo la ventana"],
+      "aloud": "En esa ventana, elige el botón On. Es el de la izquierda, y suele estar ya en blanco. Pulsa en el centro del aro. Luego toca: Ya está.",
+      "more": "Al pulsar, la ventana cambia: donde ponía «Developer mode: Off» pone «Developer mode: On»."
+    },
+    "chooseSettings": {
+      "title": "Baja hasta el final y busca este dibujo",
+      "body": "Baja hasta el final: se ilumina una flecha. Sube una vez y se ilumina este dibujo. Entonces pulsa en el centro.",
+      "buttons": ["Ya he entrado", "No lo encuentro"],
+      "aloud": "Pulsa hacia abajo en el aro unas quince veces, hasta el final. Se ilumina un círculo con una flecha. Entonces pulsa una vez hacia arriba. Se ilumina, a la izquierda, un círculo blanco con unos cuadritos y una rueda. Pulsa en el centro. Luego toca: Ya he entrado.",
+      "more": "Son unas quince veces hacia abajo. Si no ves la flecha, sigue bajando. El dibujo bueno está a la izquierda, y es un círculo blanco."
+    },
+    "compare.hand": {
+      "title": "¿Está igual en la tele?",
+      "body": "Arriba, «Developer mode: On». Debajo, estos cuatro números.",
+      "buttons": ["Sí, es igual", "No, algo es distinto"],
+      "aloud": "¿Está igual en la tele? Mira la primera línea: tiene que acabar en On, no en Off. Y compara los cuatro números. {addressSpoken}. Si está igual, toca: Sí, es igual."
+    },
+    "compare.phone": {
+      "title": "¿Está igual en la tele?",
+      "body": "Arriba, «Developer mode: On». Debajo, estos cuatro números. Y abajo, «{tvAccept}» en blanco.",
+      "buttons": ["Sí, es igual", "No, algo es distinto"],
+      "aloud": "¿Está igual en la tele? Mira la primera línea: tiene que acabar en On, no en Off. Compara los cuatro números. {addressSpoken}. Y abajo, el botón {tvAccept} tiene que estar en blanco. Si está igual, toca: Sí, es igual."
+    },
+    "done": {
+      "title": "¡Listo! Ya está en tu tele",
+      "body": "Se acaba de abrir en la tele: sigue allí con el mando. Si no la ves, toca «¿Cómo la abro?».",
+      "buttons": ["Terminar", "¿Cómo la abro?"],
+      "aloud": "¡Listo! Ya tienes {app} en tu tele. Se acaba de abrir: sigue allí con el mando. Si no la ves, toca: ¿Cómo la abro? Lo has hecho muy bien."
+    },
+    "found": {
+      "title": "¿Es esta tu tele?",
+      "body": "Si en casa solo tienes una tele Samsung, es esta.",
+      "buttons": ["Sí, es esta", "No es esta"],
+      "aloud": "He encontrado una tele. Se llama {name}. Si en casa solo tienes una tele Samsung, es esta. Toca: Sí, es esta."
+    },
+    "found.account": {
+      "title": "¿Es esta tu tele?",
+      "body": "Si en casa solo tienes una tele Samsung, es esta. Más adelante te pedirá tu cuenta de Samsung: ve buscando la contraseña.",
+      "buttons": ["Sí, es esta", "No es esta"],
+      "aloud": "He encontrado una tele. Se llama {name}. Si en casa solo tienes una tele Samsung, es esta. Más adelante te pedirá tu cuenta de Samsung: ve buscando la contraseña. Ahora toca: Sí, es esta."
+    },
+    "halfDone": {
+      "title": "¡Muy bien! Lo más difícil ya está",
+      "body": "En la tele sale un aviso en inglés. Es normal, déjalo así.",
+      "buttons": ["Seguir"],
+      "aloud": "¡Muy bien! Lo más difícil ya está. En la tele sale un aviso en inglés. Es normal, déjalo así. Toca: Seguir."
+    },
+    "howToDelete": {
+      "title": "Así se borra una aplicación",
+      "body": "Baja hasta el final de «{tvApps}» y entra en «{tvAppSettings}». Ponte en {target}, baja y elige «{tvDelete}».",
+      "buttons": ["Ya la he borrado"],
+      "aloud": "Así se borra una aplicación. Pulsa en el mando el botón con una casa, y ve a {tvApps}. Baja hasta el final y entra en {tvAppSettings}. Ponte en {target}, pulsa hacia abajo y elige {tvDelete}. Luego toca: Ya la he borrado."
+    },
+    "installing": {
+      "title": "Instalando: {percent} %",
+      "body": "No apagues la tele ni uses el móvil para otra cosa.",
+      "aloud": "Ya estoy instalando. No apagues la tele ni uses el móvil para otra cosa. Yo te aviso cuando termine."
+    },
+    "leave": {
+      "title": "Ya puedes salir de la aplicación",
+      "body": "Cuando quieras seguir, ábrela otra vez.",
+      "aloud": "Ya puedes salir de la aplicación. Cuando quieras seguir, ábrela otra vez."
+    },
+    "looking": {
+      "title": "Un momento, estoy mirando tu tele",
+      "body": "No tienes que hacer nada.",
+      "aloud": "Un momento, estoy mirando tu tele. No tienes que hacer nada."
+    },
+    "lostTv": {
+      "title": "Ya no veo la tele",
+      "body": "Si se ha apagado, enciéndela con el mando. La estoy buscando otra vez.",
+      "buttons": ["Sigue encendida"],
+      "aloud": "Ya no veo la tele. Si se ha apagado, enciéndela con el mando. La estoy buscando otra vez."
+    },
+    "lostWifi": {
+      "title": "El móvil se ha quedado sin Wi-Fi",
+      "body": "Mira si se ha desenchufado el aparato del Wi-Fi. Enchúfalo y espera un poco: sigo yo.",
+      "buttons": ["Abrir el Wi-Fi"],
+      "aloud": "El móvil se ha quedado sin Wi-Fi. Mira si se ha desenchufado el aparato del Wi-Fi. Enchúfalo y espera un poco. Sigo yo en cuanto vuelva."
+    },
+    "networkDenied": {
+      "title": "El móvil no me deja buscar la tele",
+      "body": "Toca «Abrir los ajustes» y enciende «{permission}». Luego vuelve aquí.",
+      "buttons": ["Abrir los ajustes"],
+      "aloud": "El móvil no me deja buscar la tele. Toca: Abrir los ajustes. Ahí, enciende {permission}. Luego vuelve aquí, y sigo yo."
+    },
+    "newVersion": {
+      "title": "Hay una versión nueva",
+      "body": "Enciende la tele y toca «Actualizar». Tarda unos minutos.",
+      "buttons": ["Actualizar", "Ahora no"],
+      "aloud": "Hay una versión nueva para tu tele. Enciende la tele y toca: Actualizar. Tarda unos minutos."
+    },
+    "newVersion.several": {
+      "title": "Hay una versión nueva",
+      "body": "Enciende la tele «{name}» y toca «Actualizar». Tarda unos minutos.",
+      "buttons": ["Actualizar", "Ahora no"],
+      "aloud": "Hay una versión nueva para la tele que se llama {name}. Enciéndela y toca: Actualizar. Tarda unos minutos."
+    },
+    "noAccount": {
+      "title": "Crear una cuenta es gratis",
+      "body": "En la página de Samsung, toca «Crear cuenta». También vale la de un familiar que esté contigo.",
+      "buttons": ["Abrir la página de Samsung", "Ya tengo cuenta"],
+      "aloud": "Crear una cuenta es gratis. En la página de Samsung, toca: Crear cuenta. Necesitas un correo y tu móvil. También vale la cuenta de un familiar que esté contigo."
+    },
+    "noEmail": {
+      "title": "A tu cuenta le falta un correo",
+      "body": "Samsung lo necesita para seguir. Ponlo en su página y vuelve aquí.",
+      "buttons": ["Abrir mi cuenta", "Ya lo he puesto"],
+      "aloud": "A tu cuenta de Samsung le falta un correo. Samsung lo necesita para seguir. Ponlo en su página y vuelve aquí."
+    },
+    "noSpace": {
+      "title": "En la tele no queda sitio",
+      "body": "Borra en la tele una aplicación que no uses. Luego lo probamos otra vez.",
+      "buttons": ["Ver cómo se borra", "Probar otra vez"],
+      "aloud": "En la tele no queda sitio. Borra en la tele una aplicación que no uses. Luego lo probamos otra vez."
+    },
+    "notFoundOn": {
+      "title": "Todavía no veo tu tele",
+      "body": "¿Está encendida? Si no, enciéndela con el mando. Yo sigo buscando.",
+      "buttons": ["Sí, está encendida"],
+      "aloud": "Todavía no veo tu tele. ¿Está encendida? Si no, enciéndela con el mando. Yo sigo buscando."
+    },
+    "notFoundRestart": {
+      "title": "Apaga la tele y enciéndela otra vez",
+      "body": "Espera un minuto. Yo sigo buscando.",
+      "buttons": ["Ya la he encendido", "Avisar a alguien"],
+      "aloud": "Apaga la tele y enciéndela otra vez. Espera un minuto. Yo sigo buscando."
+    },
+    "notFoundWifi": {
+      "title": "¿El móvil y la tele usan el mismo Wi-Fi?",
+      "body": "Tiene que ser el de tu casa, no el de invitados. Si la tele va con cable, también vale.",
+      "buttons": ["Sí, el mismo", "Ver el Wi-Fi del móvil"],
+      "aloud": "¿El móvil y la tele usan el mismo Wi-Fi? Tiene que ser el de tu casa, no el de invitados. Si la tele va con cable, también vale.",
+      "more": "Si en casa hay un solo Wi-Fi, es el mismo: toca «Sí, el mismo». En la tele se mira en Configuración, Toda la configuración, Conexiones, Red, Estado de red. Si en el móvil usas una VPN, apágala un momento."
+    },
+    "notSaved": {
+      "title": "La tele no ha guardado el cambio",
+      "body": "Pasa a veces. Lo repetimos, y esta vez irás más rápido.",
+      "buttons": ["Repetirlo"],
+      "aloud": "La tele no ha guardado el cambio. Pasa a veces, y no has hecho nada mal. Lo repetimos, y esta vez irás más rápido."
+    },
+    "noWifi": {
+      "title": "Conecta el móvil al Wi-Fi de casa",
+      "body": "En los ajustes del móvil, elige el Wi-Fi que usa la tele. Luego vuelve aquí.",
+      "buttons": ["Abrir el Wi-Fi"],
+      "aloud": "Conecta el móvil al Wi-Fi de casa. En los ajustes del móvil, elige el Wi-Fi que usa la tele. Luego vuelve aquí, y sigo yo."
+    },
+    "noWindow": {
+      "title": "La ventana no quiere salir",
+      "body": "A veces se arregla desenchufando la tele un minuto. Luego enchúfala, enciéndela, y lo repetimos.",
+      "buttons": ["Ya la he encendido", "Avisar a alguien"],
+      "aloud": "La ventana no quiere salir. No has hecho nada mal. A veces se arregla desenchufando la tele un minuto. Luego enchúfala, enciéndela, y lo repetimos. Si no, avisa a alguien.",
+      "more": "Hay teles en las que no sale hasta que se entra en una cuenta de Samsung en la propia tele. Se hace en su configuración."
+    },
+    "numberChanged": {
+      "title": "Hay que cambiar un número en la tele",
+      "body": "Pasa de vez en cuando y no es culpa tuya. Son los mismos pasos del primer día.",
+      "buttons": ["Vamos allá", "Otro día"],
+      "aloud": "Hay que cambiar un número en la tele. Pasa de vez en cuando y no es culpa tuya. Son los mismos pasos del primer día, y yo te guío. Si quieres, toca: Vamos allá."
+    },
+    "oldCopy": {
+      "title": "En la tele ya hay una {app}",
+      "body": "La puso otro móvil, y hay que quitarla para poner la nueva. Después tendrás que volver a escribir tus datos en ella.",
+      "buttons": ["Quitarla y poner la nueva", "Ahora no"],
+      "aloud": "En la tele ya hay una {app}. La puso otro móvil, y hay que quitarla para poner la nueva. Después tendrás que volver a escribir tus datos en ella. Si te parece bien, toca: Quitarla y poner la nueva."
+    },
+    "onlyAsleep": {
+      "title": "La tele solo se ha dormido",
+      "body": "Enciéndela y prueba otra vez. Deja el botón pulsado más rato.",
+      "buttons": ["Probar otra vez"],
+      "aloud": "La tele solo se ha dormido. Enciéndela y prueba otra vez. Apunta a la tele con el mando y deja el botón pulsado más rato."
+    },
+    "opening": {
+      "title": "Estoy moviendo el menú de tu tele",
+      "body": "Mira la tele. No toques el mando.",
+      "aloud": "Mira la tele y no toques el mando. Ahora muevo yo el menú de la tele."
+    },
+    "otherWay": {
+      "title": "Vamos a probar de otra manera",
+      "body": "No has hecho nada mal. Cada tele es un poco distinta.",
+      "buttons": ["Vale", "Avisar a alguien"],
+      "aloud": "Vamos a probar de otra manera. No has hecho nada mal. Cada tele es un poco distinta. Toca: Vale."
+    },
+    "phoneOffline": {
+      "title": "El móvil no tiene internet",
+      "body": "Lo necesito para seguir. Mira si te funciona el WhatsApp. Cuando vaya, toca «Probar otra vez».",
+      "buttons": ["Probar otra vez"],
+      "aloud": "El móvil no tiene internet. Lo necesito para seguir. Mira si te funciona el WhatsApp. Cuando vaya, toca: Probar otra vez."
+    },
+    "preparing": {
+      "title": "¡Muy bien! Tu tele ya está preparada",
+      "body": "Un momento. No tienes que hacer nada.",
+      "aloud": "¡Muy bien! Tu tele ya está preparada. Un momento. No tienes que hacer nada."
+    },
+    "pressAccept": {
+      "title": "Elige «{tvAccept}», abajo en esa ventana",
+      "body": "Pulsa hacia abajo y luego a la izquierda. Cuando esté blanco, pulsa en el centro.",
+      "buttons": ["Ya está", "No veo la ventana"],
+      "aloud": "Ahora elige el botón {tvAccept}. Está abajo, en esa misma ventana. Pulsa hacia abajo en el aro, y luego a la izquierda. Cuando se ponga blanco, pulsa en el centro. Luego toca: Ya está.",
+      "more": "Abajo hay dos botones. El bueno es el de la izquierda: «{tvAccept}»."
+    },
+    "pressHome": {
+      "title": "Pulsa el botón con una casa",
+      "body": "Está en el mando, debajo del aro. Con un toque corto sale el menú en la tele.",
+      "buttons": ["Ya ha salido"],
+      "aloud": "Pulsa en el mando el botón con una casa. Está debajo del aro. Dale un toque corto. En la tele sale el menú. Cuando lo veas, toca: Ya ha salido.",
+      "more": "Si el menú sale y se va, pulsa el botón otra vez. No lo dejes pulsado: un toque corto."
+    },
+    "resume": {
+      "title": "Seguimos donde lo dejaste",
+      "body": "Enciende la tele y coge su mando.",
+      "buttons": ["Seguir", "Empezar de nuevo"],
+      "aloud": "Seguimos donde lo dejaste. Enciende la tele y coge su mando. Luego toca: Seguir."
+    },
+    "samsungDown": {
+      "title": "Samsung no responde ahora",
+      "body": "No es culpa tuya. Prueba otra vez dentro de un rato.",
+      "buttons": ["Probar otra vez"],
+      "aloud": "Samsung no responde ahora. No es culpa tuya. Prueba otra vez dentro de un rato."
+    },
+    "searching": {
+      "title": "Estoy buscando tu tele",
+      "body": "Tarda unos segundos. No tienes que hacer nada.",
+      "aloud": "Estoy buscando tu tele. Tarda unos segundos. No tienes que hacer nada."
+    },
+    "secondNotice": {
+      "title": "¿Ha salido otro aviso en inglés?",
+      "body": "Tiene un solo botón: «{tvClose}».",
+      "buttons": ["Sí, ha salido", "No ha salido"],
+      "aloud": "¿Ha salido otro aviso en la tele? Está en inglés y tiene un solo botón. Si lo ves, toca: Sí, ha salido."
+    },
+    "seeSettings": {
+      "title": "¿Se ha iluminado este dibujo en la tele?",
+      "body": "Es un círculo blanco, a la izquierda, con unos cuadritos y una rueda dentro.",
+      "buttons": ["Sí, lo veo", "No, veo otra cosa"],
+      "aloud": "Mira la tele. ¿Se ha iluminado, abajo a la izquierda, un círculo blanco con unos cuadritos y una rueda dentro? Si lo ves, toca: Sí, lo veo. Si no, toca: No, veo otra cosa."
+    },
+    "several": {
+      "title": "¿Cuál es tu tele?",
+      "body": "Toca la que tienes delante. Fíjate en el tamaño.",
+      "buttons": ["", "No está aquí"],
+      "aloud": "He encontrado varias teles. Toca la que tienes delante. Fíjate en el tamaño."
+    },
+    "showNumbers": {
+      "title": "Pulsa el botón «123» del mando",
+      "body": "Con toques cortos. Primero sale un menú: es normal. Espera un poco y pulsa otra vez, hasta ver una fila de números.",
+      "buttons": ["Ya veo los números"],
+      "aloud": "Pulsa en el mando el botón que pone uno, dos, tres. Está arriba a la izquierda. Con toques cortos. Primero sale un menú: es normal. Espera un poco y pulsa otra vez, hasta ver una fila de números en la tele. Pueden hacer falta cuatro toques. Cuando los veas, toca: Ya veo los números.",
+      "more": "Todavía no pulses en el centro del aro. Si los números no salen, baja con el aro hasta los dibujos redondos de abajo, ve al que pone 123 y sube. Si tu mando tiene números, escribe con ellos 1 2 3 4 5."
+    },
+    "startingUp": {
+      "title": "La tele se está encendiendo",
+      "body": "Puede tardar un minuto. Yo te aviso.",
+      "buttons": ["", "Lleva un minuto en negro"],
+      "aloud": "Muy bien. La tele se está encendiendo. Puede tardar un minuto. Yo te aviso."
+    },
+    "stillBlack": {
+      "title": "Enciende la tele con el mando",
+      "body": "Pulsa una vez el botón de encender. Si ya está encendida, espera un poco: sigo yo.",
+      "buttons": ["Ya está encendida"],
+      "aloud": "Enciende la tele con el mando. Pulsa una vez el botón de encender, el de arriba del todo. Si ya está encendida, espera un poco: sigo yo."
+    },
+    "tooManyTries": {
+      "title": "Samsung pide que esperes un rato",
+      "body": "Se ha probado muchas veces seguidas. Vuelve a intentarlo dentro de una hora.",
+      "buttons": ["Probar otra vez"],
+      "aloud": "Samsung pide que esperes un rato, porque se ha probado muchas veces seguidas. Vuelve a intentarlo dentro de una hora."
+    },
+    "tooOld": {
+      "title": "{app} no funciona en esta tele",
+      "body": "Hace falta una Samsung de 2022 o más nueva.",
+      "buttons": ["Cerrar", "Buscar otra tele"],
+      "aloud": "{app} no funciona en esta tele. Hace falta una Samsung de 2022 o más nueva."
+    },
+    "trouble": {
+      "title": "Algo no ha salido bien",
+      "body": "No has hecho nada mal. Vamos a probar otra vez.",
+      "buttons": ["Probar otra vez", "Avisar a alguien"],
+      "aloud": "Algo no ha salido bien. No has hecho nada mal. Vamos a probar otra vez."
+    },
+    "turnOff": {
+      "title": "Deja pulsado el botón de encender",
+      "body": "Apunta con el mando a la tele. No lo sueltes aunque se ponga negra: suéltalo cuando salgan letras como estas.",
+      "buttons": ["", "No se apaga"],
+      "aloud": "Ahora vamos a apagar y encender la tele. Apunta a la tele con el mando y deja pulsado el botón de encender: es el rojo, arriba del todo. No lo sueltes aunque la pantalla se ponga negra. Suéltalo cuando salgan letras. No se borra nada.",
+      "more": "Apunta con la punta del mando a la tele, como si fuera una linterna. Cuenta despacio hasta diez sin soltar el botón."
+    },
+    "turnOnTv": {
+      "title": "Enciende la tele",
+      "body": "En cuanto esté encendida, sigo yo.",
+      "buttons": ["Ya está encendida"],
+      "aloud": "Enciende la tele. En cuanto esté encendida, sigo yo."
+    },
+    "tvClock": {
+      "title": "La hora de la tele no está bien",
+      "body": "Ponla en hora y lo probamos otra vez. Para ver cómo, toca «Ayuda» y «Explícamelo mejor».",
+      "buttons": ["Probar otra vez", "Avisar a alguien"],
+      "aloud": "La hora de la tele no está bien. Ponla en hora y lo probamos otra vez.",
+      "more": "En la tele, pulsa el botón con una casa y luego a la izquierda en el aro. Entra en Configuración, Toda la configuración, General y Privacidad, Hora, Modo de reloj, y elige Automático."
+    },
+    "tvOffline": {
+      "title": "La tele no tiene internet",
+      "body": "Prueba a abrir YouTube en la tele. Si se abre, toca «Probar otra vez». Si no, avisa a alguien: a la tele no le llega internet.",
+      "buttons": ["Probar otra vez", "Avisar a alguien"],
+      "aloud": "Parece que la tele no tiene internet, y lo necesita para terminar. Prueba a abrir YouTube en la tele. Si se abre, toca: Probar otra vez. Si no se abre, avisa a alguien."
+    },
+    "typeCode": {
+      "title": "Escribe 1 2 3 4 5 en la tele",
+      "body": "Verás iluminado el 6: ve a la izquierda hasta el 1. Pulsa en el centro en cada número, sin parar. Luego sube y elige «{tvDone}».",
+      "buttons": ["Ya los he escrito"],
+      "aloud": "Escribe en la tele uno, dos, tres, cuatro, cinco. Verás iluminado el seis: ve a la izquierda con el aro hasta el uno. Pulsa en el centro en cada número, sin parar. Al terminar, pulsa hacia arriba y elige {tvDone}. Luego toca: Ya los he escrito.",
+      "more": "Si lo iluminado es el dibujo redondo de debajo de los números, pulsa antes una vez hacia arriba. Hazlo seguido: si paras mucho rato, los números se van de la pantalla."
+    },
+    "typing": {
+      "title": "Estoy escribiendo 1 2 3 4 5 en la tele",
+      "body": "Mira la tele. No toques el mando.",
+      "aloud": "Mira la tele y no toques el mando. Ahora escribo yo: uno, dos, tres, cuatro, cinco."
+    },
+    "unplug": {
+      "title": "Desenchufa la tele un minuto",
+      "body": "Luego vuelve a enchufarla y enciéndela. Si el enchufe está en mal sitio, pide ayuda.",
+      "buttons": ["Ya la he enchufado", "No llego al enchufe"],
+      "aloud": "Desenchufa la tele. Espera un minuto, vuelve a enchufarla y enciéndela. No se borra nada. Si el enchufe está en mal sitio, pide ayuda a alguien.",
+      "more": "Si la tele tiene una cajita aparte, con los cables, desenchufa la cajita."
+    },
+    "updateTv": {
+      "title": "Pon la tele al día",
+      "body": "Entra en Configuración, Asistencia, Actualización del software, y elige «Actualizar ahora». No la apagues: se enciende ella sola.",
+      "buttons": ["Ya está al día", "Avisar a alguien"],
+      "aloud": "La tele sigue sin dejarme pasar. A veces se arregla poniéndola al día. En la tele, entra en Configuración, Asistencia, Actualización del software, y elige: Actualizar ahora. No la apagues: se enciende ella sola. Si te lías, avisa a alguien.",
+      "more": "Pulsa el botón con una casa y luego a la izquierda en el aro. Baja hasta Configuración y pulsa en el centro. Entra en Asistencia y en Actualización del software. Puede tardar un buen rato. Si la tele dice que ya tiene la última, toca «Ya está al día»."
+    },
+    "upToDate": {
+      "title": "{app} está al día",
+      "body": "Tienes la última versión. Para abrirla, pulsa en el mando el botón con una casa y ve a «{tvApps}».",
+      "buttons": ["Cerrar", "Instalar en otra tele"],
+      "aloud": "{app} está al día. Tienes la última versión. Para abrirla en la tele, pulsa en el mando el botón con una casa, y ve a {tvApps}. Suele estar al final."
+    },
+    "vpn": {
+      "title": "Apaga un momento la VPN del móvil",
+      "body": "Es una aplicación que no me deja ver la tele. A veces viene con el antivirus. Apágala y sigo yo.",
+      "buttons": ["Ya la he apagado"],
+      "aloud": "Apaga un momento la VPN del móvil. Es una aplicación que no me deja ver la tele. A veces viene con el antivirus. Apágala y sigo yo.",
+      "more": "Cuando hay una VPN puesta, arriba en el móvil sale una llave pequeña. Abre la aplicación que la pone, busca cómo apagarla y vuelve aquí. Si no sabes cuál es, avisa a alguien."
+    },
+    "waiting": {
+      "title": "Hay que esperar un poco",
+      "body": "Samsung está preparando el permiso. En cuanto esté, sigo yo.",
+      "aloud": "Hay que esperar un poco. Samsung está preparando el permiso. En cuanto esté, sigo yo. No uses el móvil para otra cosa."
+    },
+    "welcome": {
+      "title": "Vamos a poner {app} en tu tele",
+      "body": "Enciende la tele y coge su mando, el de Samsung. Yo te guío paso a paso, sin prisa.",
+      "buttons": ["Empezar"],
+      "aloud": "Hola. Vamos a poner {app} en tu tele Samsung. Enciende la tele y coge su mando: el de Samsung, no el de Movistar, Orange o Vodafone. Yo te guío paso a paso, sin prisa. Cuando quieras, toca el botón grande de abajo: Empezar."
+    },
+    "whichHome": {
+      "title": "¿A cuál se parece tu tele?",
+      "body": "Toca el que más se parezca.",
+      "aloud": "Mira el menú de la tele. ¿A cuál de estos tres dibujos se parece? Toca el que más se parezca."
+    },
+    "window": {
+      "title": "¿Ha salido esta ventana en la tele?",
+      "body": "Puede ser negra o azul. Está en inglés: es normal.",
+      "buttons": ["Sí, la veo", "No ha salido"],
+      "aloud": "¿Ha salido en la tele una ventana como la del dibujo? Puede ser negra o azul. Está en inglés: es normal. Si la ves, toca: Sí, la veo. Si no la ves, toca: No ha salido.",
+      "more": "Es una ventana negra o azul, en medio de la tele. Arriba tiene dos botones, «On» y «Off», y debajo cuatro casillas."
+    },
+    "writing": {
+      "title": "Estoy rellenando la ventana",
+      "body": "Mira la tele. No toques el mando.",
+      "aloud": "Mira la tele y no toques el mando. Ahora relleno yo la ventana."
+    },
+    "wrongNumber": {
+      "title": "El número de la tele es distinto",
+      "body": "Es fácil equivocarse. Volvemos a esa ventana y lo escribimos otra vez.",
+      "buttons": ["Escribirlo otra vez"],
+      "aloud": "El número de la tele es distinto. Es fácil equivocarse. Volvemos a esa ventana y lo escribimos otra vez."
+    }
+  }
+}

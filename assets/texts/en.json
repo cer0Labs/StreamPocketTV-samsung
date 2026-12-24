@@ -1,0 +1,555 @@
+{
+  "voice": "en-US",
+  "samsung": "en_US",
+  "fixed": {
+    "listen": "Listen",
+    "stop": "Stop",
+    "help": "Help",
+    "back": "Back",
+    "more": "See what follows",
+    "lookAtTv": "Look at the TV",
+    "wait": "Wait a moment",
+    "phase1": "Step 1 of 4: Find the TV",
+    "phase2": "Step 2 of 4: Get the TV ready",
+    "phase3": "Step 3 of 4: Off and on again",
+    "phase4": "Step 4 of 4: Install",
+    "countdown": "{time} left",
+    "helpTitle": "What do you need?",
+    "helpMore": "Explain it better",
+    "helpShare": "Ask someone",
+    "helpRestart": "Start again",
+    "helpData": "Details for whoever helps you",
+    "helpAbout": "About this app",
+    "close": "Close",
+    "share": "Hi. I am putting {app} on my Samsung TV and I am stuck at “{title}”. Can you help me?",
+    "leaveTitle": "Shall we leave it for another day?",
+    "leaveBody": "I remember where you are. We carry on from there another day.",
+    "leaveStay": "Carry on now",
+    "leaveGo": "Leave it for another day",
+    "samsungNote": "This is Samsung’s own page. I never see or keep your password.",
+    "samsungReturning": "Done! One moment…",
+    "samsungOffline": "Samsung’s page does not open. Check that the phone has internet.",
+    "samsungDown": "Samsung’s page is not answering right now.",
+    "samsungBusy": "Another app on the phone is in my way. Turn the phone off, turn it on and come back here.",
+    "samsungOdd": "Samsung did not finish properly. Let’s try again.",
+    "googleTitle": "With Google, another way",
+    "googleBody": "Tap the link below, the one about Google. Type your Google email, and Samsung sends a code to it.",
+    "understood": "Got it",
+    "tryAgain": "Try again",
+    "aboutBody": "This phone app puts {app} on your Samsung TV. It is free and open source. It is not made or approved by Samsung.",
+    "ordinal1": "first",
+    "ordinal2": "second",
+    "ordinal3": "third",
+    "ordinal4": "last",
+    "helpLeave": "Carry on another day",
+    "helpDataBody": "This is for the person helping you, if they ask for it.",
+    "copyData": "Send these details",
+    "unknownTv": "Samsung TV",
+    "whichWords": "A few words in the middle",
+    "whichIcons": "A row of pictures at the top",
+    "whichTile": "A square that says “APPS”",
+    "inTheTv": "On the TV",
+    "mustBe": "It should say",
+    "drawing": "Picture",
+    "samsungTyping": "Can’t see the blue button? Slide the page up with your finger.",
+    "aboutPrivacy": "What it does with your data",
+    "inches": "{inches} inches",
+    "anyApp": "one you don’t use",
+    "permissionIphone": "Local Network",
+    "permissionAndroid": "Nearby devices"
+  },
+  "screens": {
+    "account": {
+      "title": "Sign in to your Samsung account",
+      "body": "Samsung asks for it to install on your TV. Have your Samsung email and password at hand. It may send a code to your phone.",
+      "buttons": ["Open Samsung’s page", "I have no account"],
+      "aloud": "Samsung asks for your account to install on your TV. You will see its page right here. Type your Samsung email and password. It may send you a code by text message: type that too. I never see your password.",
+      "more": "It is the account used by Samsung phones and by the TV. If you don’t remember the password, you can set a new one on Samsung’s page. If you always sign in with Google, tap where that page says Google. A relative’s account works too."
+    },
+    "accountRefused": {
+      "title": "Samsung did not accept that account",
+      "body": "It happens with some. Try another one, such as a relative’s.",
+      "buttons": ["Use another account"],
+      "aloud": "Samsung did not accept that account. It happens with some, and you did nothing wrong. Try another one, such as a relative’s."
+    },
+    "allow": {
+      "title": "Look at the TV and choose “{tvAllow}”",
+      "body": "In a few seconds a message appears at the top right. When “{tvAllow}” is white, press the centre of the ring on the remote.",
+      "buttons": ["", "I don’t see the message"],
+      "aloud": "Look at the TV. In a few seconds a message appears at the top right, asking if your phone may come in. Check that the word {tvAllow} is white. Then press the centre of the ring on the remote: it is the big round button.",
+      "more": "If another word is white, move with the ring to “{tvAllow}” and press the centre. The message goes away by itself after thirty seconds."
+    },
+    "allowAgain": {
+      "title": "Shall I send the message again?",
+      "body": "Hold the remote and look at the TV. The message goes away by itself after a while.",
+      "buttons": ["Send the message", "I’ll use the remote"],
+      "aloud": "Shall I send the message again? Hold the remote and look at the TV. The message goes away by itself after a while. When you are ready, tap: Send the message."
+    },
+    "allowAgain.several": {
+      "title": "Shall I send the message again?",
+      "body": "Hold the remote and look at the TV. Did it appear on another TV at home? Then choose that one.",
+      "buttons": ["Send the message", "Choose another TV"],
+      "aloud": "Shall I send the message again? Hold the remote and look at the TV. If the message appeared on another TV at home, tap: Choose another TV."
+    },
+    "allowDenied": {
+      "title": "The TV did not let the phone in",
+      "body": "Never mind. We’ll do it with the remote.",
+      "buttons": ["Carry on with the remote", "Try again"],
+      "aloud": "The TV did not let the phone in. Never mind. We’ll do it with the remote."
+    },
+    "anotherDay": {
+      "title": "How to open it on the TV",
+      "body": "On the remote, press the button with a house and go to “{tvApps}”. It is usually at the end: look for this picture.",
+      "buttons": ["Got it"],
+      "aloud": "This is how to open it on the TV. On the remote, press the button with a house, and go to {tvApps}. It is usually at the end. Look for a picture like this one. Below it says {app}."
+    },
+    "appGone": {
+      "title": "The app is no longer on the TV",
+      "body": "Sometimes the TV removes it when it updates itself. Turn it on and we’ll put it back.",
+      "buttons": ["Put it back"],
+      "aloud": "The app is no longer on the TV. Sometimes the TV removes it when it updates itself. Turn on the TV and tap: Put it back."
+    },
+    "askNetwork": {
+      "title": "Your phone will ask you something",
+      "body": "When the question appears, tap “Allow”. It lets me find your TV.",
+      "buttons": ["OK"],
+      "aloud": "Your phone will ask if I may see the devices in your home. When the question appears, tap: Allow. It lets me find your TV. Now tap: OK."
+    },
+    "boxByHand.first": {
+      "title": "Type {part} in the first box",
+      "body": "Go down and then left, until the first one turns white on the TV. “123” brings up the numbers. When you finish, go up and choose “{tvDone}”.",
+      "buttons": ["Done"],
+      "aloud": "Below On there are four boxes. Press down on the ring of the remote, and then left, until the first one turns white on the TV. Press the button that says one, two, three on the remote until the numbers appear. Type: {partSpoken}. When you finish, press up and choose {tvDone}. Then tap: Done.",
+      "more": "“123” brings up a menu first: press it again, with short presses, until you see the numbers. If what is lit is the round picture below them, press up once first. If your remote has numbers, use those."
+    },
+    "boxByHand.next": {
+      "title": "Type {part} in the {ordinal} box",
+      "body": "Go to it with the ring. “123” brings up the numbers. When you finish, go up and choose “{tvDone}”.",
+      "buttons": ["Done", "Back to the previous one"],
+      "aloud": "With the ring, go to the {ordinal} box, until it turns white on the TV. Press the button that says one, two, three on the remote until the numbers appear. Type: {partSpoken}. When you finish, press up and choose {tvDone}. Then tap: Done.",
+      "more": "“123” brings up a menu first: press it again, with short presses, until you see the numbers. If what is lit is the round picture below them, press up once first. If your remote has numbers, use those."
+    },
+    "boxWithPhone.first": {
+      "title": "Go to the first box",
+      "body": "Press down and then left, until it turns white on the TV. Then tap “Type {part}”.",
+      "buttons": ["Type {part}"],
+      "aloud": "Below On there are four boxes. Press down on the ring of the remote, and then left, until the first one turns white on the TV. Then tap on the phone: Type. I type the number for you."
+    },
+    "boxWithPhone.next": {
+      "title": "Now, the {ordinal} box",
+      "body": "Go to it with the ring, until it turns white on the TV. Then tap “Type {part}”.",
+      "buttons": ["Type {part}", "{previous} did not appear"],
+      "aloud": "Now, the {ordinal} box. Go to it with the ring, until it turns white on the TV. Then tap on the phone: Type. If the previous number did not appear, tap the other button."
+    },
+    "busy": {
+      "title": "The TV is busy",
+      "body": "Wait a moment. I’ll carry on as soon as I can.",
+      "aloud": "The TV is busy. Wait a moment. I’ll carry on as soon as I can."
+    },
+    "checking": {
+      "title": "One moment, I’m checking",
+      "body": "You don’t have to do anything.",
+      "aloud": "One moment, I’m checking. You don’t have to do anything."
+    },
+    "chooseApps.icons": {
+      "title": "Go to the last picture at the top",
+      "body": "Press right on the ring until it lights up. Below it says “{tvApps}”.",
+      "buttons": ["It is lit now"],
+      "aloud": "At the top of the TV there is a row of pictures. Press right on the ring of the remote until the last one. Below it says {tvApps}. When it lights up, tap: It is lit now."
+    },
+    "chooseApps.tile": {
+      "title": "Go to “APPS” and press the centre",
+      "body": "It is the first square in the row of apps, on the left.",
+      "buttons": ["I’m in"],
+      "aloud": "With the ring of the remote, go to the square that says Apps. It is the first one in the row of apps, on the left. Press the centre. Then tap: I’m in."
+    },
+    "chooseApps.words": {
+      "title": "Go to the last word: “{tvApps}”",
+      "body": "Press right on the ring until it lights up.",
+      "buttons": ["It is lit now"],
+      "aloud": "On the TV there are a few words in a row. Press right on the ring of the remote until the last one, which says {tvApps}. When it lights up, tap: It is lit now."
+    },
+    "chooseOn": {
+      "title": "In that window, choose “On”",
+      "body": "It is the one on the left, and it is usually white already. Press the centre of the ring.",
+      "buttons": ["Done", "I don’t see the window"],
+      "aloud": "In that window, choose the On button. It is the one on the left, and it is usually white already. Press the centre of the ring. Then tap: Done.",
+      "more": "When you press it, the window changes: where it said “Developer mode: Off” it says “Developer mode: On”."
+    },
+    "chooseSettings": {
+      "title": "Go right down and find this picture",
+      "body": "Go down to the very end: an arrow lights up. Go up once and this picture lights up. Then press the centre.",
+      "buttons": ["I’m in", "I can’t find it"],
+      "aloud": "Press down on the ring about fifteen times, to the very end. A circle with an arrow lights up. Then press up once. On the left, a white circle with little squares and a wheel lights up. Press the centre. Then tap: I’m in.",
+      "more": "It is about fifteen times down. If you don’t see the arrow, keep going down. The right picture is on the left, and it is a white circle."
+    },
+    "compare.hand": {
+      "title": "Is it the same on the TV?",
+      "body": "At the top, “Developer mode: On”. Below it, these four numbers.",
+      "buttons": ["Yes, it’s the same", "No, something differs"],
+      "aloud": "Is it the same on the TV? Look at the first line: it must end in On, not in Off. And compare the four numbers. {addressSpoken}. If it is the same, tap: Yes, it’s the same."
+    },
+    "compare.phone": {
+      "title": "Is it the same on the TV?",
+      "body": "At the top, “Developer mode: On”. Below it, these four numbers. And at the bottom, “{tvAccept}” in white.",
+      "buttons": ["Yes, it’s the same", "No, something differs"],
+      "aloud": "Is it the same on the TV? Look at the first line: it must end in On, not in Off. Compare the four numbers. {addressSpoken}. And at the bottom, the {tvAccept} button must be white. If it is the same, tap: Yes, it’s the same."
+    },
+    "done": {
+      "title": "All done! It’s on your TV",
+      "body": "It has just opened on the TV: carry on there with the remote. If you don’t see it, tap “How do I open it?”.",
+      "buttons": ["Finish", "How do I open it?"],
+      "aloud": "All done! You now have {app} on your TV. It has just opened: carry on there with the remote. If you don’t see it, tap: How do I open it? You did very well."
+    },
+    "found": {
+      "title": "Is this your TV?",
+      "body": "If you only have one Samsung TV at home, this is it.",
+      "buttons": ["Yes, this is it", "Not this one"],
+      "aloud": "I found a TV. It is called {name}. If you only have one Samsung TV at home, this is it. Tap: Yes, this is it."
+    },
+    "found.account": {
+      "title": "Is this your TV?",
+      "body": "If you only have one Samsung TV at home, this is it. Later it will ask for your Samsung account: start looking for the password.",
+      "buttons": ["Yes, this is it", "Not this one"],
+      "aloud": "I found a TV. It is called {name}. If you only have one Samsung TV at home, this is it. Later it will ask for your Samsung account: start looking for the password. Now tap: Yes, this is it."
+    },
+    "halfDone": {
+      "title": "Well done! The hardest part is over",
+      "body": "A message in English appears on the TV. That is normal, leave it there.",
+      "buttons": ["Carry on"],
+      "aloud": "Well done! The hardest part is over. A message in English appears on the TV. That is normal, leave it there. Tap: Carry on."
+    },
+    "howToDelete": {
+      "title": "How to delete an app",
+      "body": "Go to the very end of “{tvApps}” and open “{tvAppSettings}”. Move to {target}, go down and choose “{tvDelete}”.",
+      "buttons": ["I’ve deleted it"],
+      "aloud": "This is how to delete an app. On the remote, press the button with a house, and go to {tvApps}. Go down to the very end and open {tvAppSettings}. Move to {target}, press down and choose {tvDelete}. Then tap: I’ve deleted it."
+    },
+    "installing": {
+      "title": "Installing: {percent} %",
+      "body": "Don’t turn off the TV or use the phone for anything else.",
+      "aloud": "I’m installing it now. Don’t turn off the TV or use the phone for anything else. I’ll tell you when it’s done."
+    },
+    "leave": {
+      "title": "You can leave the app now",
+      "body": "When you want to carry on, open it again.",
+      "aloud": "You can leave the app now. When you want to carry on, open it again."
+    },
+    "looking": {
+      "title": "One moment, I’m checking your TV",
+      "body": "You don’t have to do anything.",
+      "aloud": "One moment, I’m checking your TV. You don’t have to do anything."
+    },
+    "lostTv": {
+      "title": "I can’t see the TV any more",
+      "body": "If it has gone off, turn it on with the remote. I’m looking for it again.",
+      "buttons": ["It’s still on"],
+      "aloud": "I can’t see the TV any more. If it has gone off, turn it on with the remote. I’m looking for it again."
+    },
+    "lostWifi": {
+      "title": "The phone has lost the Wi-Fi",
+      "body": "Check if the Wi-Fi box is unplugged. Plug it in and wait a little: I’ll carry on.",
+      "buttons": ["Open Wi-Fi"],
+      "aloud": "The phone has lost the Wi-Fi. Check if the Wi-Fi box is unplugged. Plug it in and wait a little. I’ll carry on as soon as it is back."
+    },
+    "networkDenied": {
+      "title": "The phone won’t let me look for the TV",
+      "body": "Tap “Open the settings” and turn on “{permission}”. Then come back here.",
+      "buttons": ["Open the settings"],
+      "aloud": "The phone won’t let me look for the TV. Tap: Open the settings. There, turn on {permission}. Then come back here, and I’ll carry on."
+    },
+    "newVersion": {
+      "title": "There is a new version",
+      "body": "Turn on the TV and tap “Update”. It takes a few minutes.",
+      "buttons": ["Update", "Not now"],
+      "aloud": "There is a new version for your TV. Turn on the TV and tap: Update. It takes a few minutes."
+    },
+    "newVersion.several": {
+      "title": "There is a new version",
+      "body": "Turn on the TV “{name}” and tap “Update”. It takes a few minutes.",
+      "buttons": ["Update", "Not now"],
+      "aloud": "There is a new version for the TV called {name}. Turn it on and tap: Update. It takes a few minutes."
+    },
+    "noAccount": {
+      "title": "Making an account is free",
+      "body": "On Samsung’s page, tap “Create account”. The account of a relative who is with you works too.",
+      "buttons": ["Open Samsung’s page", "I do have an account"],
+      "aloud": "Making an account is free. On Samsung’s page, tap: Create account. You need an email address and your phone. The account of a relative who is with you works too."
+    },
+    "noEmail": {
+      "title": "Your account has no email address",
+      "body": "Samsung needs one to carry on. Add it on Samsung’s page and come back here.",
+      "buttons": ["Open my account", "I’ve added it"],
+      "aloud": "Your Samsung account has no email address. Samsung needs one to carry on. Add it on Samsung’s page and come back here."
+    },
+    "noSpace": {
+      "title": "There is no room left on the TV",
+      "body": "On the TV, delete an app you don’t use. Then we’ll try again.",
+      "buttons": ["See how to delete", "Try again"],
+      "aloud": "There is no room left on the TV. On the TV, delete an app you don’t use. Then we’ll try again."
+    },
+    "notFoundOn": {
+      "title": "I don’t see your TV yet",
+      "body": "Is it on? If not, turn it on with the remote. I’ll keep looking.",
+      "buttons": ["Yes, it’s on"],
+      "aloud": "I don’t see your TV yet. Is it on? If not, turn it on with the remote. I’ll keep looking."
+    },
+    "notFoundRestart": {
+      "title": "Turn the TV off and on again",
+      "body": "Wait a minute. I’ll keep looking.",
+      "buttons": ["I’ve turned it on", "Ask someone"],
+      "aloud": "Turn the TV off and on again. Wait a minute. I’ll keep looking."
+    },
+    "notFoundWifi": {
+      "title": "Are phone and TV on the same Wi-Fi?",
+      "body": "It must be your home Wi-Fi, not the one for guests. If the TV uses a cable, that is fine too.",
+      "buttons": ["Yes, the same", "See the phone’s Wi-Fi"],
+      "aloud": "Are the phone and the TV on the same Wi-Fi? It must be your home Wi-Fi, not the one for guests. If the TV uses a cable, that is fine too.",
+      "more": "If there is only one Wi-Fi at home, it is the same: tap “Yes, the same”. On the TV, look in Settings, All Settings, Connections, Network, Network Status. If your phone uses a VPN, turn it off for a moment."
+    },
+    "notSaved": {
+      "title": "The TV did not save the change",
+      "body": "It happens sometimes. We’ll do it again, and it will be quicker this time.",
+      "buttons": ["Do it again"],
+      "aloud": "The TV did not save the change. It happens sometimes, and you did nothing wrong. We’ll do it again, and it will be quicker this time."
+    },
+    "noWifi": {
+      "title": "Connect the phone to your home Wi-Fi",
+      "body": "In the phone’s settings, choose the Wi-Fi that the TV uses. Then come back here.",
+      "buttons": ["Open Wi-Fi"],
+      "aloud": "Connect the phone to your home Wi-Fi. In the phone’s settings, choose the Wi-Fi that the TV uses. Then come back here, and I’ll carry on."
+    },
+    "noWindow": {
+      "title": "The window won’t appear",
+      "body": "Unplugging the TV for a minute sometimes fixes it. Then plug it in, turn it on, and we’ll do it again.",
+      "buttons": ["I’ve turned it on", "Ask someone"],
+      "aloud": "The window won’t appear. You did nothing wrong. Unplugging the TV for a minute sometimes fixes it. Then plug it in, turn it on, and we’ll do it again. If not, ask someone.",
+      "more": "On some TVs it does not appear until you sign in to a Samsung account on the TV itself. You do that in its settings."
+    },
+    "numberChanged": {
+      "title": "A number must be changed on the TV",
+      "body": "It happens now and then and it’s not your fault. The steps are the same as on the first day.",
+      "buttons": ["Let’s go", "Another day"],
+      "aloud": "A number must be changed on the TV. It happens now and then and it’s not your fault. The steps are the same as on the first day, and I’ll guide you. If you like, tap: Let’s go."
+    },
+    "oldCopy": {
+      "title": "There is already a {app} on the TV",
+      "body": "Another phone put it there, and it must be removed to put the new one. Afterwards you’ll have to type your details in it again.",
+      "buttons": ["Remove it and put the new", "Not now"],
+      "aloud": "There is already a {app} on the TV. Another phone put it there, and it must be removed to put the new one. Afterwards you’ll have to type your details in it again. If that is all right, tap: Remove it and put the new."
+    },
+    "onlyAsleep": {
+      "title": "The TV only went to sleep",
+      "body": "Turn it on and try again. Hold the button down for longer.",
+      "buttons": ["Try again"],
+      "aloud": "The TV only went to sleep. Turn it on and try again. Point the remote at the TV and hold the button down for longer."
+    },
+    "opening": {
+      "title": "I’m moving your TV’s menu",
+      "body": "Look at the TV. Don’t touch the remote.",
+      "aloud": "Look at the TV and don’t touch the remote. I’m moving the TV’s menu now."
+    },
+    "otherWay": {
+      "title": "Let’s try another way",
+      "body": "You did nothing wrong. Every TV is a little different.",
+      "buttons": ["OK", "Ask someone"],
+      "aloud": "Let’s try another way. You did nothing wrong. Every TV is a little different. Tap: OK."
+    },
+    "phoneOffline": {
+      "title": "The phone has no internet",
+      "body": "I need it to carry on. Check if WhatsApp works. When it does, tap “Try again”.",
+      "buttons": ["Try again"],
+      "aloud": "The phone has no internet. I need it to carry on. Check if WhatsApp works. When it does, tap: Try again."
+    },
+    "preparing": {
+      "title": "Well done! Your TV is ready",
+      "body": "One moment. You don’t have to do anything.",
+      "aloud": "Well done! Your TV is ready. One moment. You don’t have to do anything."
+    },
+    "pressAccept": {
+      "title": "Choose “{tvAccept}”, at the bottom",
+      "body": "Press down and then left. When it is white, press the centre.",
+      "buttons": ["Done", "I don’t see the window"],
+      "aloud": "Now choose the {tvAccept} button. It is at the bottom of that same window. Press down on the ring, and then left. When it turns white, press the centre. Then tap: Done.",
+      "more": "There are two buttons at the bottom. The right one to choose is the one on the left: “{tvAccept}”."
+    },
+    "pressHome": {
+      "title": "Press the button with a house",
+      "body": "It is on the remote, below the ring. A short press brings up the menu on the TV.",
+      "buttons": ["It has appeared"],
+      "aloud": "On the remote, press the button with a house. It is below the ring. Give it a short press. The menu appears on the TV. When you see it, tap: It has appeared.",
+      "more": "If the menu appears and goes away, press the button again. Don’t hold it down: a short press."
+    },
+    "resume": {
+      "title": "We carry on where you left off",
+      "body": "Turn on the TV and take its remote.",
+      "buttons": ["Carry on", "Start again"],
+      "aloud": "We carry on where you left off. Turn on the TV and take its remote. Then tap: Carry on."
+    },
+    "samsungDown": {
+      "title": "Samsung is not answering now",
+      "body": "It’s not your fault. Try again in a while.",
+      "buttons": ["Try again"],
+      "aloud": "Samsung is not answering now. It’s not your fault. Try again in a while."
+    },
+    "searching": {
+      "title": "I’m looking for your TV",
+      "body": "It takes a few seconds. You don’t have to do anything.",
+      "aloud": "I’m looking for your TV. It takes a few seconds. You don’t have to do anything."
+    },
+    "secondNotice": {
+      "title": "Has another message appeared?",
+      "body": "It is in English and has a single button: “{tvClose}”.",
+      "buttons": ["Yes, it has", "No, it hasn’t"],
+      "aloud": "Has another message appeared on the TV? It is in English and has a single button. If you see it, tap: Yes, it has."
+    },
+    "seeSettings": {
+      "title": "Is this picture lit on the TV?",
+      "body": "It is a white circle, on the left, with little squares and a wheel inside.",
+      "buttons": ["Yes, I see it", "No, I see something else"],
+      "aloud": "Look at the TV. At the bottom left, is there a lit white circle with little squares and a wheel inside? If you see it, tap: Yes, I see it. If not, tap: No, I see something else."
+    },
+    "several": {
+      "title": "Which one is your TV?",
+      "body": "Tap the one in front of you. The size will help you.",
+      "buttons": ["", "It’s not here"],
+      "aloud": "I found several TVs. Tap the one in front of you. The size will help you."
+    },
+    "showNumbers": {
+      "title": "Press the “123” button on the remote",
+      "body": "With short presses. A menu appears first: that is normal. Wait a little and press again, until you see a row of numbers.",
+      "buttons": ["I see the numbers"],
+      "aloud": "On the remote, press the button that says one, two, three. It is at the top left. With short presses. A menu appears first: that is normal. Wait a little and press again, until you see a row of numbers on the TV. It may take four presses. When you see them, tap: I see the numbers.",
+      "more": "Don’t press the centre of the ring yet. If the numbers don’t appear, go down with the ring to the round pictures at the bottom, go to the one that says 123, and go up. If your remote has numbers, type 1 2 3 4 5 with them."
+    },
+    "startingUp": {
+      "title": "The TV is turning on",
+      "body": "It may take a minute. I’ll let you know.",
+      "buttons": ["", "Black for over a minute"],
+      "aloud": "Very good. The TV is turning on. It may take a minute. I’ll let you know."
+    },
+    "stillBlack": {
+      "title": "Turn on the TV with the remote",
+      "body": "Press the power button once. If it is on already, wait a little: I’ll carry on.",
+      "buttons": ["It’s on already"],
+      "aloud": "Turn on the TV with the remote. Press the power button once, the one at the very top. If it is on already, wait a little: I’ll carry on."
+    },
+    "tooManyTries": {
+      "title": "Samsung asks you to wait a while",
+      "body": "There were many tries in a row. Try again in an hour.",
+      "buttons": ["Try again"],
+      "aloud": "Samsung asks you to wait a while, because there were many tries in a row. Try again in an hour."
+    },
+    "tooOld": {
+      "title": "{app} doesn’t work on this TV",
+      "body": "It needs a Samsung from 2022 or newer.",
+      "buttons": ["Close", "Look for another TV"],
+      "aloud": "{app} doesn’t work on this TV. It needs a Samsung from 2022 or newer."
+    },
+    "trouble": {
+      "title": "Something did not go well",
+      "body": "You did nothing wrong. Let’s try again.",
+      "buttons": ["Try again", "Ask someone"],
+      "aloud": "Something did not go well. You did nothing wrong. Let’s try again."
+    },
+    "turnOff": {
+      "title": "Hold down the power button",
+      "body": "Point the remote at the TV. Don’t let go even if it goes black: let go when you see letters like these.",
+      "buttons": ["", "It doesn’t turn off"],
+      "aloud": "Now we’ll turn the TV off and on. Point the remote at the TV and hold down the power button: it is the red one, at the very top. Don’t let go even if the screen goes black. Let go when you see letters. Nothing gets deleted.",
+      "more": "Point the tip of the remote at the TV, as if it were a torch. Count slowly to ten without letting go of the button."
+    },
+    "turnOnTv": {
+      "title": "Turn on the TV",
+      "body": "As soon as it is on, I’ll carry on.",
+      "buttons": ["It’s on already"],
+      "aloud": "Turn on the TV. As soon as it is on, I’ll carry on."
+    },
+    "tvClock": {
+      "title": "The time on the TV is not right",
+      "body": "Set it and we’ll try again. To see how, tap “Help” and “Explain it better”.",
+      "buttons": ["Try again", "Ask someone"],
+      "aloud": "The time on the TV is not right. Set it and we’ll try again.",
+      "more": "On the TV, press the button with a house and then left on the ring. Go into Settings, All Settings, General & Privacy, Time, Clock Mode, and choose Auto."
+    },
+    "tvOffline": {
+      "title": "The TV has no internet",
+      "body": "Try opening YouTube on the TV. If it opens, tap “Try again”. If not, ask someone: no internet is reaching the TV.",
+      "buttons": ["Try again", "Ask someone"],
+      "aloud": "It seems the TV has no internet, and it needs it to finish. Try opening YouTube on the TV. If it opens, tap: Try again. If it does not open, ask someone."
+    },
+    "typeCode": {
+      "title": "Type 1 2 3 4 5 on the TV",
+      "body": "You’ll see the 6 lit: go left to the 1. Press the centre on each number, without stopping. Then go up and choose “{tvDone}”.",
+      "buttons": ["I’ve typed them"],
+      "aloud": "Type one, two, three, four, five on the TV. You’ll see the six lit: go left with the ring to the one. Press the centre on each number, without stopping. When you finish, press up and choose {tvDone}. Then tap: I’ve typed them.",
+      "more": "If what is lit is the round picture below the numbers, press up once first. Do it without long pauses: if you wait too long, the numbers leave the screen."
+    },
+    "typing": {
+      "title": "I’m typing 1 2 3 4 5 on the TV",
+      "body": "Look at the TV. Don’t touch the remote.",
+      "aloud": "Look at the TV and don’t touch the remote. I’m typing now: one, two, three, four, five."
+    },
+    "unplug": {
+      "title": "Unplug the TV for a minute",
+      "body": "Then plug it in again and turn it on. If the plug is hard to reach, ask for help.",
+      "buttons": ["I’ve plugged it in", "I can’t reach the plug"],
+      "aloud": "Unplug the TV. Wait a minute, plug it in again and turn it on. Nothing gets deleted. If the plug is hard to reach, ask someone for help.",
+      "more": "If the TV has a separate little box, with the cables, unplug the little box."
+    },
+    "updateTv": {
+      "title": "Update the TV itself",
+      "body": "Go into Settings, Support, Software Update, and choose “Update Now”. Don’t turn it off: it comes back on by itself.",
+      "buttons": ["It’s up to date", "Ask someone"],
+      "aloud": "The TV still won’t let me in. Updating it sometimes fixes that. On the TV, go into Settings, Support, Software Update, and choose: Update Now. Don’t turn it off: it comes back on by itself. If you get stuck, ask someone.",
+      "more": "Press the button with a house and then left on the ring. Go down to Settings and press the centre. Go into Support and Software Update. It may take quite a while. If the TV says it already has the latest one, tap “It’s up to date”."
+    },
+    "upToDate": {
+      "title": "{app} is up to date",
+      "body": "You have the latest version. To open it, press the button with a house on the remote and go to “{tvApps}”.",
+      "buttons": ["Close", "Install on another TV"],
+      "aloud": "{app} is up to date. You have the latest version. To open it on the TV, press the button with a house on the remote, and go to {tvApps}. It is usually at the end."
+    },
+    "vpn": {
+      "title": "Turn off the phone’s VPN for a moment",
+      "body": "It is an app that keeps me from seeing the TV. Sometimes it comes with the antivirus. Turn it off and I’ll carry on.",
+      "buttons": ["I’ve turned it off"],
+      "aloud": "Turn off the phone’s VPN for a moment. It is an app that keeps me from seeing the TV. Sometimes it comes with the antivirus. Turn it off and I’ll carry on.",
+      "more": "When a VPN is on, a small key appears at the top of the phone. Open the app that uses it, find how to turn it off and come back here. If you don’t know which one it is, ask someone."
+    },
+    "waiting": {
+      "title": "We have to wait a little",
+      "body": "Samsung is preparing the permission. As soon as it’s ready, I’ll carry on.",
+      "aloud": "We have to wait a little. Samsung is preparing the permission. As soon as it’s ready, I’ll carry on. Don’t use the phone for anything else."
+    },
+    "welcome": {
+      "title": "Let’s put {app} on your TV",
+      "body": "Turn on the TV and take its remote, the Samsung one. I’ll guide you step by step, no hurry.",
+      "buttons": ["Start"],
+      "aloud": "Hello. Let’s put {app} on your Samsung TV. Turn on the TV and take its remote: the Samsung one, not the one from your TV or internet company. I’ll guide you step by step, no hurry. When you like, tap the big button at the bottom: Start."
+    },
+    "whichHome": {
+      "title": "Which one looks like your TV?",
+      "body": "Tap the most similar one.",
+      "aloud": "Look at the TV’s menu. Which of these three pictures looks like it? Tap the most similar one."
+    },
+    "window": {
+      "title": "Has this window appeared on the TV?",
+      "body": "It may be black or blue. It is in English: that is normal.",
+      "buttons": ["Yes, I see it", "It hasn’t appeared"],
+      "aloud": "Has a window like the one in the picture appeared on the TV? It may be black or blue. If you see it, tap: Yes, I see it. If you don’t, tap: It hasn’t appeared.",
+      "more": "It is a black or blue window, in the middle of the TV. At the top it has two buttons, “On” and “Off”, and below them four boxes."
+    },
+    "writing": {
+      "title": "I’m filling in the window",
+      "body": "Look at the TV. Don’t touch the remote.",
+      "aloud": "Look at the TV and don’t touch the remote. I’m filling in the window now."
+    },
+    "wrongNumber": {
+      "title": "The number on the TV is different",
+      "body": "It’s an easy mistake. We’ll go back to that window and type it again.",
+      "buttons": ["Type it again"],
+      "aloud": "The number on the TV is different. It’s an easy mistake. We’ll go back to that window and type it again."
+    }
+  }
+}

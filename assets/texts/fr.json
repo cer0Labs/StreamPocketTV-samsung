@@ -1,0 +1,555 @@
+{
+  "voice": "fr-FR",
+  "samsung": "fr_FR",
+  "fixed": {
+    "listen": "Écouter",
+    "stop": "Arrêter",
+    "help": "Aide",
+    "back": "Retour",
+    "more": "Voir la suite",
+    "lookAtTv": "Regardez la télé",
+    "wait": "Un instant",
+    "phase1": "Étape 1 sur 4 : trouver la télé",
+    "phase2": "Étape 2 sur 4 : préparer la télé",
+    "phase3": "Étape 3 sur 4 : éteindre et rallumer",
+    "phase4": "Étape 4 sur 4 : installer",
+    "countdown": "Encore {time}",
+    "helpTitle": "De quoi avez-vous besoin ?",
+    "helpMore": "Mieux m’expliquer",
+    "helpShare": "Prévenir quelqu’un",
+    "helpRestart": "Recommencer",
+    "helpData": "Infos pour la personne qui vous aide",
+    "helpAbout": "À propos de cette application",
+    "close": "Fermer",
+    "share": "Bonjour. J’installe {app} sur ma télé Samsung et je n’arrive pas à passer « {title} ». Tu peux m’aider ?",
+    "leaveTitle": "On continue un autre jour ?",
+    "leaveBody": "Je retiens où vous en êtes. On reprendra de là.",
+    "leaveStay": "Continuer maintenant",
+    "leaveGo": "Reprendre un autre jour",
+    "samsungNote": "Cette page est celle de Samsung. Je ne vois pas votre mot de passe et je ne le garde pas.",
+    "samsungReturning": "C’est fait ! Un instant…",
+    "samsungOffline": "La page de Samsung ne s’ouvre pas. Vérifiez que le téléphone a Internet.",
+    "samsungDown": "La page de Samsung ne répond pas en ce moment.",
+    "samsungBusy": "Une autre application du téléphone me gêne. Éteignez le téléphone, rallumez-le et revenez ici.",
+    "samsungOdd": "Samsung n’a pas bien terminé. On essaie encore une fois.",
+    "googleTitle": "Avec Google, autrement",
+    "googleBody": "Touchez le lien du bas, celui qui parle de Google. Écrivez votre adresse Google, et Samsung y envoie un code.",
+    "understood": "Compris",
+    "tryAgain": "Réessayer",
+    "aboutBody": "Cette application de téléphone met {app} sur votre télé Samsung. Elle est gratuite et son code est ouvert. Elle n’est ni faite ni approuvée par Samsung.",
+    "ordinal1": "première",
+    "ordinal2": "deuxième",
+    "ordinal3": "troisième",
+    "ordinal4": "dernière",
+    "helpLeave": "Continuer un autre jour",
+    "helpDataBody": "C’est pour la personne qui vous aide, si elle le demande.",
+    "copyData": "Envoyer ces infos",
+    "unknownTv": "Télé Samsung",
+    "whichWords": "Quelques mots au milieu",
+    "whichIcons": "Une rangée de dessins en haut",
+    "whichTile": "Un carré marqué « APPS »",
+    "inTheTv": "Sur la télé",
+    "mustBe": "Il faut lire",
+    "drawing": "Dessin",
+    "samsungTyping": "Vous ne voyez pas le bouton bleu ? Faites monter la page avec le doigt.",
+    "aboutPrivacy": "Ce qu’elle fait de vos données",
+    "inches": "{inches} pouces",
+    "anyApp": "celle que vous n’utilisez pas",
+    "permissionIphone": "Réseau local",
+    "permissionAndroid": "Appareils à proximité"
+  },
+  "screens": {
+    "account": {
+      "title": "Entrez dans votre compte Samsung",
+      "body": "Samsung le demande pour installer sur votre télé. Préparez votre adresse et votre mot de passe Samsung. Un code peut arriver sur le téléphone.",
+      "buttons": ["Ouvrir la page de Samsung", "Je n’ai pas de compte"],
+      "aloud": "Samsung demande votre compte pour installer sur votre télé. Vous allez voir sa page ici même. Écrivez votre adresse et votre mot de passe Samsung. Il enverra peut-être un code par message : écrivez-le aussi. Moi, je ne vois pas votre mot de passe.",
+      "more": "C’est le compte des téléphones Samsung et de la télé. Si vous avez oublié le mot de passe, vous pouvez en choisir un nouveau sur la page de Samsung. Si vous entrez toujours avec Google, touchez là où cette page parle de Google. Le compte d’un proche convient aussi."
+    },
+    "accountRefused": {
+      "title": "Samsung n’a pas accepté ce compte",
+      "body": "Cela arrive avec certains. Essayez-en un autre, comme celui d’un proche.",
+      "buttons": ["Entrer avec un autre compte"],
+      "aloud": "Samsung n’a pas accepté ce compte. Cela arrive avec certains, et vous n’avez rien fait de mal. Essayez-en un autre, comme celui d’un proche."
+    },
+    "allow": {
+      "title": "Regardez la télé, choisissez « {tvAllow} »",
+      "body": "Dans quelques secondes, un message apparaît en haut à droite. Quand « {tvAllow} » est blanc, appuyez au centre de l’anneau de la télécommande.",
+      "buttons": ["", "Je ne vois pas le message"],
+      "aloud": "Regardez la télé. Dans quelques secondes, un message apparaît en haut à droite. Il demande si votre téléphone peut entrer. Vérifiez que le mot {tvAllow} est blanc. Appuyez alors au centre de l’anneau de la télécommande : c’est le grand bouton rond.",
+      "more": "Si un autre mot est blanc, allez avec l’anneau jusqu’à « {tvAllow} » et appuyez au centre. Le message part tout seul au bout de trente secondes."
+    },
+    "allowAgain": {
+      "title": "Je renvoie le message ?",
+      "body": "Prenez la télécommande en main et regardez la télé. Le message part tout seul au bout d’un moment.",
+      "buttons": ["Envoyer le message", "Le faire moi-même"],
+      "aloud": "Je renvoie le message ? Prenez la télécommande en main et regardez la télé. Le message part tout seul au bout d’un moment. Quand vous voulez, touchez : Envoyer le message."
+    },
+    "allowAgain.several": {
+      "title": "Je renvoie le message ?",
+      "body": "Prenez la télécommande en main et regardez la télé. Est-il apparu sur une autre télé de la maison ? Alors choisissez celle-là.",
+      "buttons": ["Envoyer le message", "Choisir une autre télé"],
+      "aloud": "Je renvoie le message ? Prenez la télécommande en main et regardez la télé. Si le message est apparu sur une autre télé de la maison, touchez : Choisir une autre télé."
+    },
+    "allowDenied": {
+      "title": "La télé n’a pas laissé entrer le téléphone",
+      "body": "Ce n’est pas grave. On le fait avec la télécommande.",
+      "buttons": ["Avec la télécommande", "Réessayer"],
+      "aloud": "La télé n’a pas laissé entrer le téléphone. Ce n’est pas grave. On le fait avec la télécommande."
+    },
+    "anotherDay": {
+      "title": "Pour l’ouvrir sur la télé",
+      "body": "Sur la télécommande, appuyez sur le bouton avec une maison et allez à « {tvApps} ». Elle est souvent à la fin : cherchez ce dessin.",
+      "buttons": ["Compris"],
+      "aloud": "Voici comment l’ouvrir sur la télé. Sur la télécommande, appuyez sur le bouton avec une maison, et allez à {tvApps}. Elle est souvent à la fin. Cherchez un dessin comme celui-ci. En dessous, il y a écrit {app}."
+    },
+    "appGone": {
+      "title": "L’application n’est plus sur la télé",
+      "body": "Parfois, la télé l’efface en se mettant à jour. Allumez-la et on la remet.",
+      "buttons": ["La remettre"],
+      "aloud": "L’application n’est plus sur la télé. Parfois, la télé l’efface en se mettant à jour. Allumez la télé et touchez : La remettre."
+    },
+    "askNetwork": {
+      "title": "Le téléphone va vous poser une question",
+      "body": "Quand la question apparaît, touchez « Autoriser ». C’est pour pouvoir trouver votre télé.",
+      "buttons": ["D’accord"],
+      "aloud": "Le téléphone va vous demander si je peux voir les appareils de votre maison. Quand la question apparaît, touchez : Autoriser. C’est pour pouvoir trouver votre télé. Maintenant, touchez : D’accord."
+    },
+    "boxByHand.first": {
+      "title": "Écrivez {part} dans la première case",
+      "body": "Descendez puis allez à gauche, jusqu’à ce que la première devienne blanche sur la télé. « 123 » fait venir les chiffres. À la fin, montez et choisissez « {tvDone} ».",
+      "buttons": ["C’est fait"],
+      "aloud": "Sous On, il y a quatre cases. Appuyez vers le bas sur l’anneau de la télécommande, puis vers la gauche, jusqu’à ce que la première devienne blanche sur la télé. Appuyez sur le bouton un, deux, trois de la télécommande jusqu’à voir les chiffres. Écrivez : {partSpoken}. À la fin, appuyez vers le haut et choisissez {tvDone}. Puis touchez : C’est fait.",
+      "more": "« 123 » fait d’abord venir un menu : appuyez encore, par petites pressions, jusqu’à voir les chiffres. Si c’est le dessin rond en dessous qui est allumé, appuyez d’abord une fois vers le haut. Si votre télécommande a des chiffres, utilisez-les."
+    },
+    "boxByHand.next": {
+      "title": "Écrivez {part} dans la {ordinal} case",
+      "body": "Allez-y avec l’anneau. « 123 » fait venir les chiffres. À la fin, montez et choisissez « {tvDone} ».",
+      "buttons": ["C’est fait", "Revenir à la précédente"],
+      "aloud": "Avec l’anneau, allez à la {ordinal} case, jusqu’à ce qu’elle devienne blanche sur la télé. Appuyez sur le bouton un, deux, trois de la télécommande jusqu’à voir les chiffres. Écrivez : {partSpoken}. À la fin, appuyez vers le haut et choisissez {tvDone}. Puis touchez : C’est fait.",
+      "more": "« 123 » fait d’abord venir un menu : appuyez encore, par petites pressions, jusqu’à voir les chiffres. Si c’est le dessin rond en dessous qui est allumé, appuyez d’abord une fois vers le haut. Si votre télécommande a des chiffres, utilisez-les."
+    },
+    "boxWithPhone.first": {
+      "title": "Allez à la première case",
+      "body": "Appuyez vers le bas puis vers la gauche, jusqu’à ce qu’elle devienne blanche sur la télé. Puis touchez « Écrire {part} ».",
+      "buttons": ["Écrire {part}"],
+      "aloud": "Sous On, il y a quatre cases. Appuyez vers le bas sur l’anneau de la télécommande, puis vers la gauche, jusqu’à ce que la première devienne blanche sur la télé. Puis touchez sur le téléphone : Écrire. C’est moi qui écris le nombre."
+    },
+    "boxWithPhone.next": {
+      "title": "Maintenant, la {ordinal} case",
+      "body": "Allez-y avec l’anneau, jusqu’à ce qu’elle devienne blanche sur la télé. Puis touchez « Écrire {part} ».",
+      "buttons": ["Écrire {part}", "{previous} n’est pas apparu"],
+      "aloud": "Maintenant, la {ordinal} case. Allez-y avec l’anneau, jusqu’à ce qu’elle devienne blanche sur la télé. Puis touchez sur le téléphone : Écrire. Si le nombre d’avant n’est pas apparu, touchez l’autre bouton."
+    },
+    "busy": {
+      "title": "La télé est occupée",
+      "body": "Un instant. Dès que je peux, je continue.",
+      "aloud": "La télé est occupée. Un instant. Dès que je peux, je continue."
+    },
+    "checking": {
+      "title": "Un instant, je regarde",
+      "body": "Vous n’avez rien à faire.",
+      "aloud": "Un instant, je regarde. Vous n’avez rien à faire."
+    },
+    "chooseApps.icons": {
+      "title": "Allez au dernier dessin en haut",
+      "body": "Appuyez vers la droite sur l’anneau jusqu’à ce qu’il s’allume. En dessous, il y a écrit « {tvApps} ».",
+      "buttons": ["Il est allumé"],
+      "aloud": "En haut de la télé, il y a une rangée de dessins. Appuyez vers la droite sur l’anneau de la télécommande jusqu’au dernier. En dessous, il y a écrit {tvApps}. Quand il s’allume, touchez : Il est allumé."
+    },
+    "chooseApps.tile": {
+      "title": "Allez sur « APPS », appuyez au centre",
+      "body": "C’est le premier carré de la rangée des applications, à gauche.",
+      "buttons": ["J’y suis"],
+      "aloud": "Avec l’anneau de la télécommande, allez sur le carré marqué Apps. C’est le premier de la rangée des applications, à gauche. Appuyez au centre. Puis touchez : J’y suis."
+    },
+    "chooseApps.words": {
+      "title": "Allez au dernier mot : « {tvApps} »",
+      "body": "Appuyez vers la droite sur l’anneau jusqu’à ce qu’il s’allume.",
+      "buttons": ["Il est allumé"],
+      "aloud": "Sur la télé, il y a quelques mots côte à côte. Appuyez vers la droite sur l’anneau de la télécommande jusqu’au dernier, où il y a écrit {tvApps}. Quand il s’allume, touchez : Il est allumé."
+    },
+    "chooseOn": {
+      "title": "Dans cette fenêtre, choisissez « On »",
+      "body": "C’est celui de gauche, et il est souvent déjà blanc. Appuyez au centre de l’anneau.",
+      "buttons": ["C’est fait", "Je ne vois pas la fenêtre"],
+      "aloud": "Dans cette fenêtre, choisissez le bouton On. C’est celui de gauche, et il est souvent déjà blanc. Appuyez au centre de l’anneau. Puis touchez : C’est fait.",
+      "more": "Quand vous appuyez, la fenêtre change : au lieu de « Developer mode: Off », il y a écrit « Developer mode: On »."
+    },
+    "chooseSettings": {
+      "title": "Descendez tout en bas, à ce dessin",
+      "body": "Descendez jusqu’au bout : une flèche s’allume. Montez une fois et ce dessin s’allume. Appuyez alors au centre.",
+      "buttons": ["J’y suis", "Je ne le trouve pas"],
+      "aloud": "Appuyez vers le bas sur l’anneau une quinzaine de fois, jusqu’au bout. Un cercle avec une flèche s’allume. Appuyez alors une fois vers le haut. À gauche, un cercle blanc avec des petits carrés et une roue s’allume. Appuyez au centre. Puis touchez : J’y suis.",
+      "more": "Il faut descendre une quinzaine de fois. Si vous ne voyez pas la flèche, continuez à descendre. Le bon dessin est à gauche, et c’est un cercle blanc."
+    },
+    "compare.hand": {
+      "title": "Est-ce pareil sur la télé ?",
+      "body": "En haut, « Developer mode: On ». En dessous, ces quatre nombres.",
+      "buttons": ["Oui, c’est pareil", "Non, c’est différent"],
+      "aloud": "Est-ce pareil sur la télé ? Regardez la première ligne : elle doit finir par On, pas par Off. Et comparez les quatre nombres. {addressSpoken}. Si c’est pareil, touchez : Oui, c’est pareil."
+    },
+    "compare.phone": {
+      "title": "Est-ce pareil sur la télé ?",
+      "body": "En haut, « Developer mode: On ». En dessous, ces quatre nombres. Et tout en bas, « {tvAccept} » en blanc.",
+      "buttons": ["Oui, c’est pareil", "Non, c’est différent"],
+      "aloud": "Est-ce pareil sur la télé ? Regardez la première ligne : elle doit finir par On, pas par Off. Comparez les quatre nombres. {addressSpoken}. Et tout en bas, le bouton {tvAccept} doit être blanc. Si c’est pareil, touchez : Oui, c’est pareil."
+    },
+    "done": {
+      "title": "C’est fait ! Elle est sur votre télé",
+      "body": "Elle vient de s’ouvrir sur la télé : continuez là-bas avec la télécommande. Si vous ne la voyez pas, touchez « Comment l’ouvrir ? ».",
+      "buttons": ["Terminer", "Comment l’ouvrir ?"],
+      "aloud": "C’est fait ! Vous avez {app} sur votre télé. Elle vient de s’ouvrir : continuez là-bas avec la télécommande. Si vous ne la voyez pas, touchez : Comment l’ouvrir ? Vous avez très bien fait."
+    },
+    "found": {
+      "title": "Est-ce votre télé ?",
+      "body": "Si vous n’avez qu’une télé Samsung à la maison, c’est elle.",
+      "buttons": ["Oui, c’est elle", "Ce n’est pas elle"],
+      "aloud": "J’ai trouvé une télé. Elle s’appelle {name}. Si vous n’avez qu’une télé Samsung à la maison, c’est elle. Touchez : Oui, c’est elle."
+    },
+    "found.account": {
+      "title": "Est-ce votre télé ?",
+      "body": "Si vous n’avez qu’une télé Samsung à la maison, c’est elle. Plus tard, elle demandera votre compte Samsung : cherchez déjà le mot de passe.",
+      "buttons": ["Oui, c’est elle", "Ce n’est pas elle"],
+      "aloud": "J’ai trouvé une télé. Elle s’appelle {name}. Si vous n’avez qu’une télé Samsung à la maison, c’est elle. Plus tard, elle demandera votre compte Samsung : cherchez déjà le mot de passe. Maintenant, touchez : Oui, c’est elle."
+    },
+    "halfDone": {
+      "title": "Bravo ! Le plus dur est fait",
+      "body": "Un message en anglais apparaît sur la télé. C’est normal, laissez-le.",
+      "buttons": ["Continuer"],
+      "aloud": "Bravo ! Le plus dur est fait. Un message en anglais apparaît sur la télé. C’est normal, laissez-le. Touchez : Continuer."
+    },
+    "howToDelete": {
+      "title": "Comment effacer une application",
+      "body": "Descendez au bout de « {tvApps} » et entrez dans « {tvAppSettings} ». Allez sur {target}, descendez et choisissez « {tvDelete} ».",
+      "buttons": ["Je l’ai effacée"],
+      "aloud": "Voici comment effacer une application. Sur la télécommande, appuyez sur le bouton avec une maison, et allez à {tvApps}. Descendez jusqu’au bout et entrez dans {tvAppSettings}. Allez sur {target}, appuyez vers le bas et choisissez {tvDelete}. Puis touchez : Je l’ai effacée."
+    },
+    "installing": {
+      "title": "Installation : {percent} %",
+      "body": "N’éteignez pas la télé et n’utilisez pas le téléphone pour autre chose.",
+      "aloud": "J’installe. N’éteignez pas la télé et n’utilisez pas le téléphone pour autre chose. Je vous préviens quand c’est fini."
+    },
+    "leave": {
+      "title": "Vous pouvez quitter l’application",
+      "body": "Quand vous voudrez continuer, ouvrez-la à nouveau.",
+      "aloud": "Vous pouvez quitter l’application. Quand vous voudrez continuer, ouvrez-la à nouveau."
+    },
+    "looking": {
+      "title": "Un instant, je regarde votre télé",
+      "body": "Vous n’avez rien à faire.",
+      "aloud": "Un instant, je regarde votre télé. Vous n’avez rien à faire."
+    },
+    "lostTv": {
+      "title": "Je ne vois plus la télé",
+      "body": "Si elle s’est éteinte, rallumez-la avec la télécommande. Je la cherche à nouveau.",
+      "buttons": ["Elle est toujours allumée"],
+      "aloud": "Je ne vois plus la télé. Si elle s’est éteinte, rallumez-la avec la télécommande. Je la cherche à nouveau."
+    },
+    "lostWifi": {
+      "title": "Le téléphone n’a plus de Wi-Fi",
+      "body": "Regardez si la box Internet est débranchée. Rebranchez-la et attendez un peu : je continue.",
+      "buttons": ["Ouvrir le Wi-Fi"],
+      "aloud": "Le téléphone n’a plus de Wi-Fi. Regardez si la box Internet est débranchée. Rebranchez-la et attendez un peu. Je continue dès qu’il revient."
+    },
+    "networkDenied": {
+      "title": "Le téléphone m’empêche de chercher",
+      "body": "Touchez « Ouvrir les réglages » et activez « {permission} ». Puis revenez ici.",
+      "buttons": ["Ouvrir les réglages"],
+      "aloud": "Le téléphone m’empêche de chercher la télé. Touchez : Ouvrir les réglages. Là, activez {permission}. Puis revenez ici, et je continue."
+    },
+    "newVersion": {
+      "title": "Il y a une nouvelle version",
+      "body": "Allumez la télé et touchez « Mettre à jour ». Cela prend quelques minutes.",
+      "buttons": ["Mettre à jour", "Pas maintenant"],
+      "aloud": "Il y a une nouvelle version pour votre télé. Allumez la télé et touchez : Mettre à jour. Cela prend quelques minutes."
+    },
+    "newVersion.several": {
+      "title": "Il y a une nouvelle version",
+      "body": "Allumez la télé « {name} » et touchez « Mettre à jour ». Cela prend quelques minutes.",
+      "buttons": ["Mettre à jour", "Pas maintenant"],
+      "aloud": "Il y a une nouvelle version pour la télé qui s’appelle {name}. Allumez-la et touchez : Mettre à jour. Cela prend quelques minutes."
+    },
+    "noAccount": {
+      "title": "Créer un compte est gratuit",
+      "body": "Sur la page de Samsung, touchez « Créer un compte ». Celui d’un proche qui est avec vous convient aussi.",
+      "buttons": ["Ouvrir la page de Samsung", "J’ai déjà un compte"],
+      "aloud": "Créer un compte est gratuit. Sur la page de Samsung, touchez : Créer un compte. Il vous faut une adresse e-mail et votre téléphone. Le compte d’un proche qui est avec vous convient aussi."
+    },
+    "noEmail": {
+      "title": "Il manque une adresse à votre compte",
+      "body": "Samsung a besoin d’une adresse e-mail pour continuer. Ajoutez-la sur sa page et revenez ici.",
+      "buttons": ["Ouvrir mon compte", "Je l’ai ajoutée"],
+      "aloud": "Il manque une adresse e-mail à votre compte Samsung. Samsung en a besoin pour continuer. Ajoutez-la sur sa page et revenez ici."
+    },
+    "noSpace": {
+      "title": "Il n’y a plus de place sur la télé",
+      "body": "Effacez sur la télé une application que vous n’utilisez pas. Puis on réessaie.",
+      "buttons": ["Voir comment effacer", "Réessayer"],
+      "aloud": "Il n’y a plus de place sur la télé. Effacez sur la télé une application que vous n’utilisez pas. Puis on réessaie."
+    },
+    "notFoundOn": {
+      "title": "Je ne vois pas encore votre télé",
+      "body": "Est-elle allumée ? Sinon, allumez-la avec la télécommande. Moi, je continue à chercher.",
+      "buttons": ["Oui, elle est allumée"],
+      "aloud": "Je ne vois pas encore votre télé. Est-elle allumée ? Sinon, allumez-la avec la télécommande. Moi, je continue à chercher."
+    },
+    "notFoundRestart": {
+      "title": "Éteignez la télé et rallumez-la",
+      "body": "Attendez une minute. Moi, je continue à chercher.",
+      "buttons": ["Je l’ai rallumée", "Prévenir quelqu’un"],
+      "aloud": "Éteignez la télé et rallumez-la. Attendez une minute. Moi, je continue à chercher."
+    },
+    "notFoundWifi": {
+      "title": "Le téléphone a-t-il le Wi-Fi de la télé ?",
+      "body": "Ce doit être celui de la maison, pas celui des invités. Si la télé est branchée par câble, cela convient aussi.",
+      "buttons": ["Oui, le même", "Voir le Wi-Fi du téléphone"],
+      "aloud": "Le téléphone et la télé ont-ils le même Wi-Fi ? Ce doit être celui de la maison, pas celui des invités. Si la télé est branchée par câble, cela convient aussi.",
+      "more": "S’il n’y a qu’un Wi-Fi à la maison, c’est le même : touchez « Oui, le même ». Sur la télé, regardez dans Paramètres, Tous les paramètres, Connexions, Réseau, État du réseau. Si le téléphone utilise un VPN, éteignez-le un moment."
+    },
+    "notSaved": {
+      "title": "La télé n’a pas gardé le changement",
+      "body": "Cela arrive. On recommence, et cette fois ce sera plus rapide.",
+      "buttons": ["Recommencer"],
+      "aloud": "La télé n’a pas gardé le changement. Cela arrive, et vous n’avez rien fait de mal. On recommence, et cette fois ce sera plus rapide."
+    },
+    "noWifi": {
+      "title": "Connectez le téléphone au Wi-Fi",
+      "body": "Dans les réglages du téléphone, choisissez le Wi-Fi que la télé utilise. Puis revenez ici.",
+      "buttons": ["Ouvrir le Wi-Fi"],
+      "aloud": "Connectez le téléphone au Wi-Fi de la maison. Dans les réglages du téléphone, choisissez le Wi-Fi que la télé utilise. Puis revenez ici, et je continue."
+    },
+    "noWindow": {
+      "title": "La fenêtre ne veut pas apparaître",
+      "body": "Débrancher la télé une minute aide parfois. Rebranchez-la ensuite, allumez-la, et on recommence.",
+      "buttons": ["Je l’ai rallumée", "Prévenir quelqu’un"],
+      "aloud": "La fenêtre ne veut pas apparaître. Vous n’avez rien fait de mal. Débrancher la télé une minute aide parfois. Rebranchez-la ensuite, allumez-la, et on recommence. Sinon, prévenez quelqu’un.",
+      "more": "Sur certaines télés, elle n’apparaît qu’après être entré dans un compte Samsung sur la télé elle-même. Cela se fait dans ses paramètres."
+    },
+    "numberChanged": {
+      "title": "Il faut changer un nombre sur la télé",
+      "body": "Cela arrive de temps en temps et ce n’est pas votre faute. Ce sont les mêmes étapes que le premier jour.",
+      "buttons": ["Allons-y", "Un autre jour"],
+      "aloud": "Il faut changer un nombre sur la télé. Cela arrive de temps en temps et ce n’est pas votre faute. Ce sont les mêmes étapes que le premier jour, et je vous guide. Si vous voulez, touchez : Allons-y."
+    },
+    "oldCopy": {
+      "title": "Il y a déjà une {app} sur la télé",
+      "body": "Un autre téléphone l’a mise, et il faut l’enlever pour mettre la nouvelle. Ensuite, vous devrez y écrire à nouveau vos informations.",
+      "buttons": ["La remplacer par la nouvelle", "Pas maintenant"],
+      "aloud": "Il y a déjà une {app} sur la télé. Un autre téléphone l’a mise, et il faut l’enlever pour mettre la nouvelle. Ensuite, vous devrez y écrire à nouveau vos informations. Si cela vous convient, touchez : La remplacer par la nouvelle."
+    },
+    "onlyAsleep": {
+      "title": "La télé s’est juste endormie",
+      "body": "Allumez-la et essayez encore. Gardez le bouton enfoncé plus longtemps.",
+      "buttons": ["Réessayer"],
+      "aloud": "La télé s’est juste endormie. Allumez-la et essayez encore. Pointez la télécommande vers la télé et gardez le bouton enfoncé plus longtemps."
+    },
+    "opening": {
+      "title": "Je fais bouger le menu de la télé",
+      "body": "Regardez la télé. Ne touchez pas la télécommande.",
+      "aloud": "Regardez la télé et ne touchez pas la télécommande. C’est moi qui fais bouger le menu de la télé."
+    },
+    "otherWay": {
+      "title": "On va essayer autrement",
+      "body": "Vous n’avez rien fait de mal. Chaque télé est un peu différente.",
+      "buttons": ["D’accord", "Prévenir quelqu’un"],
+      "aloud": "On va essayer autrement. Vous n’avez rien fait de mal. Chaque télé est un peu différente. Touchez : D’accord."
+    },
+    "phoneOffline": {
+      "title": "Le téléphone n’a pas Internet",
+      "body": "J’en ai besoin pour continuer. Regardez si WhatsApp marche. Quand c’est bon, touchez « Réessayer ».",
+      "buttons": ["Réessayer"],
+      "aloud": "Le téléphone n’a pas Internet. J’en ai besoin pour continuer. Regardez si WhatsApp marche. Quand c’est bon, touchez : Réessayer."
+    },
+    "preparing": {
+      "title": "Bravo ! Votre télé est prête",
+      "body": "Un instant. Vous n’avez rien à faire.",
+      "aloud": "Bravo ! Votre télé est prête. Un instant. Vous n’avez rien à faire."
+    },
+    "pressAccept": {
+      "title": "Choisissez « {tvAccept} », tout en bas",
+      "body": "Appuyez vers le bas puis vers la gauche. Quand il est blanc, appuyez au centre.",
+      "buttons": ["C’est fait", "Je ne vois pas la fenêtre"],
+      "aloud": "Maintenant, choisissez le bouton {tvAccept}. Il est en bas de cette même fenêtre. Appuyez vers le bas sur l’anneau, puis vers la gauche. Quand il devient blanc, appuyez au centre. Puis touchez : C’est fait.",
+      "more": "En bas, il y a deux boutons. Le bon est celui de gauche : « {tvAccept} »."
+    },
+    "pressHome": {
+      "title": "Appuyez sur le bouton avec une maison",
+      "body": "Il est sur la télécommande, sous l’anneau. Une petite pression fait venir le menu sur la télé.",
+      "buttons": ["Il est apparu"],
+      "aloud": "Sur la télécommande, appuyez sur le bouton avec une maison. Il est sous l’anneau. Une petite pression suffit. Le menu apparaît sur la télé. Quand vous le voyez, touchez : Il est apparu.",
+      "more": "Si le menu apparaît et repart, appuyez encore une fois sur le bouton. Ne le gardez pas enfoncé : une petite pression."
+    },
+    "resume": {
+      "title": "On reprend là où vous étiez",
+      "body": "Allumez la télé et prenez sa télécommande.",
+      "buttons": ["Continuer", "Recommencer"],
+      "aloud": "On reprend là où vous étiez. Allumez la télé et prenez sa télécommande. Puis touchez : Continuer."
+    },
+    "samsungDown": {
+      "title": "Samsung ne répond pas maintenant",
+      "body": "Ce n’est pas votre faute. Réessayez dans un moment.",
+      "buttons": ["Réessayer"],
+      "aloud": "Samsung ne répond pas maintenant. Ce n’est pas votre faute. Réessayez dans un moment."
+    },
+    "searching": {
+      "title": "Je cherche votre télé",
+      "body": "Cela prend quelques secondes. Vous n’avez rien à faire.",
+      "aloud": "Je cherche votre télé. Cela prend quelques secondes. Vous n’avez rien à faire."
+    },
+    "secondNotice": {
+      "title": "Un autre message est-il apparu ?",
+      "body": "Il est en anglais et n’a qu’un bouton : « {tvClose} ».",
+      "buttons": ["Oui, il est apparu", "Non, rien"],
+      "aloud": "Un autre message est-il apparu sur la télé ? Il est en anglais et n’a qu’un bouton. Si vous le voyez, touchez : Oui, il est apparu."
+    },
+    "seeSettings": {
+      "title": "Ce dessin est-il allumé sur la télé ?",
+      "body": "C’est un cercle blanc, à gauche, avec des petits carrés et une roue dedans.",
+      "buttons": ["Oui, je le vois", "Non, je vois autre chose"],
+      "aloud": "Regardez la télé. En bas à gauche, voyez-vous un cercle blanc allumé, avec des petits carrés et une roue dedans ? Si vous le voyez, touchez : Oui, je le vois. Sinon, touchez : Non, je vois autre chose."
+    },
+    "several": {
+      "title": "Laquelle est votre télé ?",
+      "body": "Touchez celle qui est devant vous. Aidez-vous de la taille.",
+      "buttons": ["", "Elle n’est pas là"],
+      "aloud": "J’ai trouvé plusieurs télés. Touchez celle qui est devant vous. Aidez-vous de la taille."
+    },
+    "showNumbers": {
+      "title": "Appuyez sur « 123 » de la télécommande",
+      "body": "Par petites pressions. D’abord vient un menu : c’est normal. Attendez un peu et appuyez encore, jusqu’à voir une rangée de chiffres.",
+      "buttons": ["Je vois les chiffres"],
+      "aloud": "Sur la télécommande, appuyez sur le bouton marqué un, deux, trois. Il est en haut à gauche. Par petites pressions. D’abord vient un menu : c’est normal. Attendez un peu et appuyez encore, jusqu’à voir une rangée de chiffres sur la télé. Il faut parfois quatre pressions. Quand vous les voyez, touchez : Je vois les chiffres.",
+      "more": "N’appuyez pas encore au centre de l’anneau. Si les chiffres ne viennent pas, descendez avec l’anneau jusqu’aux dessins ronds du bas, allez sur celui marqué 123 et montez. Si votre télécommande a des chiffres, écrivez 1 2 3 4 5 avec eux."
+    },
+    "startingUp": {
+      "title": "La télé s’allume",
+      "body": "Cela peut prendre une minute. Je vous préviens.",
+      "buttons": ["", "Noire depuis une minute"],
+      "aloud": "Très bien. La télé s’allume. Cela peut prendre une minute. Je vous préviens."
+    },
+    "stillBlack": {
+      "title": "Allumez la télé avec la télécommande",
+      "body": "Appuyez une fois sur le bouton d’allumage. Si elle est déjà allumée, attendez un peu : je continue.",
+      "buttons": ["Elle est déjà allumée"],
+      "aloud": "Allumez la télé avec la télécommande. Appuyez une fois sur le bouton d’allumage, celui tout en haut. Si elle est déjà allumée, attendez un peu : je continue."
+    },
+    "tooManyTries": {
+      "title": "Samsung demande d’attendre un peu",
+      "body": "Il y a eu beaucoup d’essais à la suite. Réessayez dans une heure.",
+      "buttons": ["Réessayer"],
+      "aloud": "Samsung demande d’attendre un peu, car il y a eu beaucoup d’essais à la suite. Réessayez dans une heure."
+    },
+    "tooOld": {
+      "title": "{app} ne marche pas sur cette télé",
+      "body": "Il faut une Samsung de 2022 ou plus récente.",
+      "buttons": ["Fermer", "Chercher une autre télé"],
+      "aloud": "{app} ne marche pas sur cette télé. Il faut une Samsung de 2022 ou plus récente."
+    },
+    "trouble": {
+      "title": "Quelque chose n’a pas marché",
+      "body": "Vous n’avez rien fait de mal. On va réessayer.",
+      "buttons": ["Réessayer", "Prévenir quelqu’un"],
+      "aloud": "Quelque chose n’a pas marché. Vous n’avez rien fait de mal. On va réessayer."
+    },
+    "turnOff": {
+      "title": "Gardez le bouton d’allumage enfoncé",
+      "body": "Pointez la télécommande vers la télé. Ne lâchez pas même si l’écran devient noir : lâchez quand des lettres comme celles-ci apparaissent.",
+      "buttons": ["", "Elle ne s’éteint pas"],
+      "aloud": "Maintenant, on éteint et on rallume la télé. Pointez la télécommande vers la télé et gardez enfoncé le bouton d’allumage : c’est le rouge, tout en haut. Ne lâchez pas même si l’écran devient noir. Lâchez quand des lettres apparaissent. Rien ne s’efface.",
+      "more": "Pointez le bout de la télécommande vers la télé, comme une lampe de poche. Comptez lentement jusqu’à dix sans lâcher le bouton."
+    },
+    "turnOnTv": {
+      "title": "Allumez la télé",
+      "body": "Dès qu’elle est allumée, je continue.",
+      "buttons": ["Elle est déjà allumée"],
+      "aloud": "Allumez la télé. Dès qu’elle est allumée, je continue."
+    },
+    "tvClock": {
+      "title": "L’heure de la télé n’est pas bonne",
+      "body": "Mettez-la à l’heure et on réessaie. Pour voir comment, touchez « Aide » et « Mieux m’expliquer ».",
+      "buttons": ["Réessayer", "Prévenir quelqu’un"],
+      "aloud": "L’heure de la télé n’est pas bonne. Mettez-la à l’heure et on réessaie.",
+      "more": "Sur la télé, appuyez sur le bouton avec une maison puis vers la gauche sur l’anneau. Entrez dans Paramètres, Tous les paramètres, Général et confidentialité, Heure, Mode Horloge, et choisissez Auto."
+    },
+    "tvOffline": {
+      "title": "La télé n’a pas Internet",
+      "body": "Essayez d’ouvrir YouTube sur la télé. S’il s’ouvre, touchez « Réessayer ». Sinon, prévenez quelqu’un : Internet n’arrive pas à la télé.",
+      "buttons": ["Réessayer", "Prévenir quelqu’un"],
+      "aloud": "On dirait que la télé n’a pas Internet, et elle en a besoin pour finir. Essayez d’ouvrir YouTube sur la télé. S’il s’ouvre, touchez : Réessayer. S’il ne s’ouvre pas, prévenez quelqu’un."
+    },
+    "typeCode": {
+      "title": "Écrivez 1 2 3 4 5 sur la télé",
+      "body": "Le 6 est allumé : allez à gauche jusqu’au 1. Appuyez au centre sur chaque chiffre, sans vous arrêter. Puis montez et choisissez « {tvDone} ».",
+      "buttons": ["Je les ai écrits"],
+      "aloud": "Écrivez sur la télé un, deux, trois, quatre, cinq. Le six est allumé : allez à gauche avec l’anneau jusqu’au un. Appuyez au centre sur chaque chiffre, sans vous arrêter. À la fin, appuyez vers le haut et choisissez {tvDone}. Puis touchez : Je les ai écrits.",
+      "more": "Si c’est le dessin rond sous les chiffres qui est allumé, appuyez d’abord une fois vers le haut. Faites-le d’un trait : si vous attendez longtemps, les chiffres quittent l’écran."
+    },
+    "typing": {
+      "title": "J’écris 1 2 3 4 5 sur la télé",
+      "body": "Regardez la télé. Ne touchez pas la télécommande.",
+      "aloud": "Regardez la télé et ne touchez pas la télécommande. C’est moi qui écris : un, deux, trois, quatre, cinq."
+    },
+    "unplug": {
+      "title": "Débranchez la télé une minute",
+      "body": "Puis rebranchez-la et allumez-la. Si la prise est mal placée, demandez de l’aide.",
+      "buttons": ["Je l’ai rebranchée", "Je n’atteins pas la prise"],
+      "aloud": "Débranchez la télé. Attendez une minute, rebranchez-la et allumez-la. Rien ne s’efface. Si la prise est mal placée, demandez de l’aide à quelqu’un.",
+      "more": "Si la télé a un petit boîtier à part, avec les câbles, débranchez le petit boîtier."
+    },
+    "updateTv": {
+      "title": "Mettez la télé à jour",
+      "body": "Entrez dans Paramètres, Assistance, Mise à jour du logiciel, et choisissez « Mettre à jour ». Ne l’éteignez pas : elle se rallume toute seule.",
+      "buttons": ["Elle est à jour", "Prévenir quelqu’un"],
+      "aloud": "La télé ne me laisse toujours pas entrer. La mettre à jour aide parfois. Sur la télé, entrez dans Paramètres, Assistance, Mise à jour du logiciel, et choisissez : Mettre à jour. Ne l’éteignez pas : elle se rallume toute seule. Si vous n’y arrivez pas, prévenez quelqu’un.",
+      "more": "Appuyez sur le bouton avec une maison puis vers la gauche sur l’anneau. Descendez jusqu’à Paramètres et appuyez au centre. Entrez dans Assistance puis Mise à jour du logiciel. Cela peut être long. Si la télé dit qu’elle a déjà la dernière, touchez « Elle est à jour »."
+    },
+    "upToDate": {
+      "title": "{app} est à jour",
+      "body": "Vous avez la dernière version. Pour l’ouvrir, appuyez sur le bouton avec une maison de la télécommande et allez à « {tvApps} ».",
+      "buttons": ["Fermer", "Installer sur une autre télé"],
+      "aloud": "{app} est à jour. Vous avez la dernière version. Pour l’ouvrir sur la télé, appuyez sur le bouton avec une maison de la télécommande, et allez à {tvApps}. Elle est souvent à la fin."
+    },
+    "vpn": {
+      "title": "Éteignez un moment le VPN du téléphone",
+      "body": "C’est une application qui m’empêche de voir la télé. Elle vient parfois avec l’antivirus. Éteignez-la et je continue.",
+      "buttons": ["Je l’ai éteint"],
+      "aloud": "Éteignez un moment le VPN du téléphone. C’est une application qui m’empêche de voir la télé. Elle vient parfois avec l’antivirus. Éteignez-la et je continue.",
+      "more": "Quand un VPN est allumé, une petite clé apparaît en haut du téléphone. Ouvrez l’application qui le met, cherchez comment l’éteindre et revenez ici. Si vous ne savez pas laquelle c’est, prévenez quelqu’un."
+    },
+    "waiting": {
+      "title": "Il faut attendre un peu",
+      "body": "Samsung prépare l’autorisation. Dès qu’elle est prête, je continue.",
+      "aloud": "Il faut attendre un peu. Samsung prépare l’autorisation. Dès qu’elle est prête, je continue. N’utilisez pas le téléphone pour autre chose."
+    },
+    "welcome": {
+      "title": "On va mettre {app} sur votre télé",
+      "body": "Allumez la télé et prenez sa télécommande, celle de Samsung. Je vous guide pas à pas, sans se presser.",
+      "buttons": ["Commencer"],
+      "aloud": "Bonjour. On va mettre {app} sur votre télé Samsung. Allumez la télé et prenez sa télécommande : celle de Samsung, pas celle de votre box Internet. Je vous guide pas à pas, sans se presser. Quand vous voulez, touchez le grand bouton du bas : Commencer."
+    },
+    "whichHome": {
+      "title": "À quoi ressemble votre télé ?",
+      "body": "Touchez le dessin le plus ressemblant.",
+      "aloud": "Regardez le menu de la télé. Auquel de ces trois dessins ressemble-t-il ? Touchez le plus ressemblant."
+    },
+    "window": {
+      "title": "Cette fenêtre est-elle sur la télé ?",
+      "body": "Elle peut être noire ou bleue. Elle est en anglais : c’est normal.",
+      "buttons": ["Oui, je la vois", "Elle n’est pas apparue"],
+      "aloud": "Une fenêtre comme celle du dessin est-elle apparue sur la télé ? Elle peut être noire ou bleue. Elle est en anglais : c’est normal. Si vous la voyez, touchez : Oui, je la vois. Sinon, touchez : Elle n’est pas apparue.",
+      "more": "C’est une fenêtre noire ou bleue, au milieu de la télé. En haut, elle a deux boutons, « On » et « Off », et en dessous quatre cases."
+    },
+    "writing": {
+      "title": "Je remplis la fenêtre",
+      "body": "Regardez la télé. Ne touchez pas la télécommande.",
+      "aloud": "Regardez la télé et ne touchez pas la télécommande. C’est moi qui remplis la fenêtre."
+    },
+    "wrongNumber": {
+      "title": "Le nombre de la télé est différent",
+      "body": "C’est facile de se tromper. On revient à cette fenêtre et on l’écrit à nouveau.",
+      "buttons": ["L’écrire à nouveau"],
+      "aloud": "Le nombre de la télé est différent. C’est facile de se tromper. On revient à cette fenêtre et on l’écrit à nouveau."
+    }
+  }
+}

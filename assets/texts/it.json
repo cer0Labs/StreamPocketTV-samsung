@@ -1,0 +1,555 @@
+{
+  "voice": "it-IT",
+  "samsung": "it_IT",
+  "fixed": {
+    "listen": "Ascolta",
+    "stop": "Ferma",
+    "help": "Aiuto",
+    "back": "Indietro",
+    "more": "Vedi cosa segue",
+    "lookAtTv": "Guarda la TV",
+    "wait": "Aspetta un momento",
+    "phase1": "Passo 1 di 4: trovare la TV",
+    "phase2": "Passo 2 di 4: preparare la TV",
+    "phase3": "Passo 3 di 4: spegnere e accendere",
+    "phase4": "Passo 4 di 4: installare",
+    "countdown": "Mancano {time}",
+    "helpTitle": "Di cosa hai bisogno?",
+    "helpMore": "Spiegamelo meglio",
+    "helpShare": "Avvisa qualcuno",
+    "helpRestart": "Ricomincia da capo",
+    "helpData": "Dati per chi ti aiuta",
+    "helpAbout": "Su questa applicazione",
+    "close": "Chiudi",
+    "share": "Ciao. Sto mettendo {app} sulla mia TV Samsung e non riesco ad andare oltre «{title}». Mi aiuti?",
+    "leaveTitle": "Continuiamo un altro giorno?",
+    "leaveBody": "Mi ricordo a che punto sei. Un altro giorno ripartiamo da lì.",
+    "leaveStay": "Continua adesso",
+    "leaveGo": "Continua un altro giorno",
+    "samsungNote": "Questa pagina è di Samsung. Io non vedo e non conservo la tua password.",
+    "samsungReturning": "Fatto! Un momento…",
+    "samsungOffline": "La pagina di Samsung non si apre. Guarda se il telefono ha Internet.",
+    "samsungDown": "La pagina di Samsung non risponde in questo momento.",
+    "samsungBusy": "Un’altra applicazione del telefono mi blocca. Spegni il telefono, riaccendilo e torna qui.",
+    "samsungOdd": "Samsung non ha finito bene. Proviamo un’altra volta.",
+    "googleTitle": "Con Google, in un altro modo",
+    "googleBody": "Tocca il collegamento in basso, quello che parla di Google. Scrivi il tuo indirizzo Google, e Samsung ci manda un codice.",
+    "understood": "Ho capito",
+    "tryAgain": "Riprova",
+    "aboutBody": "Questa applicazione del telefono mette {app} sulla tua TV Samsung. È gratis e a codice aperto. Non è fatta né approvata da Samsung.",
+    "ordinal1": "prima",
+    "ordinal2": "seconda",
+    "ordinal3": "terza",
+    "ordinal4": "ultima",
+    "helpLeave": "Continua un altro giorno",
+    "helpDataBody": "Servono a chi ti aiuta, se te li chiede.",
+    "copyData": "Manda questi dati",
+    "unknownTv": "TV Samsung",
+    "whichWords": "Alcune parole nel mezzo",
+    "whichIcons": "Una fila di disegni in alto",
+    "whichTile": "Un riquadro con scritto «APPS»",
+    "inTheTv": "Sulla TV",
+    "mustBe": "Deve esserci scritto",
+    "drawing": "Disegno",
+    "samsungTyping": "Non vedi il pulsante blu? Sposta la pagina in su con il dito.",
+    "aboutPrivacy": "Cosa fa con i tuoi dati",
+    "inches": "{inches} pollici",
+    "anyApp": "quella che non usi",
+    "permissionIphone": "Rete locale",
+    "permissionAndroid": "Dispositivi nelle vicinanze"
+  },
+  "screens": {
+    "account": {
+      "title": "Entra con il tuo account Samsung",
+      "body": "Samsung lo chiede per installare sulla tua TV. Tieni pronti l’email e la password di Samsung. Forse ti manda un codice sul telefono.",
+      "buttons": ["Apri la pagina di Samsung", "Non ho un account"],
+      "aloud": "Samsung chiede il tuo account per installare sulla tua TV. Vedrai la sua pagina proprio qui. Scrivi la tua email e la tua password di Samsung. Forse ti manda un codice con un messaggio: scrivi anche quello. Io non vedo la tua password.",
+      "more": "È l’account dei telefoni Samsung e della TV. Se non ricordi la password, nella pagina di Samsung puoi sceglierne una nuova. Se entri sempre con Google, tocca in quella pagina dove c’è scritto Google. Va bene anche l’account di un familiare."
+    },
+    "accountRefused": {
+      "title": "Samsung non ha accettato l’account",
+      "body": "Con alcuni succede. Prova con un altro, per esempio di un familiare.",
+      "buttons": ["Entra con un altro account"],
+      "aloud": "Samsung non ha accettato quell’account. Con alcuni succede, e non hai sbagliato niente. Prova con un altro, per esempio di un familiare."
+    },
+    "allow": {
+      "title": "Guarda la TV e scegli «{tvAllow}»",
+      "body": "Tra pochi secondi appare un avviso in alto a destra. Quando «{tvAllow}» è bianco, premi al centro dell’anello del telecomando.",
+      "buttons": ["", "Non vedo l’avviso"],
+      "aloud": "Guarda la TV. Tra pochi secondi appare un avviso in alto a destra, che chiede se fai entrare il telefono. Guarda che sia bianca la parola {tvAllow}. Allora premi al centro dell’anello del telecomando: è il pulsante rotondo grande.",
+      "more": "Se è bianca un’altra parola, spostati con l’anello fino a «{tvAllow}» e premi al centro. L’avviso va via da solo dopo trenta secondi."
+    },
+    "allowAgain": {
+      "title": "Ti mando l’avviso un’altra volta?",
+      "body": "Tieni il telecomando in mano e guarda la TV. L’avviso va via da solo dopo un po’.",
+      "buttons": ["Manda l’avviso", "Faccio io, col telecomando"],
+      "aloud": "Ti mando l’avviso un’altra volta? Tieni il telecomando in mano e guarda la TV. L’avviso va via da solo dopo un po’. Quando ci sei, tocca: Manda l’avviso."
+    },
+    "allowAgain.several": {
+      "title": "Ti mando l’avviso un’altra volta?",
+      "body": "Tieni il telecomando in mano e guarda la TV. È apparso su un’altra TV di casa? Allora scegli quella.",
+      "buttons": ["Manda l’avviso", "Scegli un’altra TV"],
+      "aloud": "Ti mando l’avviso un’altra volta? Tieni il telecomando in mano e guarda la TV. Se l’avviso è apparso su un’altra TV di casa, tocca: Scegli un’altra TV."
+    },
+    "allowDenied": {
+      "title": "La TV non ha fatto entrare il telefono",
+      "body": "Non fa niente. Lo facciamo con il telecomando.",
+      "buttons": ["Continua col telecomando", "Riprova"],
+      "aloud": "La TV non ha fatto entrare il telefono. Non fa niente. Lo facciamo con il telecomando."
+    },
+    "anotherDay": {
+      "title": "Così si apre sulla TV",
+      "body": "Sul telecomando premi il pulsante con una casa e vai a «{tvApps}». Di solito è alla fine: cerca questo disegno.",
+      "buttons": ["Ho capito"],
+      "aloud": "Così si apre sulla TV. Sul telecomando premi il pulsante con una casa, e vai a {tvApps}. Di solito è alla fine. Cerca un disegno come questo. Sotto c’è scritto {app}."
+    },
+    "appGone": {
+      "title": "L’applicazione non è più sulla TV",
+      "body": "A volte la TV la cancella quando si aggiorna. Accendila e la rimettiamo.",
+      "buttons": ["Rimettila"],
+      "aloud": "L’applicazione non è più sulla TV. A volte la TV la cancella quando si aggiorna. Accendi la TV e tocca: Rimettila."
+    },
+    "askNetwork": {
+      "title": "Il telefono ti chiederà una cosa",
+      "body": "Quando appare la domanda, tocca «Consenti». Serve per trovare la tua TV.",
+      "buttons": ["Va bene"],
+      "aloud": "Il telefono ti chiederà se posso vedere gli apparecchi di casa tua. Quando appare la domanda, tocca: Consenti. Serve per trovare la tua TV. Adesso tocca: Va bene."
+    },
+    "boxByHand.first": {
+      "title": "Scrivi {part} nella prima casella",
+      "body": "Scendi e vai a sinistra, finché la prima diventa bianca sulla TV. Con «123» escono i numeri. Alla fine, sali e scegli «{tvDone}».",
+      "buttons": ["Fatto"],
+      "aloud": "Sotto On ci sono quattro caselle. Premi in giù sull’anello del telecomando, e poi a sinistra, finché la prima diventa bianca sulla TV. Premi il pulsante uno, due, tre del telecomando finché escono i numeri. Scrivi: {partSpoken}. Alla fine, premi in su e scegli {tvDone}. Poi tocca: Fatto.",
+      "more": "Con «123» esce prima un menu: premi ancora, con tocchi brevi, finché vedi i numeri. Se è illuminato il disegno rotondo di sotto, prima premi una volta in su. Se il tuo telecomando ha i numeri, usa quelli."
+    },
+    "boxByHand.next": {
+      "title": "Scrivi {part} nella {ordinal} casella",
+      "body": "Vacci con l’anello. Con «123» escono i numeri. Alla fine, sali e scegli «{tvDone}».",
+      "buttons": ["Fatto", "Torna alla precedente"],
+      "aloud": "Con l’anello, vai alla {ordinal} casella, finché diventa bianca sulla TV. Premi il pulsante uno, due, tre del telecomando finché escono i numeri. Scrivi: {partSpoken}. Alla fine, premi in su e scegli {tvDone}. Poi tocca: Fatto.",
+      "more": "Con «123» esce prima un menu: premi ancora, con tocchi brevi, finché vedi i numeri. Se è illuminato il disegno rotondo di sotto, prima premi una volta in su. Se il tuo telecomando ha i numeri, usa quelli."
+    },
+    "boxWithPhone.first": {
+      "title": "Vai alla prima casella",
+      "body": "Premi in giù e poi a sinistra, finché sulla TV diventa bianca. Allora tocca «Scrivi {part}».",
+      "buttons": ["Scrivi {part}"],
+      "aloud": "Sotto On ci sono quattro caselle. Premi in giù sull’anello del telecomando, e poi a sinistra, finché sulla TV la prima diventa bianca. Allora tocca sul telefono: Scrivi. Il numero lo scrivo io."
+    },
+    "boxWithPhone.next": {
+      "title": "Adesso, la {ordinal} casella",
+      "body": "Vacci con l’anello, finché sulla TV diventa bianca. Allora tocca «Scrivi {part}».",
+      "buttons": ["Scrivi {part}", "{previous} non è uscito"],
+      "aloud": "Adesso, la {ordinal} casella. Vacci con l’anello, finché sulla TV diventa bianca. Allora tocca sul telefono: Scrivi. Se il numero di prima non è uscito, tocca l’altro pulsante."
+    },
+    "busy": {
+      "title": "La TV è occupata",
+      "body": "Aspetta un momento. Appena posso, continuo io.",
+      "aloud": "La TV è occupata. Aspetta un momento. Appena posso, continuo io."
+    },
+    "checking": {
+      "title": "Un momento, sto guardando",
+      "body": "Non devi fare niente.",
+      "aloud": "Un momento, sto guardando. Non devi fare niente."
+    },
+    "chooseApps.icons": {
+      "title": "Vai all’ultimo disegno in alto",
+      "body": "Premi a destra sull’anello finché si illumina. Sotto c’è scritto «{tvApps}».",
+      "buttons": ["È illuminato"],
+      "aloud": "In alto sulla TV c’è una fila di disegni. Premi a destra sull’anello del telecomando fino all’ultimo. Sotto c’è scritto {tvApps}. Quando si illumina, tocca: È illuminato."
+    },
+    "chooseApps.tile": {
+      "title": "Vai su «APPS» e premi al centro",
+      "body": "È il primo riquadro della fila delle applicazioni, a sinistra.",
+      "buttons": ["Ci sono"],
+      "aloud": "Con l’anello del telecomando, vai sul riquadro con scritto Apps. È il primo della fila delle applicazioni, a sinistra. Premi al centro. Poi tocca: Ci sono."
+    },
+    "chooseApps.words": {
+      "title": "Vai all’ultima parola: «{tvApps}»",
+      "body": "Premi a destra sull’anello finché si illumina.",
+      "buttons": ["È illuminata"],
+      "aloud": "Sulla TV ci sono alcune parole in fila. Premi a destra sull’anello del telecomando fino all’ultima, con scritto {tvApps}. Quando si illumina, tocca: È illuminata."
+    },
+    "chooseOn": {
+      "title": "In quella finestra, scegli «On»",
+      "body": "È quello a sinistra, e di solito è già bianco. Premi al centro dell’anello.",
+      "buttons": ["Fatto", "Non vedo la finestra"],
+      "aloud": "In quella finestra, scegli il pulsante On. È quello a sinistra, e di solito è già bianco. Premi al centro dell’anello. Poi tocca: Fatto.",
+      "more": "Quando premi, la finestra cambia: dove c’era scritto «Developer mode: Off» c’è scritto «Developer mode: On»."
+    },
+    "chooseSettings": {
+      "title": "Scendi fino in fondo a questo disegno",
+      "body": "Scendi fino in fondo: si illumina una freccia. Sali una volta e si illumina questo disegno. Allora premi al centro.",
+      "buttons": ["Ci sono", "Non lo trovo"],
+      "aloud": "Premi in giù sull’anello una quindicina di volte, fino in fondo. Si illumina un cerchio con una freccia. Allora premi una volta in su. A sinistra si illumina un cerchio bianco con dei quadratini e una rotella. Premi al centro. Poi tocca: Ci sono.",
+      "more": "Sono una quindicina di volte in giù. Se non vedi la freccia, continua a scendere. Il disegno giusto è a sinistra, ed è un cerchio bianco."
+    },
+    "compare.hand": {
+      "title": "È uguale sulla TV?",
+      "body": "In alto, «Developer mode: On». Sotto, questi quattro numeri.",
+      "buttons": ["Sì, è uguale", "No, qualcosa è diverso"],
+      "aloud": "È uguale sulla TV? Guarda la prima riga: deve finire con On, non con Off. E confronta i quattro numeri. {addressSpoken}. Se è uguale, tocca: Sì, è uguale."
+    },
+    "compare.phone": {
+      "title": "È uguale sulla TV?",
+      "body": "In alto, «Developer mode: On». Sotto, questi quattro numeri. E in basso, «{tvAccept}» in bianco.",
+      "buttons": ["Sì, è uguale", "No, qualcosa è diverso"],
+      "aloud": "È uguale sulla TV? Guarda la prima riga: deve finire con On, non con Off. Confronta i quattro numeri. {addressSpoken}. E in basso, il pulsante {tvAccept} deve essere bianco. Se è uguale, tocca: Sì, è uguale."
+    },
+    "done": {
+      "title": "Fatto! È già sulla tua TV",
+      "body": "Si è appena aperta sulla TV: continua lì con il telecomando. Se non la vedi, tocca «Come la apro?».",
+      "buttons": ["Finisci", "Come la apro?"],
+      "aloud": "Fatto! Adesso hai {app} sulla tua TV. Si è appena aperta: continua lì con il telecomando. Se non la vedi, tocca: Come la apro? Hai fatto benissimo."
+    },
+    "found": {
+      "title": "È questa la tua TV?",
+      "body": "Se in casa hai una sola TV Samsung, è questa.",
+      "buttons": ["Sì, è questa", "Non è questa"],
+      "aloud": "Ho trovato una TV. Si chiama {name}. Se in casa hai una sola TV Samsung, è questa. Tocca: Sì, è questa."
+    },
+    "found.account": {
+      "title": "È questa la tua TV?",
+      "body": "Se in casa hai una sola TV Samsung, è questa. Più avanti ti chiederà il tuo account Samsung: comincia a cercare la password.",
+      "buttons": ["Sì, è questa", "Non è questa"],
+      "aloud": "Ho trovato una TV. Si chiama {name}. Se in casa hai una sola TV Samsung, è questa. Più avanti ti chiederà il tuo account Samsung: comincia a cercare la password. Adesso tocca: Sì, è questa."
+    },
+    "halfDone": {
+      "title": "Benissimo! Il più difficile è fatto",
+      "body": "Sulla TV appare un avviso in inglese. È normale, lascialo così.",
+      "buttons": ["Continua"],
+      "aloud": "Benissimo! Il più difficile è fatto. Sulla TV appare un avviso in inglese. È normale, lascialo così. Tocca: Continua."
+    },
+    "howToDelete": {
+      "title": "Così si cancella un’applicazione",
+      "body": "Scendi in fondo a «{tvApps}» ed entra in «{tvAppSettings}». Vai su {target}, scendi e scegli «{tvDelete}».",
+      "buttons": ["L’ho cancellata"],
+      "aloud": "Così si cancella un’applicazione. Sul telecomando premi il pulsante con una casa, e vai a {tvApps}. Scendi fino in fondo ed entra in {tvAppSettings}. Vai su {target}, premi in giù e scegli {tvDelete}. Poi tocca: L’ho cancellata."
+    },
+    "installing": {
+      "title": "Installazione: {percent} %",
+      "body": "Non spegnere la TV e non usare il telefono per altro.",
+      "aloud": "Sto installando. Non spegnere la TV e non usare il telefono per altro. Ti avviso io quando ho finito."
+    },
+    "leave": {
+      "title": "Ora puoi uscire dall’applicazione",
+      "body": "Quando vuoi continuare, aprila di nuovo.",
+      "aloud": "Ora puoi uscire dall’applicazione. Quando vuoi continuare, aprila di nuovo."
+    },
+    "looking": {
+      "title": "Un momento, sto guardando la tua TV",
+      "body": "Non devi fare niente.",
+      "aloud": "Un momento, sto guardando la tua TV. Non devi fare niente."
+    },
+    "lostTv": {
+      "title": "Non vedo più la TV",
+      "body": "Se si è spenta, accendila con il telecomando. La sto cercando di nuovo.",
+      "buttons": ["È ancora accesa"],
+      "aloud": "Non vedo più la TV. Se si è spenta, accendila con il telecomando. La sto cercando di nuovo."
+    },
+    "lostWifi": {
+      "title": "Il telefono è rimasto senza Wi-Fi",
+      "body": "Guarda se si è staccata la spina dell’apparecchio del Wi-Fi. Riattaccala e aspetta un po’: continuo io.",
+      "buttons": ["Apri il Wi-Fi"],
+      "aloud": "Il telefono è rimasto senza Wi-Fi. Guarda se si è staccata la spina dell’apparecchio del Wi-Fi. Riattaccala e aspetta un po’. Appena torna, continuo io."
+    },
+    "networkDenied": {
+      "title": "Il telefono non mi lascia cercare la TV",
+      "body": "Tocca «Apri le impostazioni» e accendi «{permission}». Poi torna qui.",
+      "buttons": ["Apri le impostazioni"],
+      "aloud": "Il telefono non mi lascia cercare la TV. Tocca: Apri le impostazioni. Lì, accendi {permission}. Poi torna qui, e continuo io."
+    },
+    "newVersion": {
+      "title": "C’è una versione nuova",
+      "body": "Accendi la TV e tocca «Aggiorna». Ci vogliono pochi minuti.",
+      "buttons": ["Aggiorna", "Non adesso"],
+      "aloud": "C’è una versione nuova per la tua TV. Accendi la TV e tocca: Aggiorna. Ci vogliono pochi minuti."
+    },
+    "newVersion.several": {
+      "title": "C’è una versione nuova",
+      "body": "Accendi la TV «{name}» e tocca «Aggiorna». Ci vogliono pochi minuti.",
+      "buttons": ["Aggiorna", "Non adesso"],
+      "aloud": "C’è una versione nuova per la TV che si chiama {name}. Accendila e tocca: Aggiorna. Ci vogliono pochi minuti."
+    },
+    "noAccount": {
+      "title": "Creare un account è gratis",
+      "body": "Nella pagina di Samsung, tocca «Crea account». Va bene anche quello di un familiare che è con te.",
+      "buttons": ["Apri la pagina di Samsung", "Ho già un account"],
+      "aloud": "Creare un account è gratis. Nella pagina di Samsung, tocca: Crea account. Ti servono un’email e il telefono. Va bene anche l’account di un familiare che è con te."
+    },
+    "noEmail": {
+      "title": "Al tuo account manca l’email",
+      "body": "A Samsung serve per continuare. Mettila nella sua pagina e torna qui.",
+      "buttons": ["Apri il mio account", "L’ho messa"],
+      "aloud": "Al tuo account Samsung manca l’email. A Samsung serve per continuare. Mettila nella sua pagina e torna qui."
+    },
+    "noSpace": {
+      "title": "Sulla TV non c’è più posto",
+      "body": "Cancella dalla TV un’applicazione che non usi. Poi riproviamo.",
+      "buttons": ["Vedi come si cancella", "Riprova"],
+      "aloud": "Sulla TV non c’è più posto. Cancella dalla TV un’applicazione che non usi. Poi riproviamo."
+    },
+    "notFoundOn": {
+      "title": "Non vedo ancora la tua TV",
+      "body": "È accesa? Se no, accendila con il telecomando. Io continuo a cercare.",
+      "buttons": ["Sì, è accesa"],
+      "aloud": "Non vedo ancora la tua TV. È accesa? Se no, accendila con il telecomando. Io continuo a cercare."
+    },
+    "notFoundRestart": {
+      "title": "Spegni la TV e riaccendila",
+      "body": "Aspetta un minuto. Io continuo a cercare.",
+      "buttons": ["L’ho riaccesa", "Avvisa qualcuno"],
+      "aloud": "Spegni la TV e riaccendila. Aspetta un minuto. Io continuo a cercare."
+    },
+    "notFoundWifi": {
+      "title": "Telefono e TV usano lo stesso Wi-Fi?",
+      "body": "Deve essere quello di casa tua, non quello per gli ospiti. Se la TV è collegata con un cavo, va bene lo stesso.",
+      "buttons": ["Sì, lo stesso", "Vedi il Wi-Fi del telefono"],
+      "aloud": "Il telefono e la TV usano lo stesso Wi-Fi? Deve essere quello di casa tua, non quello per gli ospiti. Se la TV è collegata con un cavo, va bene lo stesso.",
+      "more": "Se in casa c’è un solo Wi-Fi, è lo stesso: tocca «Sì, lo stesso». Sulla TV si guarda in Impostazioni, Tutte le impostazioni, Connessione, Rete, Stato rete. Se sul telefono usi una VPN, spegnila un momento."
+    },
+    "notSaved": {
+      "title": "La TV non ha salvato la modifica",
+      "body": "A volte succede. Lo rifacciamo, e questa volta sarà più veloce.",
+      "buttons": ["Rifacciamolo"],
+      "aloud": "La TV non ha salvato la modifica. A volte succede, e non hai sbagliato niente. Lo rifacciamo, e questa volta sarà più veloce."
+    },
+    "noWifi": {
+      "title": "Collega il telefono al Wi-Fi di casa",
+      "body": "Nelle impostazioni del telefono, scegli il Wi-Fi che usa la TV. Poi torna qui.",
+      "buttons": ["Apri il Wi-Fi"],
+      "aloud": "Collega il telefono al Wi-Fi di casa. Nelle impostazioni del telefono, scegli il Wi-Fi che usa la TV. Poi torna qui, e continuo io."
+    },
+    "noWindow": {
+      "title": "La finestra non vuole uscire",
+      "body": "A volte si risolve staccando la spina della TV per un minuto. Poi riattaccala, accendila, e lo rifacciamo.",
+      "buttons": ["L’ho riaccesa", "Avvisa qualcuno"],
+      "aloud": "La finestra non vuole uscire. Non hai sbagliato niente. A volte si risolve staccando la spina della TV per un minuto. Poi riattaccala, accendila, e lo rifacciamo. Se no, avvisa qualcuno.",
+      "more": "Su alcune TV non esce finché non si entra in un account Samsung dalla TV stessa. Si fa nelle sue impostazioni."
+    },
+    "numberChanged": {
+      "title": "Bisogna cambiare un numero sulla TV",
+      "body": "Ogni tanto succede e non è colpa tua. Sono gli stessi passi del primo giorno.",
+      "buttons": ["Andiamo", "Un altro giorno"],
+      "aloud": "Bisogna cambiare un numero sulla TV. Ogni tanto succede e non è colpa tua. Sono gli stessi passi del primo giorno, e ti guido io. Se vuoi, tocca: Andiamo."
+    },
+    "oldCopy": {
+      "title": "Sulla TV c’è già una {app}",
+      "body": "L’ha messa un altro telefono, e bisogna toglierla per mettere la nuova. Dopo dovrai riscriverci i tuoi dati.",
+      "buttons": ["Togli e metti la nuova", "Non adesso"],
+      "aloud": "Sulla TV c’è già una {app}. L’ha messa un altro telefono, e bisogna toglierla per mettere la nuova. Dopo dovrai riscriverci i tuoi dati. Se ti va bene, tocca: Togli e metti la nuova."
+    },
+    "onlyAsleep": {
+      "title": "La TV si è solo addormentata",
+      "body": "Accendila e riprova. Tieni premuto il pulsante più a lungo.",
+      "buttons": ["Riprova"],
+      "aloud": "La TV si è solo addormentata. Accendila e riprova. Punta il telecomando verso la TV e tieni premuto il pulsante più a lungo."
+    },
+    "opening": {
+      "title": "Sto muovendo il menu della tua TV",
+      "body": "Guarda la TV. Non toccare il telecomando.",
+      "aloud": "Guarda la TV e non toccare il telecomando. Adesso muovo io il menu della TV."
+    },
+    "otherWay": {
+      "title": "Proviamo in un altro modo",
+      "body": "Non hai sbagliato niente. Ogni TV è un po’ diversa.",
+      "buttons": ["Va bene", "Avvisa qualcuno"],
+      "aloud": "Proviamo in un altro modo. Non hai sbagliato niente. Ogni TV è un po’ diversa. Tocca: Va bene."
+    },
+    "phoneOffline": {
+      "title": "Il telefono non ha Internet",
+      "body": "Mi serve per continuare. Guarda se ti funziona WhatsApp. Quando va, tocca «Riprova».",
+      "buttons": ["Riprova"],
+      "aloud": "Il telefono non ha Internet. Mi serve per continuare. Guarda se ti funziona WhatsApp. Quando va, tocca: Riprova."
+    },
+    "preparing": {
+      "title": "Benissimo! La tua TV è pronta",
+      "body": "Un momento. Non devi fare niente.",
+      "aloud": "Benissimo! La tua TV è pronta. Un momento. Non devi fare niente."
+    },
+    "pressAccept": {
+      "title": "Scegli «{tvAccept}», in fondo alla finestra",
+      "body": "Premi in giù e poi a sinistra. Quando è bianco, premi al centro.",
+      "buttons": ["Fatto", "Non vedo la finestra"],
+      "aloud": "Adesso scegli il pulsante {tvAccept}. È in basso, in quella stessa finestra. Premi in giù sull’anello, e poi a sinistra. Quando diventa bianco, premi al centro. Poi tocca: Fatto.",
+      "more": "In basso ci sono due pulsanti. Quello giusto è a sinistra: «{tvAccept}»."
+    },
+    "pressHome": {
+      "title": "Premi il pulsante con una casa",
+      "body": "È sul telecomando, sotto l’anello. Con un tocco breve esce il menu sulla TV.",
+      "buttons": ["È uscito"],
+      "aloud": "Sul telecomando premi il pulsante con una casa. È sotto l’anello. Dagli un tocco breve. Sulla TV esce il menu. Quando lo vedi, tocca: È uscito.",
+      "more": "Se il menu esce e va via, premi ancora il pulsante. Non tenerlo premuto: un tocco breve."
+    },
+    "resume": {
+      "title": "Ripartiamo da dove eravamo",
+      "body": "Accendi la TV e prendi il suo telecomando.",
+      "buttons": ["Continua", "Ricomincia da capo"],
+      "aloud": "Ripartiamo da dove eravamo. Accendi la TV e prendi il suo telecomando. Poi tocca: Continua."
+    },
+    "samsungDown": {
+      "title": "Samsung adesso non risponde",
+      "body": "Non è colpa tua. Riprova tra un po’.",
+      "buttons": ["Riprova"],
+      "aloud": "Samsung adesso non risponde. Non è colpa tua. Riprova tra un po’."
+    },
+    "searching": {
+      "title": "Sto cercando la tua TV",
+      "body": "Ci vogliono pochi secondi. Non devi fare niente.",
+      "aloud": "Sto cercando la tua TV. Ci vogliono pochi secondi. Non devi fare niente."
+    },
+    "secondNotice": {
+      "title": "È apparso un altro avviso in inglese?",
+      "body": "Ha un solo pulsante: «{tvClose}».",
+      "buttons": ["Sì, è apparso", "No, non è apparso"],
+      "aloud": "È apparso un altro avviso sulla TV? È in inglese e ha un solo pulsante. Se lo vedi, tocca: Sì, è apparso."
+    },
+    "seeSettings": {
+      "title": "Si è illuminato questo disegno sulla TV?",
+      "body": "È un cerchio bianco, a sinistra, con dei quadratini e una rotella dentro.",
+      "buttons": ["Sì, lo vedo", "No, vedo un’altra cosa"],
+      "aloud": "Guarda la TV. Si è illuminato, in basso a sinistra, un cerchio bianco con dei quadratini e una rotella dentro? Se lo vedi, tocca: Sì, lo vedo. Se no, tocca: No, vedo un’altra cosa."
+    },
+    "several": {
+      "title": "Qual è la tua TV?",
+      "body": "Tocca quella che hai davanti. Guarda la grandezza.",
+      "buttons": ["", "Non c’è"],
+      "aloud": "Ho trovato più TV. Tocca quella che hai davanti. Guarda la grandezza."
+    },
+    "showNumbers": {
+      "title": "Premi «123» sul telecomando",
+      "body": "Con tocchi brevi. Prima esce un menu: è normale. Aspetta un po’ e premi ancora, finché vedi una fila di numeri.",
+      "buttons": ["Vedo i numeri"],
+      "aloud": "Sul telecomando premi il pulsante con scritto uno, due, tre. È in alto a sinistra. Con tocchi brevi. Prima esce un menu: è normale. Aspetta un po’ e premi ancora, finché vedi una fila di numeri sulla TV. Possono volerci quattro tocchi. Quando li vedi, tocca: Vedo i numeri.",
+      "more": "Non premere ancora al centro dell’anello. Se i numeri non escono, scendi con l’anello fino ai disegni rotondi in basso, vai su quello con scritto 123 e sali. Se il tuo telecomando ha i numeri, scrivi con quelli 1 2 3 4 5."
+    },
+    "startingUp": {
+      "title": "La TV si sta accendendo",
+      "body": "Può volerci un minuto. Ti avviso io.",
+      "buttons": ["", "È nera da un minuto"],
+      "aloud": "Molto bene. La TV si sta accendendo. Può volerci un minuto. Ti avviso io."
+    },
+    "stillBlack": {
+      "title": "Accendi la TV con il telecomando",
+      "body": "Premi una volta il pulsante di accensione. Se è già accesa, aspetta un po’: continuo io.",
+      "buttons": ["È già accesa"],
+      "aloud": "Accendi la TV con il telecomando. Premi una volta il pulsante di accensione, quello più in alto. Se è già accesa, aspetta un po’: continuo io."
+    },
+    "tooManyTries": {
+      "title": "Samsung chiede di aspettare un po’",
+      "body": "Ci sono stati molti tentativi di seguito. Riprova tra un’ora.",
+      "buttons": ["Riprova"],
+      "aloud": "Samsung chiede di aspettare un po’, perché ci sono stati molti tentativi di seguito. Riprova tra un’ora."
+    },
+    "tooOld": {
+      "title": "{app} non funziona su questa TV",
+      "body": "Serve una Samsung del 2022 o più nuova.",
+      "buttons": ["Chiudi", "Cerca un’altra TV"],
+      "aloud": "{app} non funziona su questa TV. Serve una Samsung del 2022 o più nuova."
+    },
+    "trouble": {
+      "title": "Qualcosa non è andato bene",
+      "body": "Non hai sbagliato niente. Proviamo un’altra volta.",
+      "buttons": ["Riprova", "Avvisa qualcuno"],
+      "aloud": "Qualcosa non è andato bene. Non hai sbagliato niente. Proviamo un’altra volta."
+    },
+    "turnOff": {
+      "title": "Tieni premuto il pulsante di accensione",
+      "body": "Punta il telecomando verso la TV. Non lasciarlo anche se diventa nera: lascialo quando escono lettere come queste.",
+      "buttons": ["", "Non si spegne"],
+      "aloud": "Adesso spegniamo e riaccendiamo la TV. Punta il telecomando verso la TV e tieni premuto il pulsante di accensione: è quello rosso, più in alto di tutti. Non lasciarlo anche se lo schermo diventa nero. Lascialo quando escono delle lettere. Non si cancella niente.",
+      "more": "Punta la parte davanti del telecomando verso la TV, come se fosse una torcia. Conta piano fino a dieci senza lasciare il pulsante."
+    },
+    "turnOnTv": {
+      "title": "Accendi la TV",
+      "body": "Appena è accesa, continuo io.",
+      "buttons": ["È già accesa"],
+      "aloud": "Accendi la TV. Appena è accesa, continuo io."
+    },
+    "tvClock": {
+      "title": "L’ora della TV non è giusta",
+      "body": "Regolala e riproviamo. Per vedere come, tocca «Aiuto» e «Spiegamelo meglio».",
+      "buttons": ["Riprova", "Avvisa qualcuno"],
+      "aloud": "L’ora della TV non è giusta. Regolala e riproviamo.",
+      "more": "Sulla TV, premi il pulsante con una casa e poi a sinistra sull’anello. Entra in Impostazioni, Tutte le impostazioni, Generali e privacy, Ora, Modalità orologio, e scegli Auto."
+    },
+    "tvOffline": {
+      "title": "La TV non ha Internet",
+      "body": "Prova ad aprire YouTube sulla TV. Se si apre, tocca «Riprova». Se no, avvisa qualcuno: alla TV non arriva Internet.",
+      "buttons": ["Riprova", "Avvisa qualcuno"],
+      "aloud": "Sembra che la TV non abbia Internet, e le serve per finire. Prova ad aprire YouTube sulla TV. Se si apre, tocca: Riprova. Se non si apre, avvisa qualcuno."
+    },
+    "typeCode": {
+      "title": "Scrivi 1 2 3 4 5 sulla TV",
+      "body": "Vedrai illuminato il 6: vai a sinistra fino all’1. Premi al centro su ogni numero, senza fermarti. Poi sali e scegli «{tvDone}».",
+      "buttons": ["Li ho scritti"],
+      "aloud": "Scrivi sulla TV uno, due, tre, quattro, cinque. Vedrai illuminato il sei: vai a sinistra con l’anello fino all’uno. Premi al centro su ogni numero, senza fermarti. Alla fine, premi in su e scegli {tvDone}. Poi tocca: Li ho scritti.",
+      "more": "Se è illuminato il disegno rotondo sotto i numeri, prima premi una volta in su. Fallo di seguito: se ti fermi a lungo, i numeri spariscono dallo schermo."
+    },
+    "typing": {
+      "title": "Sto scrivendo 1 2 3 4 5 sulla TV",
+      "body": "Guarda la TV. Non toccare il telecomando.",
+      "aloud": "Guarda la TV e non toccare il telecomando. Adesso scrivo io: uno, due, tre, quattro, cinque."
+    },
+    "unplug": {
+      "title": "Stacca la spina della TV per un minuto",
+      "body": "Poi riattaccala e accendi la TV. Se la presa è in un punto scomodo, chiedi aiuto.",
+      "buttons": ["L’ho riattaccata", "Non arrivo alla presa"],
+      "aloud": "Stacca la spina della TV. Aspetta un minuto, riattaccala e accendi la TV. Non si cancella niente. Se la presa è in un punto scomodo, chiedi aiuto a qualcuno.",
+      "more": "Se la TV ha una scatolina a parte, con i cavi, stacca la spina della scatolina."
+    },
+    "updateTv": {
+      "title": "Aggiorna la TV",
+      "body": "Entra in Impostazioni, Supporto, Aggiornamento Software, e scegli «Aggiorna ora». Non spegnerla: si riaccende da sola.",
+      "buttons": ["È già aggiornata", "Avvisa qualcuno"],
+      "aloud": "La TV ancora non mi fa entrare. A volte si risolve aggiornandola. Sulla TV, entra in Impostazioni, Supporto, Aggiornamento Software, e scegli: Aggiorna ora. Non spegnerla: si riaccende da sola. Se ti confondi, avvisa qualcuno.",
+      "more": "Premi il pulsante con una casa e poi a sinistra sull’anello. Scendi fino a Impostazioni e premi al centro. Entra in Supporto e in Aggiornamento Software. Può volerci un bel po’. Se la TV dice che ha già l’ultima, tocca «È già aggiornata»."
+    },
+    "upToDate": {
+      "title": "{app} è aggiornata",
+      "body": "Hai l’ultima versione. Per aprirla, premi sul telecomando il pulsante con una casa e vai a «{tvApps}».",
+      "buttons": ["Chiudi", "Installa su un’altra TV"],
+      "aloud": "{app} è aggiornata. Hai l’ultima versione. Per aprirla sulla TV, premi sul telecomando il pulsante con una casa, e vai a {tvApps}. Di solito è alla fine."
+    },
+    "vpn": {
+      "title": "Spegni un momento la VPN del telefono",
+      "body": "È un’applicazione che non mi lascia vedere la TV. A volte arriva con l’antivirus. Spegnila e continuo io.",
+      "buttons": ["L’ho spenta"],
+      "aloud": "Spegni un momento la VPN del telefono. È un’applicazione che non mi lascia vedere la TV. A volte arriva con l’antivirus. Spegnila e continuo io.",
+      "more": "Quando c’è una VPN accesa, in alto sul telefono appare una piccola chiave. Apri l’applicazione che la mette, cerca come spegnerla e torna qui. Se non sai qual è, avvisa qualcuno."
+    },
+    "waiting": {
+      "title": "Bisogna aspettare un po’",
+      "body": "Samsung sta preparando il permesso. Appena è pronto, continuo io.",
+      "aloud": "Bisogna aspettare un po’. Samsung sta preparando il permesso. Appena è pronto, continuo io. Non usare il telefono per altro."
+    },
+    "welcome": {
+      "title": "Mettiamo {app} sulla tua TV",
+      "body": "Accendi la TV e prendi il suo telecomando, quello di Samsung. Ti guido io passo dopo passo, senza fretta.",
+      "buttons": ["Comincia"],
+      "aloud": "Ciao. Mettiamo {app} sulla tua TV Samsung. Accendi la TV e prendi il suo telecomando: quello di Samsung, non quello di Sky o di altri. Ti guido io passo dopo passo, senza fretta. Quando vuoi, tocca il pulsante grande in basso: Comincia."
+    },
+    "whichHome": {
+      "title": "A quale somiglia la tua TV?",
+      "body": "Tocca quello che somiglia di più.",
+      "aloud": "Guarda il menu della TV. A quale di questi tre disegni somiglia? Tocca quello che somiglia di più."
+    },
+    "window": {
+      "title": "È uscita questa finestra sulla TV?",
+      "body": "Può essere nera o blu. È in inglese: è normale.",
+      "buttons": ["Sì, la vedo", "Non è uscita"],
+      "aloud": "È uscita sulla TV una finestra come quella del disegno? Può essere nera o blu. È in inglese: è normale. Se la vedi, tocca: Sì, la vedo. Se non la vedi, tocca: Non è uscita.",
+      "more": "È una finestra nera o blu, in mezzo alla TV. In alto ha due pulsanti, «On» e «Off», e sotto quattro caselle."
+    },
+    "writing": {
+      "title": "Sto compilando la finestra",
+      "body": "Guarda la TV. Non toccare il telecomando.",
+      "aloud": "Guarda la TV e non toccare il telecomando. Adesso la finestra la compilo io."
+    },
+    "wrongNumber": {
+      "title": "Il numero della TV è diverso",
+      "body": "È facile sbagliarsi. Torniamo a quella finestra e lo scriviamo di nuovo.",
+      "buttons": ["Scriviamolo di nuovo"],
+      "aloud": "Il numero della TV è diverso. È facile sbagliarsi. Torniamo a quella finestra e lo scriviamo di nuovo."
+    }
+  }
+}

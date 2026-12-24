@@ -1,0 +1,555 @@
+{
+  "voice": "de-DE",
+  "samsung": "de_DE",
+  "fixed": {
+    "listen": "Vorlesen",
+    "stop": "Stopp",
+    "help": "Hilfe",
+    "back": "Zurück",
+    "more": "Weiter unten lesen",
+    "lookAtTv": "Schauen Sie auf den Fernseher",
+    "wait": "Einen Moment",
+    "phase1": "Schritt 1 von 4: Fernseher finden",
+    "phase2": "Schritt 2 von 4: Fernseher vorbereiten",
+    "phase3": "Schritt 3 von 4: Aus- und einschalten",
+    "phase4": "Schritt 4 von 4: Installieren",
+    "countdown": "Noch {time}",
+    "helpTitle": "Was brauchen Sie?",
+    "helpMore": "Genauer erklären",
+    "helpShare": "Jemanden fragen",
+    "helpRestart": "Von vorne anfangen",
+    "helpData": "Angaben für Ihre Helfer",
+    "helpAbout": "Über diese App",
+    "close": "Schließen",
+    "share": "Hallo. Ich installiere {app} auf meinem Samsung-Fernseher und komme bei „{title}“ nicht weiter. Hilfst du mir?",
+    "leaveTitle": "Machen wir an einem anderen Tag weiter?",
+    "leaveBody": "Ich merke mir, wo Sie sind. Von dort geht es dann weiter.",
+    "leaveStay": "Jetzt weitermachen",
+    "leaveGo": "An einem anderen Tag",
+    "samsungNote": "Diese Seite ist von Samsung. Ich sehe und speichere Ihr Passwort nicht.",
+    "samsungReturning": "Geschafft! Einen Moment…",
+    "samsungOffline": "Die Seite von Samsung öffnet sich nicht. Schauen Sie, ob das Handy Internet hat.",
+    "samsungDown": "Die Seite von Samsung antwortet gerade nicht.",
+    "samsungBusy": "Eine andere App auf dem Handy stört mich. Schalten Sie das Handy aus und wieder ein und kommen Sie zurück.",
+    "samsungOdd": "Bei Samsung hat etwas nicht geklappt. Wir versuchen es noch einmal.",
+    "googleTitle": "Mit Google, auf anderem Weg",
+    "googleBody": "Tippen Sie unten auf den Link, in dem Google vorkommt. Schreiben Sie Ihre Google-Adresse, und Samsung schickt einen Code dorthin.",
+    "understood": "Verstanden",
+    "tryAgain": "Noch einmal versuchen",
+    "aboutBody": "Diese Handy-App bringt {app} auf Ihren Samsung-Fernseher. Sie ist kostenlos und quelloffen. Sie ist nicht von Samsung gemacht oder genehmigt.",
+    "ordinal1": "erste",
+    "ordinal2": "zweite",
+    "ordinal3": "dritte",
+    "ordinal4": "letzte",
+    "helpLeave": "An einem anderen Tag weiter",
+    "helpDataBody": "Das ist für die Person, die Ihnen hilft, falls sie danach fragt.",
+    "copyData": "Diese Angaben senden",
+    "unknownTv": "Samsung-Fernseher",
+    "whichWords": "Ein paar Wörter in der Mitte",
+    "whichIcons": "Eine Reihe Bilder oben",
+    "whichTile": "Ein Kästchen mit „APPS“",
+    "inTheTv": "Auf dem Fernseher",
+    "mustBe": "Es muss heißen",
+    "drawing": "Bild",
+    "samsungTyping": "Sie sehen den blauen Knopf nicht? Schieben Sie die Seite mit dem Finger hoch.",
+    "aboutPrivacy": "Was sie mit Ihren Daten macht",
+    "inches": "{inches} Zoll",
+    "anyApp": "eine, die Sie nicht nutzen",
+    "permissionIphone": "Lokales Netzwerk",
+    "permissionAndroid": "Geräte in der Nähe"
+  },
+  "screens": {
+    "account": {
+      "title": "Melden Sie sich bei Samsung an",
+      "body": "Samsung verlangt das, um auf Ihrem Fernseher zu installieren. Halten Sie E-Mail und Passwort von Samsung bereit. Vielleicht kommt ein Code aufs Handy.",
+      "buttons": ["Seite von Samsung öffnen", "Ich habe kein Konto"],
+      "aloud": "Samsung verlangt Ihr Konto, um auf Ihrem Fernseher zu installieren. Sie sehen die Seite gleich hier. Schreiben Sie Ihre E-Mail und Ihr Passwort von Samsung. Vielleicht kommt ein Code per Nachricht: Schreiben Sie ihn auch hinein. Ich sehe Ihr Passwort nicht.",
+      "more": "Es ist das Konto der Samsung-Handys und des Fernsehers. Wenn Sie das Passwort vergessen haben, können Sie auf der Seite von Samsung ein neues festlegen. Wenn Sie sich immer mit Google anmelden, tippen Sie auf der Seite dort, wo Google steht. Das Konto von Verwandten geht auch."
+    },
+    "accountRefused": {
+      "title": "Samsung nimmt dieses Konto nicht an",
+      "body": "Das kommt bei manchen vor. Versuchen Sie ein anderes, zum Beispiel von Verwandten.",
+      "buttons": ["Anderes Konto nehmen"],
+      "aloud": "Samsung nimmt dieses Konto nicht an. Das kommt bei manchen vor, und Sie haben nichts falsch gemacht. Versuchen Sie ein anderes, zum Beispiel von Verwandten."
+    },
+    "allow": {
+      "title": "Wählen Sie am Fernseher „{tvAllow}“",
+      "body": "In ein paar Sekunden kommt oben rechts eine Meldung. Wenn „{tvAllow}“ weiß ist, drücken Sie in die Mitte vom Ring der Fernbedienung.",
+      "buttons": ["", "Ich sehe keine Meldung"],
+      "aloud": "Schauen Sie auf den Fernseher. In ein paar Sekunden kommt oben rechts eine Meldung. Sie fragt, ob Ihr Handy hereindarf. Achten Sie darauf, dass das Wort {tvAllow} weiß ist. Drücken Sie dann in die Mitte vom Ring der Fernbedienung: Das ist der große runde Knopf.",
+      "more": "Wenn ein anderes Wort weiß ist, gehen Sie mit dem Ring auf „{tvAllow}“ und drücken Sie in die Mitte. Die Meldung geht nach dreißig Sekunden von selbst weg."
+    },
+    "allowAgain": {
+      "title": "Soll ich die Meldung noch einmal schicken?",
+      "body": "Nehmen Sie die Fernbedienung in die Hand und schauen Sie auf den Fernseher. Die Meldung geht nach einer Weile von selbst weg.",
+      "buttons": ["Meldung schicken", "Ich mache es selbst"],
+      "aloud": "Soll ich die Meldung noch einmal schicken? Nehmen Sie die Fernbedienung in die Hand und schauen Sie auf den Fernseher. Die Meldung geht nach einer Weile von selbst weg. Wenn Sie so weit sind, tippen Sie auf: Meldung schicken."
+    },
+    "allowAgain.several": {
+      "title": "Soll ich die Meldung noch einmal schicken?",
+      "body": "Nehmen Sie die Fernbedienung in die Hand. Kam die Meldung auf einem anderen Fernseher im Haus? Dann wählen Sie diesen.",
+      "buttons": ["Meldung schicken", "Anderen Fernseher wählen"],
+      "aloud": "Soll ich die Meldung noch einmal schicken? Nehmen Sie die Fernbedienung in die Hand und schauen Sie auf den Fernseher. Wenn die Meldung auf einem anderen Fernseher im Haus kam, tippen Sie auf: Anderen Fernseher wählen."
+    },
+    "allowDenied": {
+      "title": "Der Fernseher lässt das Handy nicht herein",
+      "body": "Das macht nichts. Wir machen es mit der Fernbedienung.",
+      "buttons": ["Mit der Fernbedienung", "Noch einmal versuchen"],
+      "aloud": "Der Fernseher lässt das Handy nicht herein. Das macht nichts. Wir machen es mit der Fernbedienung."
+    },
+    "anotherDay": {
+      "title": "So öffnen Sie sie am Fernseher",
+      "body": "Drücken Sie auf der Fernbedienung den Knopf mit dem Haus und gehen Sie zu „{tvApps}“. Meist ist sie ganz am Ende: Suchen Sie dieses Bild.",
+      "buttons": ["Verstanden"],
+      "aloud": "So öffnen Sie sie am Fernseher. Drücken Sie auf der Fernbedienung den Knopf mit dem Haus, und gehen Sie zu {tvApps}. Meist ist sie ganz am Ende. Suchen Sie ein Bild wie dieses. Darunter steht {app}."
+    },
+    "appGone": {
+      "title": "Die App ist nicht mehr auf dem Fernseher",
+      "body": "Manchmal löscht der Fernseher sie, wenn er sich aktualisiert. Schalten Sie ihn ein, und wir bringen sie wieder drauf.",
+      "buttons": ["Wieder draufbringen"],
+      "aloud": "Die App ist nicht mehr auf dem Fernseher. Manchmal löscht der Fernseher sie, wenn er sich aktualisiert. Schalten Sie den Fernseher ein und tippen Sie auf: Wieder draufbringen."
+    },
+    "askNetwork": {
+      "title": "Ihr Handy wird Sie etwas fragen",
+      "body": "Wenn die Frage kommt, tippen Sie auf „Erlauben“. So kann ich Ihren Fernseher finden.",
+      "buttons": ["In Ordnung"],
+      "aloud": "Ihr Handy wird Sie fragen, ob ich die Geräte in Ihrem Zuhause sehen darf. Wenn die Frage kommt, tippen Sie auf: Erlauben. So kann ich Ihren Fernseher finden. Tippen Sie jetzt auf: In Ordnung."
+    },
+    "boxByHand.first": {
+      "title": "Schreiben Sie {part} ins erste Feld",
+      "body": "Gehen Sie nach unten und dann nach links, bis das erste am Fernseher weiß wird. Mit „123“ kommen die Zahlen. Gehen Sie am Ende nach oben und wählen Sie „{tvDone}“.",
+      "buttons": ["Fertig"],
+      "aloud": "Unter On sind vier Felder. Drücken Sie am Ring der Fernbedienung nach unten und dann nach links, bis das erste am Fernseher weiß wird. Drücken Sie den Knopf eins, zwei, drei auf der Fernbedienung, bis die Zahlen kommen. Schreiben Sie: {partSpoken}. Drücken Sie am Ende nach oben und wählen Sie {tvDone}. Tippen Sie dann auf: Fertig.",
+      "more": "Mit „123“ kommt zuerst ein Menü: Drücken Sie noch einmal, immer nur kurz, bis Sie die Zahlen sehen. Wenn das runde Bild darunter leuchtet, drücken Sie vorher einmal nach oben. Hat Ihre Fernbedienung Zahlen, nehmen Sie diese."
+    },
+    "boxByHand.next": {
+      "title": "Schreiben Sie {part} ins {ordinal} Feld",
+      "body": "Gehen Sie mit dem Ring dorthin. Mit „123“ kommen die Zahlen. Gehen Sie am Ende nach oben und wählen Sie „{tvDone}“.",
+      "buttons": ["Fertig", "Zurück zum vorigen"],
+      "aloud": "Gehen Sie mit dem Ring ins {ordinal} Feld, bis es am Fernseher weiß wird. Drücken Sie den Knopf eins, zwei, drei auf der Fernbedienung, bis die Zahlen kommen. Schreiben Sie: {partSpoken}. Drücken Sie am Ende nach oben und wählen Sie {tvDone}. Tippen Sie dann auf: Fertig.",
+      "more": "Mit „123“ kommt zuerst ein Menü: Drücken Sie noch einmal, immer nur kurz, bis Sie die Zahlen sehen. Wenn das runde Bild darunter leuchtet, drücken Sie vorher einmal nach oben. Hat Ihre Fernbedienung Zahlen, nehmen Sie diese."
+    },
+    "boxWithPhone.first": {
+      "title": "Gehen Sie ins erste Feld",
+      "body": "Drücken Sie nach unten und dann nach links, bis es am Fernseher weiß wird. Tippen Sie dann auf „{part} schreiben“.",
+      "buttons": ["{part} schreiben"],
+      "aloud": "Unter On sind vier Felder. Drücken Sie am Ring der Fernbedienung nach unten und dann nach links, bis das erste am Fernseher weiß wird. Tippen Sie dann am Handy auf: Schreiben. Die Zahl schreibe ich."
+    },
+    "boxWithPhone.next": {
+      "title": "Jetzt das {ordinal} Feld",
+      "body": "Gehen Sie mit dem Ring dorthin, bis es am Fernseher weiß wird. Tippen Sie dann auf „{part} schreiben“.",
+      "buttons": ["{part} schreiben", "{previous} kam nicht an"],
+      "aloud": "Jetzt das {ordinal} Feld. Gehen Sie mit dem Ring dorthin, bis es am Fernseher weiß wird. Tippen Sie dann am Handy auf: Schreiben. Wenn die vorige Zahl nicht angekommen ist, tippen Sie auf den anderen Knopf."
+    },
+    "busy": {
+      "title": "Der Fernseher ist beschäftigt",
+      "body": "Einen Moment bitte. Sobald es geht, mache ich weiter.",
+      "aloud": "Der Fernseher ist beschäftigt. Einen Moment bitte. Sobald es geht, mache ich weiter."
+    },
+    "checking": {
+      "title": "Einen Moment, ich schaue nach",
+      "body": "Sie müssen nichts tun.",
+      "aloud": "Einen Moment, ich schaue nach. Sie müssen nichts tun."
+    },
+    "chooseApps.icons": {
+      "title": "Gehen Sie oben zum letzten Bild",
+      "body": "Drücken Sie am Ring nach rechts, bis es leuchtet. Darunter steht „{tvApps}“.",
+      "buttons": ["Es leuchtet"],
+      "aloud": "Oben auf dem Fernseher ist eine Reihe Bilder. Drücken Sie am Ring der Fernbedienung nach rechts bis zum letzten. Darunter steht {tvApps}. Wenn es leuchtet, tippen Sie auf: Es leuchtet."
+    },
+    "chooseApps.tile": {
+      "title": "Gehen Sie auf „APPS“ und drücken Sie",
+      "body": "Es ist das erste Kästchen in der Reihe der Apps, ganz links. Drücken Sie in die Mitte vom Ring.",
+      "buttons": ["Ich bin drin"],
+      "aloud": "Gehen Sie mit dem Ring der Fernbedienung auf das Kästchen, auf dem Apps steht. Es ist das erste in der Reihe der Apps, ganz links. Drücken Sie in die Mitte. Tippen Sie dann auf: Ich bin drin."
+    },
+    "chooseApps.words": {
+      "title": "Gehen Sie zum letzten Wort: „{tvApps}“",
+      "body": "Drücken Sie am Ring nach rechts, bis es leuchtet.",
+      "buttons": ["Es leuchtet"],
+      "aloud": "Auf dem Fernseher stehen ein paar Wörter nebeneinander. Drücken Sie am Ring der Fernbedienung nach rechts bis zum letzten, dort steht {tvApps}. Wenn es leuchtet, tippen Sie auf: Es leuchtet."
+    },
+    "chooseOn": {
+      "title": "Wählen Sie in dem Fenster „On“",
+      "body": "Es ist der linke Knopf, und meist ist er schon weiß. Drücken Sie in die Mitte vom Ring.",
+      "buttons": ["Fertig", "Ich sehe kein Fenster"],
+      "aloud": "Wählen Sie in dem Fenster den Knopf On. Es ist der linke, und meist ist er schon weiß. Drücken Sie in die Mitte vom Ring. Tippen Sie dann auf: Fertig.",
+      "more": "Wenn Sie drücken, ändert sich das Fenster: Wo „Developer mode: Off“ stand, steht dann „Developer mode: On“."
+    },
+    "chooseSettings": {
+      "title": "Gehen Sie ganz nach unten zu diesem Bild",
+      "body": "Gehen Sie bis zum Ende: Ein Pfeil leuchtet. Gehen Sie einmal nach oben, und dieses Bild leuchtet. Drücken Sie dann in die Mitte.",
+      "buttons": ["Ich bin drin", "Ich finde es nicht"],
+      "aloud": "Drücken Sie am Ring etwa fünfzehn Mal nach unten, bis zum Ende. Ein Kreis mit einem Pfeil leuchtet. Drücken Sie dann einmal nach oben. Links leuchtet ein weißer Kreis mit kleinen Kästchen und einem Rad. Drücken Sie in die Mitte. Tippen Sie dann auf: Ich bin drin.",
+      "more": "Es geht etwa fünfzehn Mal nach unten. Wenn Sie den Pfeil nicht sehen, gehen Sie weiter nach unten. Das richtige Bild ist links, und es ist ein weißer Kreis."
+    },
+    "compare.hand": {
+      "title": "Ist es am Fernseher genauso?",
+      "body": "Oben „Developer mode: On“. Darunter diese vier Zahlen.",
+      "buttons": ["Ja, genauso", "Nein, etwas ist anders"],
+      "aloud": "Ist es am Fernseher genauso? Schauen Sie auf die erste Zeile: Sie muss mit On enden, nicht mit Off. Und vergleichen Sie die vier Zahlen. {addressSpoken}. Wenn alles gleich ist, tippen Sie auf: Ja, genauso."
+    },
+    "compare.phone": {
+      "title": "Ist es am Fernseher genauso?",
+      "body": "Oben „Developer mode: On“. Darunter diese vier Zahlen. Und ganz unten „{tvAccept}“ in Weiß.",
+      "buttons": ["Ja, genauso", "Nein, etwas ist anders"],
+      "aloud": "Ist es am Fernseher genauso? Schauen Sie auf die erste Zeile: Sie muss mit On enden, nicht mit Off. Vergleichen Sie die vier Zahlen. {addressSpoken}. Und ganz unten muss der Knopf {tvAccept} weiß sein. Wenn alles gleich ist, tippen Sie auf: Ja, genauso."
+    },
+    "done": {
+      "title": "Geschafft! Sie ist auf dem Fernseher",
+      "body": "Sie hat sich gerade am Fernseher geöffnet: Machen Sie dort mit der Fernbedienung weiter. Wenn Sie sie nicht sehen, tippen Sie auf „Wie öffne ich sie?“.",
+      "buttons": ["Beenden", "Wie öffne ich sie?"],
+      "aloud": "Geschafft! Sie haben {app} auf Ihrem Fernseher. Sie hat sich gerade geöffnet: Machen Sie dort mit der Fernbedienung weiter. Wenn Sie sie nicht sehen, tippen Sie auf: Wie öffne ich sie? Das haben Sie sehr gut gemacht."
+    },
+    "found": {
+      "title": "Ist das Ihr Fernseher?",
+      "body": "Wenn Sie nur einen Samsung-Fernseher zu Hause haben, ist er es.",
+      "buttons": ["Ja, das ist er", "Nein, ein anderer"],
+      "aloud": "Ich habe einen Fernseher gefunden. Er heißt {name}. Wenn Sie nur einen Samsung-Fernseher zu Hause haben, ist er es. Tippen Sie auf: Ja, das ist er."
+    },
+    "found.account": {
+      "title": "Ist das Ihr Fernseher?",
+      "body": "Wenn Sie nur einen Samsung-Fernseher zu Hause haben, ist er es. Später brauchen Sie Ihr Samsung-Konto: Suchen Sie schon mal das Passwort.",
+      "buttons": ["Ja, das ist er", "Nein, ein anderer"],
+      "aloud": "Ich habe einen Fernseher gefunden. Er heißt {name}. Wenn Sie nur einen Samsung-Fernseher zu Hause haben, ist er es. Später brauchen Sie Ihr Samsung-Konto: Suchen Sie schon mal das Passwort. Tippen Sie jetzt auf: Ja, das ist er."
+    },
+    "halfDone": {
+      "title": "Sehr gut! Das Schwerste ist geschafft",
+      "body": "Auf dem Fernseher kommt eine Meldung auf Englisch. Das ist normal, lassen Sie sie stehen.",
+      "buttons": ["Weiter"],
+      "aloud": "Sehr gut! Das Schwerste ist geschafft. Auf dem Fernseher kommt eine Meldung auf Englisch. Das ist normal, lassen Sie sie stehen. Tippen Sie auf: Weiter."
+    },
+    "howToDelete": {
+      "title": "So löschen Sie eine App",
+      "body": "Gehen Sie ans Ende von „{tvApps}“ und öffnen Sie „{tvAppSettings}“. Gehen Sie auf {target}, dann nach unten, und wählen Sie „{tvDelete}“.",
+      "buttons": ["Ich habe sie gelöscht"],
+      "aloud": "So löschen Sie eine App. Drücken Sie auf der Fernbedienung den Knopf mit dem Haus, und gehen Sie zu {tvApps}. Gehen Sie bis zum Ende und öffnen Sie {tvAppSettings}. Gehen Sie auf {target}, drücken Sie nach unten und wählen Sie {tvDelete}. Tippen Sie dann auf: Ich habe sie gelöscht."
+    },
+    "installing": {
+      "title": "Wird installiert: {percent} %",
+      "body": "Schalten Sie den Fernseher nicht aus und benutzen Sie das Handy für nichts anderes.",
+      "aloud": "Ich installiere jetzt. Schalten Sie den Fernseher nicht aus und benutzen Sie das Handy für nichts anderes. Ich sage Bescheid, wenn es fertig ist."
+    },
+    "leave": {
+      "title": "Sie können die App jetzt verlassen",
+      "body": "Wenn Sie weitermachen möchten, öffnen Sie sie wieder.",
+      "aloud": "Sie können die App jetzt verlassen. Wenn Sie weitermachen möchten, öffnen Sie sie wieder."
+    },
+    "looking": {
+      "title": "Einen Moment, ich schaue nach",
+      "body": "Ich sehe mir Ihren Fernseher an. Sie müssen nichts tun.",
+      "aloud": "Einen Moment, ich sehe mir Ihren Fernseher an. Sie müssen nichts tun."
+    },
+    "lostTv": {
+      "title": "Ich sehe den Fernseher nicht mehr",
+      "body": "Wenn er ausgegangen ist, schalten Sie ihn mit der Fernbedienung ein. Ich suche ihn noch einmal.",
+      "buttons": ["Er ist noch an"],
+      "aloud": "Ich sehe den Fernseher nicht mehr. Wenn er ausgegangen ist, schalten Sie ihn mit der Fernbedienung ein. Ich suche ihn noch einmal."
+    },
+    "lostWifi": {
+      "title": "Das Handy hat kein WLAN mehr",
+      "body": "Schauen Sie, ob das WLAN-Gerät ausgesteckt ist. Stecken Sie es ein und warten Sie ein wenig: Ich mache weiter.",
+      "buttons": ["WLAN öffnen"],
+      "aloud": "Das Handy hat kein WLAN mehr. Schauen Sie, ob das WLAN-Gerät ausgesteckt ist. Stecken Sie es ein und warten Sie ein wenig. Sobald es wieder da ist, mache ich weiter."
+    },
+    "networkDenied": {
+      "title": "Das Handy lässt mich nicht suchen",
+      "body": "Tippen Sie auf „Einstellungen öffnen“ und schalten Sie „{permission}“ ein. Kommen Sie dann hierher zurück.",
+      "buttons": ["Einstellungen öffnen"],
+      "aloud": "Das Handy lässt mich den Fernseher nicht suchen. Tippen Sie auf: Einstellungen öffnen. Schalten Sie dort {permission} ein. Kommen Sie dann hierher zurück, und ich mache weiter."
+    },
+    "newVersion": {
+      "title": "Es gibt eine neue Version",
+      "body": "Schalten Sie den Fernseher ein und tippen Sie auf „Aktualisieren“. Es dauert ein paar Minuten.",
+      "buttons": ["Aktualisieren", "Jetzt nicht"],
+      "aloud": "Es gibt eine neue Version für Ihren Fernseher. Schalten Sie den Fernseher ein und tippen Sie auf: Aktualisieren. Es dauert ein paar Minuten."
+    },
+    "newVersion.several": {
+      "title": "Es gibt eine neue Version",
+      "body": "Schalten Sie den Fernseher „{name}“ ein und tippen Sie auf „Aktualisieren“. Es dauert ein paar Minuten.",
+      "buttons": ["Aktualisieren", "Jetzt nicht"],
+      "aloud": "Es gibt eine neue Version für den Fernseher, der {name} heißt. Schalten Sie ihn ein und tippen Sie auf: Aktualisieren. Es dauert ein paar Minuten."
+    },
+    "noAccount": {
+      "title": "Ein Konto ist kostenlos",
+      "body": "Tippen Sie auf der Seite von Samsung auf „Konto erstellen“. Das Konto von Verwandten, die bei Ihnen sind, geht auch.",
+      "buttons": ["Seite von Samsung öffnen", "Ich habe doch ein Konto"],
+      "aloud": "Ein Konto ist kostenlos. Tippen Sie auf der Seite von Samsung auf: Konto erstellen. Sie brauchen eine E-Mail-Adresse und Ihr Handy. Das Konto von Verwandten, die bei Ihnen sind, geht auch."
+    },
+    "noEmail": {
+      "title": "Ihrem Konto fehlt eine E-Mail",
+      "body": "Samsung braucht eine E-Mail-Adresse. Tragen Sie sie auf der Seite von Samsung ein und kommen Sie hierher zurück.",
+      "buttons": ["Mein Konto öffnen", "Ich habe sie eingetragen"],
+      "aloud": "Ihrem Samsung-Konto fehlt eine E-Mail-Adresse. Samsung braucht sie, damit es weitergeht. Tragen Sie sie auf der Seite von Samsung ein und kommen Sie hierher zurück."
+    },
+    "noSpace": {
+      "title": "Der Fernseher hat keinen Platz mehr",
+      "body": "Löschen Sie am Fernseher eine App, die Sie nicht nutzen. Dann versuchen wir es noch einmal.",
+      "buttons": ["Zeigen, wie man löscht", "Noch einmal versuchen"],
+      "aloud": "Der Fernseher hat keinen Platz mehr. Löschen Sie am Fernseher eine App, die Sie nicht nutzen. Dann versuchen wir es noch einmal."
+    },
+    "notFoundOn": {
+      "title": "Ich sehe Ihren Fernseher noch nicht",
+      "body": "Ist er an? Wenn nicht, schalten Sie ihn mit der Fernbedienung ein. Ich suche weiter.",
+      "buttons": ["Ja, er ist an"],
+      "aloud": "Ich sehe Ihren Fernseher noch nicht. Ist er an? Wenn nicht, schalten Sie ihn mit der Fernbedienung ein. Ich suche weiter."
+    },
+    "notFoundRestart": {
+      "title": "Fernseher aus- und wieder einschalten",
+      "body": "Warten Sie eine Minute. Ich suche weiter.",
+      "buttons": ["Ich habe ihn eingeschaltet", "Jemanden fragen"],
+      "aloud": "Schalten Sie den Fernseher aus und wieder ein. Warten Sie eine Minute. Ich suche weiter."
+    },
+    "notFoundWifi": {
+      "title": "Sind Handy und Fernseher im selben WLAN?",
+      "body": "Es muss Ihr WLAN zu Hause sein, nicht das für Gäste. Wenn der Fernseher ein Kabel hat, geht das auch.",
+      "buttons": ["Ja, im selben", "WLAN des Handys ansehen"],
+      "aloud": "Sind Handy und Fernseher im selben WLAN? Es muss Ihr WLAN zu Hause sein, nicht das für Gäste. Wenn der Fernseher ein Kabel hat, geht das auch.",
+      "more": "Wenn es zu Hause nur ein WLAN gibt, ist es dasselbe: Tippen Sie auf „Ja, im selben“. Am Fernseher finden Sie es unter Einstellungen, Alle Einstellungen, Verbindung, Netzwerk, Netzwerkstatus. Wenn das Handy ein VPN benutzt, schalten Sie es kurz aus."
+    },
+    "notSaved": {
+      "title": "Der Fernseher hat es nicht gespeichert",
+      "body": "Das kommt vor. Wir machen es noch einmal, und diesmal geht es schneller.",
+      "buttons": ["Noch einmal machen"],
+      "aloud": "Der Fernseher hat die Änderung nicht gespeichert. Das kommt vor, und Sie haben nichts falsch gemacht. Wir machen es noch einmal, und diesmal geht es schneller."
+    },
+    "noWifi": {
+      "title": "Verbinden Sie das Handy mit dem WLAN",
+      "body": "Wählen Sie in den Einstellungen des Handys das WLAN, das der Fernseher benutzt. Kommen Sie dann hierher zurück.",
+      "buttons": ["WLAN öffnen"],
+      "aloud": "Verbinden Sie das Handy mit dem WLAN zu Hause. Wählen Sie in den Einstellungen des Handys das WLAN, das der Fernseher benutzt. Kommen Sie dann hierher zurück, und ich mache weiter."
+    },
+    "noWindow": {
+      "title": "Das Fenster will nicht erscheinen",
+      "body": "Manchmal hilft es, den Fernseher eine Minute auszustecken. Stecken Sie ihn ein, schalten Sie ihn an, und wir machen es noch einmal.",
+      "buttons": ["Ich habe ihn eingeschaltet", "Jemanden fragen"],
+      "aloud": "Das Fenster will nicht erscheinen. Sie haben nichts falsch gemacht. Manchmal hilft es, den Fernseher eine Minute auszustecken. Stecken Sie ihn ein, schalten Sie ihn an, und wir machen es noch einmal. Wenn nicht, fragen Sie jemanden.",
+      "more": "Bei manchen Fernsehern erscheint es erst, wenn man am Fernseher selbst bei einem Samsung-Konto angemeldet ist. Das macht man in seinen Einstellungen."
+    },
+    "numberChanged": {
+      "title": "Am Fernseher muss eine Zahl geändert werden",
+      "body": "Das kommt ab und zu vor und ist nicht Ihre Schuld. Es sind dieselben Schritte wie am ersten Tag.",
+      "buttons": ["Los geht’s", "Ein andermal"],
+      "aloud": "Am Fernseher muss eine Zahl geändert werden. Das kommt ab und zu vor und ist nicht Ihre Schuld. Es sind dieselben Schritte wie am ersten Tag, und ich führe Sie. Wenn Sie möchten, tippen Sie auf: Los geht’s."
+    },
+    "oldCopy": {
+      "title": "Auf dem Fernseher ist schon {app}",
+      "body": "Ein anderes Handy hat sie installiert. Sie muss weg, damit die neue drauf kann. Danach müssen Sie Ihre Daten darin neu eingeben.",
+      "buttons": ["Durch die neue ersetzen", "Jetzt nicht"],
+      "aloud": "Auf dem Fernseher ist schon {app}. Ein anderes Handy hat sie installiert, und sie muss weg, damit die neue drauf kann. Danach müssen Sie Ihre Daten darin neu eingeben. Wenn das in Ordnung ist, tippen Sie auf: Durch die neue ersetzen."
+    },
+    "onlyAsleep": {
+      "title": "Der Fernseher schläft nur",
+      "body": "Schalten Sie ihn ein und versuchen Sie es noch einmal. Halten Sie den Knopf länger gedrückt.",
+      "buttons": ["Noch einmal versuchen"],
+      "aloud": "Der Fernseher schläft nur. Schalten Sie ihn ein und versuchen Sie es noch einmal. Zeigen Sie mit der Fernbedienung auf den Fernseher und halten Sie den Knopf länger gedrückt."
+    },
+    "opening": {
+      "title": "Ich bewege das Menü Ihres Fernsehers",
+      "body": "Schauen Sie auf den Fernseher. Fassen Sie die Fernbedienung nicht an.",
+      "aloud": "Schauen Sie auf den Fernseher und fassen Sie die Fernbedienung nicht an. Jetzt bewege ich das Menü."
+    },
+    "otherWay": {
+      "title": "Wir versuchen es anders",
+      "body": "Sie haben nichts falsch gemacht. Jeder Fernseher ist ein wenig anders.",
+      "buttons": ["In Ordnung", "Jemanden fragen"],
+      "aloud": "Wir versuchen es anders. Sie haben nichts falsch gemacht. Jeder Fernseher ist ein wenig anders. Tippen Sie auf: In Ordnung."
+    },
+    "phoneOffline": {
+      "title": "Das Handy hat kein Internet",
+      "body": "Ich brauche es, um weiterzumachen. Schauen Sie, ob WhatsApp geht. Wenn ja, tippen Sie auf „Noch einmal versuchen“.",
+      "buttons": ["Noch einmal versuchen"],
+      "aloud": "Das Handy hat kein Internet. Ich brauche es, um weiterzumachen. Schauen Sie, ob WhatsApp geht. Wenn ja, tippen Sie auf: Noch einmal versuchen."
+    },
+    "preparing": {
+      "title": "Sehr gut! Ihr Fernseher ist bereit",
+      "body": "Einen Moment. Sie müssen nichts tun.",
+      "aloud": "Sehr gut! Ihr Fernseher ist bereit. Einen Moment. Sie müssen nichts tun."
+    },
+    "pressAccept": {
+      "title": "Wählen Sie unten im Fenster „{tvAccept}“",
+      "body": "Drücken Sie nach unten und dann nach links. Wenn der Knopf weiß ist, drücken Sie in die Mitte.",
+      "buttons": ["Fertig", "Ich sehe kein Fenster"],
+      "aloud": "Wählen Sie jetzt den Knopf {tvAccept}. Er ist unten in demselben Fenster. Drücken Sie am Ring nach unten und dann nach links. Wenn er weiß wird, drücken Sie in die Mitte. Tippen Sie dann auf: Fertig.",
+      "more": "Unten sind zwei Knöpfe. Der richtige ist der linke: „{tvAccept}“."
+    },
+    "pressHome": {
+      "title": "Drücken Sie den Knopf mit dem Haus",
+      "body": "Er ist auf der Fernbedienung unter dem Ring. Einmal kurz drücken, und am Fernseher kommt das Menü.",
+      "buttons": ["Es ist da"],
+      "aloud": "Drücken Sie auf der Fernbedienung den Knopf mit dem Haus. Er ist unter dem Ring. Drücken Sie nur kurz. Am Fernseher kommt das Menü. Wenn Sie es sehen, tippen Sie auf: Es ist da.",
+      "more": "Wenn das Menü kommt und wieder geht, drücken Sie den Knopf noch einmal. Halten Sie ihn nicht gedrückt: nur kurz."
+    },
+    "resume": {
+      "title": "Wir machen dort weiter, wo Sie waren",
+      "body": "Schalten Sie den Fernseher ein und nehmen Sie seine Fernbedienung.",
+      "buttons": ["Weiter", "Von vorne anfangen"],
+      "aloud": "Wir machen dort weiter, wo Sie waren. Schalten Sie den Fernseher ein und nehmen Sie seine Fernbedienung. Tippen Sie dann auf: Weiter."
+    },
+    "samsungDown": {
+      "title": "Samsung antwortet gerade nicht",
+      "body": "Es ist nicht Ihre Schuld. Versuchen Sie es in einer Weile noch einmal.",
+      "buttons": ["Noch einmal versuchen"],
+      "aloud": "Samsung antwortet gerade nicht. Es ist nicht Ihre Schuld. Versuchen Sie es in einer Weile noch einmal."
+    },
+    "searching": {
+      "title": "Ich suche Ihren Fernseher",
+      "body": "Es dauert ein paar Sekunden. Sie müssen nichts tun.",
+      "aloud": "Ich suche Ihren Fernseher. Es dauert ein paar Sekunden. Sie müssen nichts tun."
+    },
+    "secondNotice": {
+      "title": "Ist noch eine Meldung gekommen?",
+      "body": "Sie ist auf Englisch und hat nur einen Knopf: „{tvClose}“.",
+      "buttons": ["Ja, sie ist da", "Nein, keine"],
+      "aloud": "Ist noch eine Meldung auf dem Fernseher gekommen? Sie ist auf Englisch und hat nur einen Knopf. Wenn Sie sie sehen, tippen Sie auf: Ja, sie ist da."
+    },
+    "seeSettings": {
+      "title": "Leuchtet dieses Bild am Fernseher?",
+      "body": "Es ist ein weißer Kreis, links, mit kleinen Kästchen und einem Rad darin.",
+      "buttons": ["Ja, ich sehe es", "Nein, etwas anderes"],
+      "aloud": "Schauen Sie auf den Fernseher. Leuchtet unten links ein weißer Kreis mit kleinen Kästchen und einem Rad darin? Wenn Sie ihn sehen, tippen Sie auf: Ja, ich sehe es. Wenn nicht, tippen Sie auf: Nein, etwas anderes."
+    },
+    "several": {
+      "title": "Welcher ist Ihr Fernseher?",
+      "body": "Tippen Sie auf den, der vor Ihnen steht. Achten Sie auf die Größe.",
+      "buttons": ["", "Er ist nicht dabei"],
+      "aloud": "Ich habe mehrere Fernseher gefunden. Tippen Sie auf den, der vor Ihnen steht. Achten Sie auf die Größe."
+    },
+    "showNumbers": {
+      "title": "Drücken Sie „123“ auf der Fernbedienung",
+      "body": "Nur kurz drücken. Zuerst kommt ein Menü: Das ist normal. Warten Sie etwas und drücken Sie noch einmal, bis Sie eine Reihe Zahlen sehen.",
+      "buttons": ["Ich sehe die Zahlen"],
+      "aloud": "Drücken Sie auf der Fernbedienung den Knopf eins, zwei, drei. Er ist oben links. Nur kurz drücken. Zuerst kommt ein Menü: Das ist normal. Warten Sie etwas und drücken Sie noch einmal, bis Sie am Fernseher eine Reihe Zahlen sehen. Manchmal braucht es vier Mal. Wenn Sie sie sehen, tippen Sie auf: Ich sehe die Zahlen.",
+      "more": "Drücken Sie noch nicht in die Mitte vom Ring. Wenn die Zahlen nicht kommen, gehen Sie mit dem Ring nach unten zu den runden Bildern, auf das mit 123, und dann nach oben. Hat Ihre Fernbedienung Zahlen, schreiben Sie damit 1 2 3 4 5."
+    },
+    "startingUp": {
+      "title": "Der Fernseher geht gerade an",
+      "body": "Es kann eine Minute dauern. Ich sage Bescheid.",
+      "buttons": ["", "Seit einer Minute schwarz"],
+      "aloud": "Sehr gut. Der Fernseher geht gerade an. Es kann eine Minute dauern. Ich sage Bescheid."
+    },
+    "stillBlack": {
+      "title": "Schalten Sie den Fernseher ein",
+      "body": "Drücken Sie einmal den Einschaltknopf der Fernbedienung. Wenn er schon an ist, warten Sie ein wenig: Ich mache weiter.",
+      "buttons": ["Er ist schon an"],
+      "aloud": "Schalten Sie den Fernseher mit der Fernbedienung ein. Drücken Sie einmal den Einschaltknopf, den ganz oben. Wenn er schon an ist, warten Sie ein wenig: Ich mache weiter."
+    },
+    "tooManyTries": {
+      "title": "Samsung bittet um etwas Geduld",
+      "body": "Es waren viele Versuche hintereinander. Versuchen Sie es in einer Stunde wieder.",
+      "buttons": ["Noch einmal versuchen"],
+      "aloud": "Samsung bittet um etwas Geduld, weil es viele Versuche hintereinander waren. Versuchen Sie es in einer Stunde wieder."
+    },
+    "tooOld": {
+      "title": "{app} geht auf diesem Fernseher nicht",
+      "body": "Es muss ein Samsung von 2022 oder neuer sein.",
+      "buttons": ["Schließen", "Anderen Fernseher suchen"],
+      "aloud": "{app} geht auf diesem Fernseher nicht. Es muss ein Samsung von 2022 oder neuer sein."
+    },
+    "trouble": {
+      "title": "Etwas hat nicht geklappt",
+      "body": "Sie haben nichts falsch gemacht. Wir versuchen es noch einmal.",
+      "buttons": ["Noch einmal versuchen", "Jemanden fragen"],
+      "aloud": "Etwas hat nicht geklappt. Sie haben nichts falsch gemacht. Wir versuchen es noch einmal."
+    },
+    "turnOff": {
+      "title": "Halten Sie den Einschaltknopf gedrückt",
+      "body": "Zeigen Sie mit der Fernbedienung auf den Fernseher. Nicht loslassen, auch wenn er schwarz wird: erst, wenn solche Buchstaben kommen.",
+      "buttons": ["", "Er geht nicht aus"],
+      "aloud": "Jetzt schalten wir den Fernseher aus und wieder ein. Zeigen Sie mit der Fernbedienung auf den Fernseher und halten Sie den Einschaltknopf gedrückt: Es ist der rote, ganz oben. Lassen Sie nicht los, auch wenn der Bildschirm schwarz wird. Lassen Sie los, wenn Buchstaben kommen. Es wird nichts gelöscht.",
+      "more": "Zeigen Sie mit der Spitze der Fernbedienung auf den Fernseher, wie mit einer Taschenlampe. Zählen Sie langsam bis zehn, ohne den Knopf loszulassen."
+    },
+    "turnOnTv": {
+      "title": "Schalten Sie den Fernseher ein",
+      "body": "Sobald er an ist, mache ich weiter.",
+      "buttons": ["Er ist schon an"],
+      "aloud": "Schalten Sie den Fernseher ein. Sobald er an ist, mache ich weiter."
+    },
+    "tvClock": {
+      "title": "Die Uhr des Fernsehers stimmt nicht",
+      "body": "Stellen Sie sie, und wir versuchen es noch einmal. Wie das geht: Tippen Sie auf „Hilfe“ und „Genauer erklären“.",
+      "buttons": ["Noch einmal versuchen", "Jemanden fragen"],
+      "aloud": "Die Uhr des Fernsehers stimmt nicht. Stellen Sie sie, und wir versuchen es noch einmal.",
+      "more": "Drücken Sie am Fernseher den Knopf mit dem Haus und dann am Ring nach links. Gehen Sie in Einstellungen, Alle Einstellungen, Allgemein und Datenschutz, Zeit, Uhr-Modus, und wählen Sie Auto."
+    },
+    "tvOffline": {
+      "title": "Der Fernseher hat kein Internet",
+      "body": "Öffnen Sie am Fernseher YouTube. Wenn es geht, tippen Sie auf „Noch einmal versuchen“. Wenn nicht, fragen Sie jemanden: Es kommt kein Internet an.",
+      "buttons": ["Noch einmal versuchen", "Jemanden fragen"],
+      "aloud": "Anscheinend hat der Fernseher kein Internet, und er braucht es, um fertig zu werden. Öffnen Sie am Fernseher YouTube. Wenn es geht, tippen Sie auf: Noch einmal versuchen. Wenn es nicht geht, fragen Sie jemanden."
+    },
+    "typeCode": {
+      "title": "Schreiben Sie 1 2 3 4 5 am Fernseher",
+      "body": "Die 6 leuchtet: Gehen Sie nach links zur 1. Drücken Sie bei jeder Zahl in die Mitte, ohne Pause. Dann nach oben und „{tvDone}“ wählen.",
+      "buttons": ["Ich habe sie geschrieben"],
+      "aloud": "Schreiben Sie am Fernseher eins, zwei, drei, vier, fünf. Die Sechs leuchtet: Gehen Sie mit dem Ring nach links zur Eins. Drücken Sie bei jeder Zahl in die Mitte, ohne Pause. Drücken Sie am Ende nach oben und wählen Sie {tvDone}. Tippen Sie dann auf: Ich habe sie geschrieben.",
+      "more": "Wenn das runde Bild unter den Zahlen leuchtet, drücken Sie vorher einmal nach oben. Machen Sie es in einem Zug: Bei langen Pausen verschwinden die Zahlen."
+    },
+    "typing": {
+      "title": "Ich schreibe 1 2 3 4 5 am Fernseher",
+      "body": "Schauen Sie auf den Fernseher. Fassen Sie die Fernbedienung nicht an.",
+      "aloud": "Schauen Sie auf den Fernseher und fassen Sie die Fernbedienung nicht an. Jetzt schreibe ich: eins, zwei, drei, vier, fünf."
+    },
+    "unplug": {
+      "title": "Fernseher eine Minute ausstecken",
+      "body": "Stecken Sie ihn dann wieder ein und schalten Sie ihn an. Wenn der Stecker schlecht zu erreichen ist, bitten Sie um Hilfe.",
+      "buttons": ["Er steckt wieder", "Ich komme nicht hin"],
+      "aloud": "Stecken Sie den Fernseher aus. Warten Sie eine Minute, stecken Sie ihn wieder ein und schalten Sie ihn an. Es wird nichts gelöscht. Wenn der Stecker schlecht zu erreichen ist, bitten Sie jemanden um Hilfe.",
+      "more": "Wenn der Fernseher ein eigenes Kästchen mit den Kabeln hat, stecken Sie das Kästchen aus."
+    },
+    "updateTv": {
+      "title": "Aktualisieren Sie den Fernseher",
+      "body": "Gehen Sie in Einstellungen, Support, Software-Update und wählen Sie „Jetzt aktualisieren“. Nicht ausschalten: Er geht von selbst wieder an.",
+      "buttons": ["Er ist aktuell", "Jemanden fragen"],
+      "aloud": "Der Fernseher lässt mich noch nicht herein. Manchmal hilft es, ihn zu aktualisieren. Gehen Sie am Fernseher in Einstellungen, Support, Software-Update und wählen Sie: Jetzt aktualisieren. Schalten Sie ihn nicht aus: Er geht von selbst wieder an. Wenn Sie nicht weiterkommen, fragen Sie jemanden.",
+      "more": "Drücken Sie den Knopf mit dem Haus und dann am Ring nach links. Gehen Sie nach unten zu Einstellungen und drücken Sie in die Mitte. Gehen Sie in Support und in Software-Update. Es kann eine ganze Weile dauern. Wenn der Fernseher sagt, dass er schon aktuell ist, tippen Sie auf „Er ist aktuell“."
+    },
+    "upToDate": {
+      "title": "{app} ist aktuell",
+      "body": "Sie haben die neueste Version. Zum Öffnen drücken Sie auf der Fernbedienung den Knopf mit dem Haus und gehen zu „{tvApps}“.",
+      "buttons": ["Schließen", "Auf anderem Fernseher"],
+      "aloud": "{app} ist aktuell. Sie haben die neueste Version. Um sie am Fernseher zu öffnen, drücken Sie auf der Fernbedienung den Knopf mit dem Haus und gehen zu {tvApps}. Meist ist sie ganz am Ende."
+    },
+    "vpn": {
+      "title": "Schalten Sie das VPN am Handy kurz aus",
+      "body": "Das ist eine App, durch die ich den Fernseher nicht sehe. Manchmal kommt sie mit dem Virenschutz. Schalten Sie sie aus, und ich mache weiter.",
+      "buttons": ["Ich habe es ausgeschaltet"],
+      "aloud": "Schalten Sie das VPN am Handy kurz aus. Das ist eine App, durch die ich den Fernseher nicht sehe. Manchmal kommt sie mit dem Virenschutz. Schalten Sie sie aus, und ich mache weiter.",
+      "more": "Wenn ein VPN an ist, sieht man oben am Handy einen kleinen Schlüssel. Öffnen Sie die App, von der er kommt, schalten Sie sie aus und kommen Sie hierher zurück. Wenn Sie nicht wissen, welche es ist, fragen Sie jemanden."
+    },
+    "waiting": {
+      "title": "Wir müssen ein wenig warten",
+      "body": "Samsung bereitet die Erlaubnis vor. Sobald sie da ist, mache ich weiter.",
+      "aloud": "Wir müssen ein wenig warten. Samsung bereitet die Erlaubnis vor. Sobald sie da ist, mache ich weiter. Benutzen Sie das Handy für nichts anderes."
+    },
+    "welcome": {
+      "title": "Wir bringen {app} auf den Fernseher",
+      "body": "Schalten Sie den Fernseher ein und nehmen Sie seine Fernbedienung, die von Samsung. Ich führe Sie Schritt für Schritt, ohne Eile.",
+      "buttons": ["Anfangen"],
+      "aloud": "Guten Tag. Wir bringen {app} auf Ihren Samsung-Fernseher. Schalten Sie den Fernseher ein und nehmen Sie seine Fernbedienung: die von Samsung, nicht die von Ihrem Internet- oder Fernsehanbieter. Ich führe Sie Schritt für Schritt, ohne Eile. Wenn Sie so weit sind, tippen Sie auf den großen Knopf unten: Anfangen."
+    },
+    "whichHome": {
+      "title": "Welches Bild gleicht Ihrem Fernseher?",
+      "body": "Tippen Sie auf das ähnlichste.",
+      "aloud": "Schauen Sie auf das Menü des Fernsehers. Welchem dieser drei Bilder gleicht es? Tippen Sie auf das ähnlichste."
+    },
+    "window": {
+      "title": "Ist dieses Fenster am Fernseher?",
+      "body": "Es kann schwarz oder blau sein. Es ist auf Englisch: Das ist normal.",
+      "buttons": ["Ja, ich sehe es", "Es ist nicht da"],
+      "aloud": "Ist am Fernseher ein Fenster wie auf dem Bild gekommen? Es kann schwarz oder blau sein. Es ist auf Englisch: Das ist normal. Wenn Sie es sehen, tippen Sie auf: Ja, ich sehe es. Wenn nicht, tippen Sie auf: Es ist nicht da.",
+      "more": "Es ist ein schwarzes oder blaues Fenster in der Mitte des Fernsehers. Oben hat es zwei Knöpfe, „On“ und „Off“, und darunter vier Felder."
+    },
+    "writing": {
+      "title": "Ich fülle das Fenster aus",
+      "body": "Schauen Sie auf den Fernseher. Fassen Sie die Fernbedienung nicht an.",
+      "aloud": "Schauen Sie auf den Fernseher und fassen Sie die Fernbedienung nicht an. Jetzt fülle ich das Fenster aus."
+    },
+    "wrongNumber": {
+      "title": "Die Zahl am Fernseher ist anders",
+      "body": "Da vertut man sich leicht. Wir gehen zurück zu dem Fenster und schreiben sie noch einmal.",
+      "buttons": ["Noch einmal schreiben"],
+      "aloud": "Die Zahl am Fernseher ist anders. Da vertut man sich leicht. Wir gehen zurück zu dem Fenster und schreiben sie noch einmal."
+    }
+  }
+}
