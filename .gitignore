@@ -1,0 +1,24 @@
+# Dart y Flutter
+.dart_tool/
+.flutter-plugins-dependencies
+/build/
+/packages/*/build/
+/coverage/
+app.*.symbols
+app.*.map.json
+**/ios/Flutter/.last_build_id
+
+# La app de la tele es de código cerrado: se pone al compilar (tool/bring_app.dart) y no se sube nunca.
+*.wgt
+!/packages/samsung_tv/test/data/*.wgt
+
+# Las claves con las que se firma la app de Android. NUNCA en el repositorio.
+key.properties
+*.jks
+*.keystore
+
+# Editores y sistema
+.idea/
+*.iml
+.DS_Store
+*.log

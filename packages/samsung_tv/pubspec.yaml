@@ -1,0 +1,14 @@
+name: samsung_tv
+description: Busca teles Samsung en la red de casa, las prepara e instala una app en ellas. Dart puro, sin Flutter.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  pointycastle: ^4.0.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.26.0
