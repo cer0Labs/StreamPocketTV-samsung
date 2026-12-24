@@ -27,7 +27,7 @@ Las teles de 2023 en adelante piden además entrar con una cuenta de Samsung. Es
 Funciona de principio a fin contra una **tele Samsung de mentira** que imita a las de verdad. **Aún no se ha probado en una tele real**: lo que
 hay que mirar primero está en [docs/por-verificar.md](docs/por-verificar.md).
 
-La versión de Android está completa. La de iPhone usa el mismo código, pero aún no se ha probado en ninguno.
+La versión de Android está completa. La de iPhone usa el mismo código y compila, pero aún no se ha probado en ninguno.
 
 ## Privacidad
 
@@ -105,7 +105,8 @@ TV and of the remote, very large text and a read-aloud button, and every "no" le
 
 The engine (`packages/samsung_tv`) is plain Dart and has no Flutter in it. It finds TVs, drives the remote channel, gets Samsung's
 certificates, signs `.wgt` packages and speaks the `sdbd` protocol. It also contains a fake Samsung TV that checks signatures by the same rules as
-Tizen's open source code, so the whole guide runs in tests without a TV. **It has not been tried on a real TV yet.**
+Tizen's open source code, so the whole guide runs in tests without a TV. **It has not been tried on a real TV yet.** The iPhone version
+compiles, but has not run on any iPhone.
 
 MIT licensed, except the StreamPocketTV name and logo. The TV app itself is closed source and is not in this repository. What the app sends and
 stores is described in [PRIVACY.md](PRIVACY.md#privacy).

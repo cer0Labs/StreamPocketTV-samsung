@@ -4,6 +4,8 @@ import 'package:samsung_tv/fake_tv.dart';
 import 'package:samsung_tv/samsung_tv.dart';
 import 'package:test/test.dart';
 
+import 'support.dart';
+
 const _noPause = Duration.zero;
 
 void main() {
@@ -24,7 +26,7 @@ void main() {
     expect(phone.pass, isNotEmpty);
     expect(await phone.press([RemoteKey.home, ...RemoteKey.digits('102')], pause: _noPause), isTrue);
     expect(await phone.press([RemoteKey.enter], pause: _noPause, isHeld: true), isTrue);
-    await Future<void>.delayed(const Duration(milliseconds: 100));
+    await until(() => tv.keys.length >= 6);
     expect(tv.keys, ['KEY_HOME', 'KEY_1', 'KEY_0', 'KEY_2', 'Press KEY_ENTER', 'Release KEY_ENTER']);
   });
 
@@ -69,7 +71,7 @@ void main() {
     final phone = remote();
     await phone.connect();
     await tv.stop();
-    await Future<void>.delayed(const Duration(milliseconds: 100));
+    await until(() => !phone.isConnected);
     expect(await phone.press([RemoteKey.home], pause: _noPause), isFalse);
   });
 
@@ -77,11 +79,10 @@ void main() {
     final phone = remote();
     await phone.connect();
     await tv.restart();
-    await Future<void>.delayed(const Duration(milliseconds: 50));
-    expect(phone.isConnected, isFalse);
+    await until(() => !phone.isConnected);
     tv.allowsRemote = null;
     expect(await phone.press([RemoteKey.home], pause: _noPause), isTrue);
-    await Future<void>.delayed(const Duration(milliseconds: 50));
+    await until(() => tv.keys.isNotEmpty);
     expect(tv.keys, ['KEY_HOME']);
   });
 
@@ -89,16 +90,18 @@ void main() {
     tv.rejectsKeys = true;
     final phone = remote();
     expect(await phone.connect(), RemoteAnswer.accepted);
-    await phone.press([RemoteKey.home], pause: const Duration(milliseconds: 100));
-    expect((phone.isConnected, phone.pass), (false, ''));
+    await phone.press([RemoteKey.home], pause: _noPause);
+    await until(() => !phone.isConnected);
+    expect(phone.pass, isEmpty);
   });
 
   test('llega solo hasta los ajustes de las apps y rellena la ventana', () async {
     final phone = remote();
     await phone.connect();
     Future<void> press(List<String> keys) async {
+      final before = tv.keys.length;
       expect(await phone.press(keys, pause: _noPause), isTrue);
-      await Future<void>.delayed(const Duration(milliseconds: 60));
+      await until(() => tv.keys.length == before + keys.length);
     }
 
     await press([RemoteKey.home, RemoteKey.right, RemoteKey.right, ...List.filled(25, RemoteKey.down), RemoteKey.up]);

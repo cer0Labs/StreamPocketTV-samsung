@@ -154,11 +154,12 @@ void main() {
   test('si se corta a medias no lo da por hecho', () async {
     final tv = await readyTv();
     tv.stepTime = const Duration(milliseconds: 200);
-    final installing = _install(tv, sdk.profile(testKey));
-    await Future<void>.delayed(const Duration(milliseconds: 700));
+    Future<void>? restarting;
+    // En cuanto la tele dice que va por la mitad.
+    void cut(double progress) => progress > 0.5 ? restarting ??= tv.restart() : null;
+    await expectLater(_install(tv, sdk.profile(testKey), onProgress: cut), failsWith(TvProblem.lost));
     expect(tv.apps, isEmpty);
-    unawaited(tv.restart());
-    await expectLater(installing, failsWith(TvProblem.lost));
+    await restarting;
   });
 
   test('da igual cómo se despida la tele: lo que ha dicho es lo que cuenta', () async {
@@ -193,6 +194,14 @@ void main() {
       final tv = await readyTv();
       await installerFor(tv).check();
     });
+  });
+
+  test('la tele de mentira se puede quitar mientras se reinicia, y no queda nada escuchando', () async {
+    final tv = await readyTv();
+    final restarting = tv.restart(time: const Duration(milliseconds: 20));
+    await tv.stop();
+    await restarting;
+    await expectLater(installerFor(tv).check(), failsWith(TvProblem.notListening));
   });
 
   test('no copia fuera de la carpeta que deja la tele', () async {

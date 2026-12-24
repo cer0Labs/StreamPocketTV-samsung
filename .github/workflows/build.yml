@@ -3,6 +3,8 @@ name: build
 on:
   push:
     branches: [main]
+    # Un cambio que solo toca los documentos no cambia la app.
+    paths-ignore: ['**.md', 'docs/**']
   pull_request:
   workflow_dispatch:
 

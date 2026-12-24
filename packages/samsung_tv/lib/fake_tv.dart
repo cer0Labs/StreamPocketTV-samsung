@@ -183,12 +183,16 @@ class FakeTv {
     _dropRemotes();
     isOnline = false;
     await Future<void>.delayed(time);
+    // La prueba puede haber acabado mientras se reiniciaba.
+    if (_isStopped) return;
     isOnline = isAwake = true;
     needsRestart = false;
     _told = (isOn: isDeveloperOn, host: developerHost);
     menu.reset();
     if (!isDeveloperOn) return;
-    final installer = _installer = await ServerSocket.bind(_info.address, _installPort);
+    final installer = await ServerSocket.bind(_info.address, _installPort);
+    if (_isStopped) return installer.close().then((_) {});
+    _installer = installer;
     _installPort = installer.port;
     installer.listen(_acceptInstaller);
   }
@@ -197,7 +201,11 @@ class FakeTv {
   void switchOff() => isAwake = false;
   void switchOn() => isAwake = true;
 
+  bool _isStopped = false;
+
+  /// La quita del todo.
   Future<void> stop() async {
+    _isStopped = true;
     await stopInstaller();
     _dropRemotes();
     await _info.close(force: true);

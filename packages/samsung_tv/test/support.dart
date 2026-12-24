@@ -40,6 +40,15 @@ Future<FakeSamsung> startSamsung([FakeTv? tv]) async {
   return samsung;
 }
 
+/// Espera a que se cumpla [condition]. Con una espera fija, en un ordenador lento las pruebas fallarían sin motivo.
+Future<void> until(bool Function() condition) async {
+  final watch = Stopwatch()..start();
+  while (!condition()) {
+    if (watch.elapsed > const Duration(seconds: 10)) fail('No ha pasado en diez segundos');
+    await Future<void>.delayed(const Duration(milliseconds: 5));
+  }
+}
+
 const login = SamsungLogin(token: 'pase', userId: 'usuario', email: 'alguien@example.com');
 
 /// Que [work] falle hablando con la tele, por [problem].
