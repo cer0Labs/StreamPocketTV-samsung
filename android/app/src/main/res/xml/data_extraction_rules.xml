@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lo único que pasa a un móvil nuevo es la clave con la que se firmó: sin ella habría que quitar la app de la tele, con sus
+     datos, para actualizarla. En la nube, solo si la copia va cifrada. -->
+<data-extraction-rules>
+    <cloud-backup disableIfNoEncryptionCapabilities="true">
+        <include domain="file" path="wallet.json" />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="file" path="wallet.json" />
+    </device-transfer>
+</data-extraction-rules>

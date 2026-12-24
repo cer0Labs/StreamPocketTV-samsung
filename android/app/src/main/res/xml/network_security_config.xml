@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sin cifrar, solo se habla con el propio móvil: la página de Samsung acaba enviando el acceso a http://localhost:4794, donde
+     espera la app. Con la tele se habla desde Dart, que no pasa por aquí. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">localhost</domain>
+        <domain includeSubdomains="false">127.0.0.1</domain>
+    </domain-config>
+</network-security-config>
