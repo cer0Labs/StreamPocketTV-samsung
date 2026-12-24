@@ -17,12 +17,13 @@ Future<void> loadFonts() async {
     }
     await loader.load();
   }
+  // Los nombres van con mayúsculas o sin ellas según el sistema, y Linux los distingue.
   final system = Directory('${File(Platform.resolvedExecutable).parent.parent.parent.path}/material_fonts');
-  if (!system.existsSync()) return;
+  final files = {for (final file in system.listSync().whereType<File>()) file.uri.pathSegments.last.toLowerCase(): file};
   final roboto = FontLoader('Roboto');
   for (final name in ['roboto-regular.ttf', 'roboto-medium.ttf', 'roboto-bold.ttf']) {
-    final file = File('${system.path}/$name');
-    if (file.existsSync()) roboto.addFont(file.readAsBytes().then(ByteData.sublistView));
+    final file = files[name] ?? (throw StateError('Falta la letra $name en ${system.path}'));
+    roboto.addFont(file.readAsBytes().then(ByteData.sublistView));
   }
   await roboto.load();
 }
